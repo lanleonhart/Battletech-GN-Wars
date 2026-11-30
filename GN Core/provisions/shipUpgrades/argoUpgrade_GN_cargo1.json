@@ -1,0 +1,50 @@
+{
+  "Description": {
+    "Cost": 0,
+    "Rarity": 0,
+    "Purchasable": true,
+    "UIName": "",
+    "Id": "argoUpgrade_GN_cargo1",
+    "Name": "Cargo Racks",
+    "Details": "Racking, tie-downs and a pressure seal for the dead space aft of the Mech Bay. Another 200 tonnes of provisions and spare components can come aboard.",
+    "Icon": "uixSvgIcon_slots"
+  },
+  "Illustration": "uixTxrSpot_ArgoStructure2",
+  "Location": "SHIP",
+  "shipUpgradeCategoryID": "GN_CARGO_HOLD",
+  "AssignedCastDefId": "castDef_FarahDefault",
+  "AssignedCastDescription": "",
+  "RequiredModules": {
+    "items": [
+      "argoUpgrade_structure1"
+    ],
+    "tagSetSourceFile": ""
+  },
+  "Requirements": [],
+  "TechCost": 15,
+  "PurchaseCost": 300000,
+  "AdditionalCost": 1200,
+  "Tags": {
+    "items": [
+      "argo_GN_cargo1"
+    ],
+    "tagSetSourceFile": ""
+  },
+  "Stats": [
+    {
+      "typeString": "System.Int32",
+      "name": "GN_CargoHold",
+      "value": "200",
+      "set": true,
+      "valueConstant": ""
+    },
+    {
+      "typeString": "System.Int32",
+      "name": "GN_CargoHold_Display",
+      "value": "200",
+      "set": true,
+      "valueConstant": ""
+    }
+  ],
+  "Actions": []
+}

@@ -1,0 +1,204 @@
+{
+  "_note": "GN Core staff rules (crew system step 1, 2026-10-27). Every hired vehicle crew, medical and engineering staff member carries one staff_role_* and one staff_tier_* tag. Weights are relative (they need not add up to 100). Names and descriptions shown to players live in the CustomTag files (tags/Staff), not here.",
+
+  "tiers": ["novice", "qualified", "veteran", "master"],
+
+  "vehicleCrewTiers": {
+    "_note": "Vehicle crews: tier from the base skill total (Gunnery + Piloting + Guts + Tactics) at hiring. Each entry is the highest total for that tier; the last tier takes everything above.",
+    "novice": 8,
+    "qualified": 14,
+    "veteran": 20
+  },
+
+  "drawnTierWeights": {
+    "_note": "Medical and engineering staff: tier drawn at generation (their combat skills mean nothing).",
+    "novice": 25,
+    "qualified": 45,
+    "veteran": 22,
+    "master": 8
+  },
+
+  "roleWeights": {
+    "vehiclecrew": { "vehiclecrew": 1 },
+    "medical": {
+      "medtech": 30,
+      "nurse": 30,
+      "physician": 16,
+      "biologist": 8,
+      "botanist": 8,
+      "psychologist": 8
+    },
+    "engineering": {
+      "mechtech": 35,
+      "laborer": 25,
+      "engineer": 15,
+      "electrician": 15,
+      "drivespecialist": 10
+    }
+  },
+
+  "engineering": {
+    "_note": "Engineering staff's specialties and traits (crew system step 4, generator v2, 2026-10-27; owner decisions M2, M6, M7, M24). innate = each role's built-in specialty, always given. specialtyChance = % chance by tier of one drawn specialty on top (never the built-in one; at most one drawn). roleSpecialtyWeights = which specialty a role tends to draw. traitChance = % chance of one trait. Effects come with the bay teams (step 5). Names and descriptions shown to players live in the CustomTag files (tags/Staff).",
+    "innate": { "mechtech": "armour", "engineer": "refit", "electrician": "electronics", "drivespecialist": "fusion" },
+    "specialtyChance": { "novice": 40, "qualified": 75, "veteran": 100, "master": 100 },
+    "roleSpecialtyWeights": {
+      "mechtech":        { "structure": 18, "weapons": 22, "actuators": 18, "electronics": 6, "fusion": 6, "refit": 10, "salvage": 8, "vehicles": 12 },
+      "engineer":        { "structure": 20, "fusion": 15, "electronics": 15, "lifesupport": 15, "salvage": 10, "weapons": 10, "armour": 15 },
+      "electrician":     { "lifesupport": 40, "refit": 30, "salvage": 30 },
+      "drivespecialist": { "lifesupport": 30, "refit": 40, "structure": 30 },
+      "laborer":         { "structure": 35, "lifesupport": 30, "salvage": 25, "refit": 10 }
+    },
+    "bays": {
+      "_note": "Bay teams (crew system step 5, 2026-10-28; owner decisions W6-W9, M1-M5, M24). Yang's bay always works at the ship's MechTech rating R; one more bay per crewPerBay crew on Mech work, the last one partial (n/5 of the rate); bays capped by the best Mech Bay owned (W7). Team quality = the crew's average quality, from their levels (see \"levels\"). A specialist floats each watch to the bay whose current job matches best; only the best match counts: specialtyBonus x specialtyStrength[tier]. No bay ever works faster than maxSpeed x R. Roles in offBays (M24) never work in a bay. traitWeight changes how much of a crew member a person counts; traitParts scales the spare parts their team uses.",
+      "crewPerBay": 5,
+      "capByUpgrade": { "argoUpgrade_mechBay1": 2, "argoUpgrade_mechBay2": 4, "argoUpgrade_mechBay3": 6 },
+      "maxSpeed": 2.15,
+      "specialtyBonus": 0.25,
+      "specialtyStrength": { "novice": 0.5, "qualified": 1.0, "veteran": 1.25, "master": 1.5 },
+      "offBays": [ "laborer" ],
+      "traitWeight": { "tireless": 1.25, "slow": 0.75 },
+      "traitParts": { "meticulous": 0.9, "careless": 1.15 },
+      "_reclaim": "After a contract (M15): the best salvage source brings back reclaimKgPerEnemy x its strength per enemy unit destroyed, the second adds reclaimSecond of its own. Sources: engineers with the Salvage specialty (strength by tier, specialtyStrength), and Scroungers (scroungerStrength). Laborers count here.",
+      "reclaimKgPerEnemy": 50,
+      "reclaimSecond": 0.5,
+      "scroungerStrength": 1.0
+    },
+    "duties": {
+      "_note": "Where the engineers work (crew system step 6, 2026-10-29; owner decisions C3, M9, M10, K11 = A). The Crew tab's three sliders set each duty's share; GN Core places people by best fit. mechOrder: who goes to the 'Mech bays first (roles in bays.offBays never do). shipOrder: who goes to the ship's systems first. Argo upgrades get the rest. Ship-system demand (M10): a base per system plus what each owned upgrade adds (3 / 14 / 31 at start / mid / full); what coverage does comes with the Maintenance tab (step 8).",
+      "mechOrder": [ "mechtech", "engineer", "electrician", "drivespecialist" ],
+      "shipOrder": [ "drivespecialist", "electrician", "laborer", "engineer", "mechtech" ],
+      "shipDemandBase": { "DRIVE_SYSTEM": 1, "POWER_SYSTEM": 1, "STRUCTURE": 1 },
+      "shipDemandByUpgrade": {
+        "argoUpgrade_drive1":  { "DRIVE_SYSTEM": 3 },
+        "argoUpgrade_drive2":  { "DRIVE_SYSTEM": 3 },
+        "argoUpgrade_GNdrive": { "DRIVE_SYSTEM": 4 },
+        "argoUpgrade_power1":  { "POWER_SYSTEM": 2 },
+        "argoUpgrade_power2":  { "POWER_SYSTEM": 2 },
+        "argoUpgrade_power3":  { "POWER_SYSTEM": 2 },
+        "argoUpgrade_powerGN": { "POWER_SYSTEM": 2 },
+        "argoUpgrade_structure1": { "STRUCTURE": 2 },
+        "argoUpgrade_structure2": { "STRUCTURE": 2 },
+        "argoUpgrade_structure3": { "STRUCTURE": 2 },
+        "argoUpgrade_pod2": { "HABITAT_POD": 2 },
+        "argoUpgrade_pod3": { "HABITAT_POD": 2 }
+      },
+      "shipSpecialties": [ "fusion", "electronics", "structure", "lifesupport" ]
+    },
+    "installs": {
+      "_note": "Argo upgrades built faster with engineers (crew system step 6, 2026-10-28; owner decisions C5, M11). Daily work = the game's rate x (1 + perCrew x the install crew's weight x tier quality), never more than the rate / floorShare (no upgrade under half its listed days). A specialist in anyInstall, or one listed for the upgrade's own lane in laneSpecialties, counts specialtyWeight more. The install crew is whoever the Crew tab's Argo upgrades share puts there (duties).",
+      "perCrew": 0.10,
+      "floorShare": 0.5,
+      "specialtyWeight": 0.5,
+      "anyInstall": [ "refit" ],
+      "laneSpecialties": { "DRIVE_SYSTEM": [ "fusion" ], "POWER_SYSTEM": [ "electronics" ], "STRUCTURE": [ "structure" ], "HABITAT_POD": [ "lifesupport" ] }
+    },
+    "specialties": {
+      "_note": "What Mech-lab work each specialty speeds. work = work order types; componentTypes = the part's type; idContains = text in the part's id; vehicles = every job on a combat vehicle. partsSaving = spare parts saved on work it speeds.",
+      "armour":      { "work": [ "MechLabModifyArmor" ], "partsSaving": 0.15 },
+      "structure":   { "work": [ "MechLabMechRepair" ], "partsSaving": 0.15 },
+      "weapons":     { "componentTypes": [ "Weapon", "AmmunitionBox" ] },
+      "actuators":   { "idContains": [ "Actuator", "Gear_Gyro", "Myomer", "TSM" ] },
+      "electronics": { "idContains": [ "Gear_Cockpit", "Sensor", "FCS", "TargetingComputer", "ECM", "Probe", "C3" ] },
+      "fusion":      { "idContains": [ "emod_engine", "HeatBlock" ], "componentTypes": [ "JumpJet" ] },
+      "lifesupport": { "idContains": [ "LifeSupport" ] },
+      "refit":       { "work": [ "MechLabComponentInstall" ] },
+      "salvage":     { "work": [ "MechLabComponentRepair" ] },
+      "vehicles":    { "vehicles": true }
+    },
+    "traitChance": 25,
+    "traitWeights": { "tireless": 1, "meticulous": 1, "improviser": 1, "mentor": 1, "scrounger": 1, "careless": 1.25, "slow": 1.25 }
+  },
+
+  "pay": {
+    "_note": "Staff pay (crew system step 3, 2026-10-27; owner decisions W1 B, W2, W3, M8). Medical and engineering staff: roleBase x tierMultiplier, C-Bills a month. Vehicle crews: their own ladder by tier. Hiring fee = hiringMonths x one month's pay. MechWarriors keep the game's skill-based salary. Specialties and traits do not change pay.",
+    "tierMultiplier": { "novice": 0.65, "qualified": 1.0, "veteran": 1.45, "master": 2.0 },
+    "roleBase": {
+      "laborer": 2000, "mechtech": 4500, "electrician": 5000, "engineer": 6500, "drivespecialist": 7500,
+      "medtech": 5000, "botanist": 6000, "nurse": 7000, "biologist": 7500, "psychologist": 9000, "physician": 13000
+    },
+    "vehicleCrew": { "novice": 7000, "qualified": 11000, "veteran": 16000, "master": 22000 },
+    "hiringMonths": 1.5
+  },
+
+  "berths": {
+    "_note": "Berths per barracks type (crew system step 2, 2026-10-27; owner decisions B6 package 1, R16, R18). base = the starting Argo; byUpgrade = what each owned Argo upgrade adds. Worked out live from the upgrades owned. Every upgrade: MechWarriors 30, vehicle crews 24, medical 16, engineering 55 = 125. Recreation, the cargo hold and the Command Center lanes add none.",
+    "base": { "mechwarrior": 12, "vehiclecrew": 12, "medical": 4, "engineering": 8 },
+    "byUpgrade": {
+      "argoUpgrade_pod2":                   { "mechwarrior": 6, "engineering": 2 },
+      "argoUpgrade_pod3":                   { "mechwarrior": 6, "engineering": 2 },
+      "argoUpgrade_trainingModule1":        { "mechwarrior": 2 },
+      "argoUpgrade_trainingModule2":        { "mechwarrior": 2 },
+      "argoUpgrade_trainingModule3":        { "mechwarrior": 2 },
+      "argoUpgrade_mechBay2":               { "vehiclecrew": 6, "engineering": 4 },
+      "argoUpgrade_mechBay3":               { "vehiclecrew": 6, "engineering": 4 },
+      "argoUpgrade_medBay2":                { "medical": 3 },
+      "argoUpgrade_medBay3":                { "medical": 3 },
+      "argoUpgrade_medBay_hospital":        { "medical": 6 },
+      "argoUpgrade_mechBay_scaffolding":    { "engineering": 2 },
+      "argoUpgrade_mechBay_refitHarness":   { "engineering": 2 },
+      "argoUpgrade_mechBay_automation1":    { "engineering": 2 },
+      "argoUpgrade_mechBay_automation2":    { "engineering": 2 },
+      "argoUpgrade_mechBay_machineShop":    { "engineering": 3 },
+      "argoUpgrade_drive1":                 { "engineering": 3 },
+      "argoUpgrade_drive2":                 { "engineering": 3 },
+      "argoUpgrade_GNdrive":                { "engineering": 4 },
+      "argoUpgrade_power1":                 { "engineering": 2 },
+      "argoUpgrade_power2":                 { "engineering": 2 },
+      "argoUpgrade_power3":                 { "engineering": 2 },
+      "argoUpgrade_powerGN":                { "engineering": 2 },
+      "argoUpgrade_structure1":             { "engineering": 2 },
+      "argoUpgrade_structure2":             { "engineering": 2 },
+      "argoUpgrade_structure3":             { "engineering": 2 }
+    }
+  },
+
+  "leadership": {
+    "_note": "Company Leadership bonuses (owner BL3B, 2026-11-02). Ship posts count whenever filled; the drop-bay posts only when the holder deployed in that mission. chiefBase + chiefPerLevel x the holder's level speeds the Chief Engineer's Mech Bay and install work and the Chief Medical Officer's healing.",
+    "firstOfficerMorale": 1,
+    "fieldCommanderResolve": 10,
+    "lanceLeaderXp": 0.10,
+    "chiefBase": 0.05,
+    "chiefPerLevel": 0.01
+  },
+
+  "levels": {
+    "_note": "Medical and engineering staff's one skill, Medicine or Engineering (owner 2026-10-29, Review Desk K16-K19). A level is the person's quality: qualityBase + qualityPerLevel x level (level 1 0.80, 3 1.10, 5 1.40, 8 1.85, 10 2.15); it sets their bay's speed, their help on Argo upgrades and where the duty sliders put them. New and existing staff start at startLevel for their tier; the tier then follows the level (tierFromLevel: each tier from that level up), and pay follows the tier. Levels cost the game's price (100 x level squared XP). XP per job finished: a bay job gives perBayPoint per point of work to the bay's crew, an Argo upgrade perUpgradeDay per day of work to the install crew, a patient healed perHealPoint per point of healing to the medical staff, split between them. Engineers choose one more specialty at specialtyPickLevel.",
+    "max": 10,
+    "qualityBase": 0.65,
+    "qualityPerLevel": 0.15,
+    "startLevel": { "novice": 1, "qualified": 3, "veteran": 5, "master": 8 },
+    "tierFromLevel": { "novice": 1, "qualified": 3, "veteran": 5, "master": 8 },
+    "specialtyPickLevel": 8,
+    "xp": { "perBayPoint": 20, "perUpgradeDay": 75, "perHealPoint": 20 }
+  },
+
+  "characteristics": {
+    "_note": "Flavour tags for staff hires (owner 2026-10-29): one tag from each group, drawn from the person's id so it never changes, unless they already have one from that group. The tags are QoLs PilotPerkOverhaul's Characteristics (blood type, eyes, handedness, stature). Weights are relative.",
+    "bloodtype":  { "bloodtype_o_positive": 38, "bloodtype_a_positive": 34, "bloodtype_b_positive": 9, "bloodtype_o_negative": 7, "bloodtype_a_negative": 6, "bloodtype_ab_positive": 3, "bloodtype_b_negative": 2, "bloodtype_ab_negative": 1 },
+    "eyes":       { "eyes_brown": 55, "eyes_blue": 25, "eyes_hazel": 10, "eyes_green": 9, "eyes_heterochromatic": 1 },
+    "handedness": { "handedness_right": 88, "handedness_left": 10, "handedness_ambidextrous": 2 },
+    "stature":    { "stature_average": 40, "stature_above_average": 20, "stature_below_average": 20, "stature_tall": 10, "stature_short": 10 }
+  },
+
+  "stripFromStaff": {
+    "_note": "MechWarrior traits taken off medical and engineering staff, new and already hired (owner 2026-10-29: staff do not carry MechWarrior traits). Vehicle crews keep theirs. Origins (Tortuga, ComStar...) and characteristics stay. The list is every PilotPerkOverhaul trait in its Vanilla, Misc, Mixed, Negative and Positive tag folders. moraleOnHire: what MechAffinity added to company morale when a person with that tag was hired; it is given back when the tag is taken off someone already hired, since MechAffinity would otherwise never take it off again.",
+    "tags": [
+      "pilot_adrenaline", "pilot_adv_technician", "pilot_anchored", "pilot_apathetic", "pilot_archer",
+      "pilot_assassin", "pilot_athletic", "pilot_balspecialist", "pilot_bookish", "pilot_boxer", "pilot_brave",
+      "pilot_bushido", "pilot_calm", "pilot_cautious", "pilot_combatmedic", "pilot_command", "pilot_conspicuous",
+      "pilot_coptics", "pilot_cowardly", "pilot_criminal", "pilot_deadeye", "pilot_dependable", "pilot_disgraced",
+      "pilot_dishonest", "pilot_doctor", "pilot_drunk", "pilot_engspecialist", "pilot_eoptics", "pilot_feral",
+      "pilot_fragile", "pilot_gladiator", "pilot_glassjaw", "pilot_gunslinger", "pilot_heatspecialist",
+      "pilot_honest", "pilot_inadequate", "pilot_inconspicious", "pilot_indspecialist", "pilot_intimidating",
+      "pilot_jinxed", "pilot_keepmoving", "pilot_klutz", "pilot_lamspecialist", "pilot_lazy", "pilot_lazyeye",
+      "pilot_limitedvision", "pilot_lostech", "pilot_lucky", "pilot_master_technician", "pilot_mechwarrior",
+      "pilot_merchant", "pilot_military", "pilot_momentum", "pilot_ms_training", "pilot_mslspecialist",
+      "pilot_nearsighted", "pilot_nervous", "pilot_noble", "pilot_novice_technician", "pilot_offbalance",
+      "pilot_officer", "pilot_pretentious", "pilot_quad_training", "pilot_reckless", "pilot_redline", "pilot_reject",
+      "pilot_reserve", "pilot_resilient", "pilot_spacer", "pilot_tactician", "pilot_taekwondo",
+      "pilot_tank_training", "pilot_tech", "pilot_thrustvector", "pilot_tough", "pilot_traumatic_injury",
+      "pilot_tunnelvision", "pilot_warhead", "pilot_wealthy", "pilot_zealot"
+    ],
+    "moraleOnHire": { "pilot_disgraced": -1, "pilot_honest": 1, "pilot_intimidating": -1, "pilot_noble": -1, "pilot_pretentious": -1 }
+  }
+}

@@ -1,6 +1,378 @@
 {
 	"difficultyList": [
 		{
+			"ID": "diff_gn_companysim",
+			"Name": "GN Company Sim",
+			"TelemetryEventName": "",
+			"UIOrder": -20,
+			"Tooltip": "Runs the Argo as a working ship. On: hire engineers and medical staff, keep the hold stocked with food, water, spare parts and medical supplies, pay for the upkeep of six ship systems, and treat injuries by type. Off: the game's own repairs, healing and upkeep, with MechWarriors and Vehicle Crews only. This can't be changed once the career starts.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": true,
+			"DefaultIndex": 0,
+			"Options": [
+				{
+					"ID": "diff_gn_companysim_on",
+					"Name": "On",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.15,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_companysim_off",
+					"Name": "Off",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
+			"ID": "diff_gn_provuse",
+			"Name": "Provisions Use",
+			"TelemetryEventName": "",
+			"UIOrder": -19,
+			"Tooltip": "How fast the company uses food, water, spare parts and medical supplies.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": true,
+			"DefaultIndex": 1,
+			"Options": [
+				{
+					"ID": "diff_gn_provuse_75",
+					"Name": "Light, 75%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.05,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_provuse_100",
+					"Name": "Normal",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_provuse_125",
+					"Name": "Heavy, 125%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.05,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
+			"ID": "diff_gn_runout",
+			"Name": "Running Out",
+			"TelemetryEventName": "",
+			"UIOrder": -18,
+			"Tooltip": "What happens when the hold runs dry. Forgiving: half the morale loss, no desertions, and repairs never drop below half speed. Harsh: double the morale loss, desertions after 7 days without food instead of 14, and no one fit to deploy after 3 days without water instead of 5.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": true,
+			"DefaultIndex": 1,
+			"Options": [
+				{
+					"ID": "diff_gn_runout_0",
+					"Name": "Forgiving",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.05,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_runout_1",
+					"Name": "Normal",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_runout_2",
+					"Name": "Harsh",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.05,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
+			"ID": "diff_gn_wear",
+			"Name": "Ship Wear",
+			"TelemetryEventName": "",
+			"UIOrder": -17,
+			"Tooltip": "How fast the Argo's six systems wear down, in condition points a month.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": true,
+			"DefaultIndex": 2,
+			"Options": [
+				{
+					"ID": "diff_gn_wear_0",
+					"Name": "Off",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.1,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_wear_5",
+					"Name": "Light, 5 a Month",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.05,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_wear_10",
+					"Name": "Normal, 10 a Month",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_wear_15",
+					"Name": "Heavy, 15 a Month",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.05,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
+			"ID": "diff_gn_overhaul",
+			"Name": "Overhaul Interval",
+			"TelemetryEventName": "",
+			"UIOrder": -16,
+			"Tooltip": "How long the Argo can go between shipyard overhauls.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": true,
+			"DefaultIndex": 1,
+			"Options": [
+				{
+					"ID": "diff_gn_overhaul_48",
+					"Name": "48 Months",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.05,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_overhaul_36",
+					"Name": "36 Months",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_overhaul_24",
+					"Name": "24 Months",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.05,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
+			"ID": "diff_gn_staffpay",
+			"Name": "Staff Pay",
+			"TelemetryEventName": "",
+			"UIOrder": -15,
+			"Tooltip": "Monthly pay for engineers, medical staff and vehicle crews.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": true,
+			"DefaultIndex": 1,
+			"Options": [
+				{
+					"ID": "diff_gn_staffpay_75",
+					"Name": "75%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.05,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_staffpay_100",
+					"Name": "100%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_staffpay_125",
+					"Name": "125%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.05,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
+			"ID": "diff_gn_hold",
+			"Name": "Cargo Hold",
+			"TelemetryEventName": "",
+			"UIOrder": -14,
+			"Tooltip": "The Argo's hold before any upgrades.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": true,
+			"DefaultIndex": 1,
+			"Options": [
+				{
+					"ID": "diff_gn_hold_300",
+					"Name": "Roomy, 300 t",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.05,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_hold_200",
+					"Name": "Normal, 200 t",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_hold_150",
+					"Name": "Tight, 150 t",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.05,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
+			"ID": "diff_gn_healing",
+			"Name": "Healing Speed",
+			"TelemetryEventName": "",
+			"UIOrder": -13,
+			"Tooltip": "How fast patients recover in the Med Bay.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": true,
+			"DefaultIndex": 1,
+			"Options": [
+				{
+					"ID": "diff_gn_healing_125",
+					"Name": "Fast, 125%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.05,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_healing_100",
+					"Name": "Normal",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_healing_75",
+					"Name": "Slow, 75%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.05,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
+			"ID": "diff_gn_deathfloor",
+			"Name": "Death From Wounds",
+			"TelemetryEventName": "",
+			"UIOrder": -12,
+			"Tooltip": "The lowest chance of dying from wounds that the best medical care can reach.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": true,
+			"DefaultIndex": 1,
+			"Options": [
+				{
+					"ID": "diff_gn_deathfloor_10",
+					"Name": "Forgiving, 10%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.05,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_deathfloor_20",
+					"Name": "Normal, 20%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_deathfloor_30",
+					"Name": "Harsh, 30%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.05,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
+			"ID": "diff_gn_leadership",
+			"Name": "Leadership Bonuses",
+			"TelemetryEventName": "",
+			"UIOrder": -11,
+			"Tooltip": "Whether Company Leadership posts give their bonuses.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": true,
+			"DefaultIndex": 0,
+			"Options": [
+				{
+					"ID": "diff_gn_leadership_1",
+					"Name": "On",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_leadership_0",
+					"Name": "Off",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.05,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
 			"ID": "diff_ironMan",
 			"Name": "Ironman Mode",
 			"TelemetryEventName": "",

@@ -20,7 +20,9 @@
     "CCCEquipLocationTag",
     "CCUnitTypes"
   ],
-  "DataAddendumEntries": [],
+  "DataAddendumEntries": [
+    { "name": "BattleTech.ShipUpgradeCategoryEnumeration", "path": "provisions/ShipUpgradeCategory.json" }
+  ],
   "Manifest": [
     { "Type": "PilotingClassDef", "Path": "piloting_classes" },
     {
@@ -89,6 +91,18 @@
     {
       "Type": "MechDef",
       "Path": "mech/"
+    },
+    {
+      "Type": "UpgradeDef",
+      "Path": "provisions/items/"
+    },
+    {
+      "Type": "ShipModuleUpgrade",
+      "Path": "provisions/shipUpgrades/"
+    },
+    {
+      "Type": "SimGameStatDescDef",
+      "Path": "provisions/statdesc/"
     }
   ],
   "DependsOn": ["CustomComponents"],

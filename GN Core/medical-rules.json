@@ -1,0 +1,378 @@
+{
+  "_note": "GN Core medical rules (crew system step 10, the medical round; owner decisions H1-H8, injury rolls 2026-10-29). Every number here is a starting value for the owner to tune, most easily in the Injury Table editor (https://claude.ai/artifact/QcTsGSvKfhFqCR3gCQNazv). GN Core reads medical-rules.json in its own folder; when that is missing or broken it uses this built-in copy.",
+  "categories": {
+    "_note": "Each injury rolls twice. First its category, from what hit the pilot (causes below). Then the definitive injury inside that category, by weight: 'weight' normally, 'weightIncapacitated' when the pilot ended the mission incapacitated (all zero falls back to 'weight'). The category's specialists treat every injury in it (H4). severity: light, serious or critical; the patient's severity is their worst injury's, and an incapacitated pilot is always critical. time scales the game's cost of one injury (BaseInjuryDamageCost / Health, 160 at 3 health): 1.0 is as long as today. No after-effects after discharge (H3 B).",
+    "head": {
+      "name": "Head Trauma",
+      "specialists": [
+        "surgery",
+        "emergency",
+        "neurology",
+        "radiology"
+      ],
+      "injuries": {
+        "contusion": {
+          "name": "Contusion",
+          "severity": "light",
+          "time": 0.4,
+          "weight": 55,
+          "weightIncapacitated": 0
+        },
+        "hematoma": {
+          "name": "Hematoma",
+          "severity": "light",
+          "time": 0.08,
+          "weight": 35,
+          "weightIncapacitated": 0
+        },
+        "intracranial_haemorrage": {
+          "name": "Intracranial Haemorrhage",
+          "severity": "serious",
+          "time": 1,
+          "weight": 10,
+          "weightIncapacitated": 30
+        },
+        "concussion": {
+          "name": "Concussion",
+          "severity": "serious",
+          "time": 0.85,
+          "weight": 10,
+          "weightIncapacitated": 10
+        },
+        "intracranial_haemorrage_crit": {
+          "name": "Intracranial Haemorrhage [Crit]",
+          "severity": "critical",
+          "time": 1,
+          "weight": 5,
+          "weightIncapacitated": 90
+        }
+      }
+    },
+    "burns": {
+      "name": "Burns",
+      "specialists": [
+        "emergency",
+        "infectious"
+      ],
+      "injuries": {
+        "1st_degree_burn": {
+          "name": "1st Degree Burn",
+          "severity": "light",
+          "time": 0.5,
+          "weight": 40,
+          "weightIncapacitated": 0
+        },
+        "1st_degree_burn_2": {
+          "name": "1st Degree Burn",
+          "severity": "light",
+          "time": 0.5,
+          "weight": 40,
+          "weightIncapacitated": 0
+        },
+        "2nd_degree_burn": {
+          "name": "2nd Degree Burn",
+          "severity": "serious",
+          "time": 0.85,
+          "weight": 20,
+          "weightIncapacitated": 20
+        },
+        "3rd_degree_burn": {
+          "name": "3rd Degree Burn",
+          "severity": "critical",
+          "time": 2,
+          "weight": 10,
+          "weightIncapacitated": 75
+        }
+      }
+    },
+    "blast": {
+      "name": "Blast Wounds",
+      "specialists": [
+        "surgery",
+        "emergency",
+        "radiology",
+        "anesthesiology"
+      ],
+      "injuries": {
+        "shrapnel_wound": {
+          "name": "Shrapnel Wound",
+          "severity": "light",
+          "time": 0.5,
+          "weight": 20,
+          "weightIncapacitated": 3
+        },
+        "sharpnel_wound": {
+          "name": "Shrapnel Wound",
+          "severity": "light",
+          "time": 0.5,
+          "weight": 20,
+          "weightIncapacitated": 3
+        },
+        "sharpnel_wound_serious": {
+          "name": "Shrapnel Wound [Serious]",
+          "severity": "serious",
+          "time": 0.85,
+          "weight": 10,
+          "weightIncapacitated": 45
+        },
+        "sharpnel_wound_crit": {
+          "name": "Shrapnel Wound [Crit]",
+          "severity": "critical",
+          "time": 1,
+          "weight": 5,
+          "weightIncapacitated": 85
+        },
+        "pneumothorax": {
+          "name": "Pneumothorax",
+          "severity": "serious",
+          "time": 0.85,
+          "weight": 10,
+          "weightIncapacitated": 50
+        }
+      }
+    },
+    "fractures": {
+      "name": "Fractures",
+      "specialists": [
+        "surgery",
+        "emergency",
+        "radiology"
+      ],
+      "injuries": {
+        "left_arm_fracture": {
+          "name": "Left Arm Fracture",
+          "severity": "light",
+          "time": 0.8,
+          "weight": 13,
+          "weightIncapacitated": 0
+        },
+        "right_arm_fracture": {
+          "name": "Right Arm Fracture",
+          "severity": "light",
+          "time": 0.8,
+          "weight": 13,
+          "weightIncapacitated": 0
+        },
+        "left_leg_fracture": {
+          "name": "Left Leg Fracture",
+          "severity": "light",
+          "time": 0.8,
+          "weight": 13,
+          "weightIncapacitated": 0
+        },
+        "right_leg_fracture": {
+          "name": "Right Leg Fracture",
+          "severity": "light",
+          "time": 0.8,
+          "weight": 13,
+          "weightIncapacitated": 0
+        },
+        "femur_fracture": {
+          "name": "Femur Fracture",
+          "severity": "serious",
+          "time": 1.2,
+          "weight": 10,
+          "weightIncapacitated": 0
+        },
+        "femur_fracture_crit": {
+          "name": "Femur Fracture [Crit]",
+          "severity": "critical",
+          "time": 1,
+          "weight": 4,
+          "weightIncapacitated": 0
+        },
+        "skull_fracture": {
+          "name": "Skull Fracture",
+          "severity": "critical",
+          "time": 1.5,
+          "weight": 5,
+          "weightIncapacitated": 0
+        },
+        "spinal_fracture": {
+          "name": "Spinal Fracture",
+          "severity": "serious",
+          "time": 0.85,
+          "weight": 10,
+          "weightIncapacitated": 0
+        },
+        "pelvis_fracture": {
+          "name": "Pelvis Fracture",
+          "severity": "serious",
+          "time": 1.2,
+          "weight": 10,
+          "weightIncapacitated": 0
+        }
+      }
+    }
+  },
+  "causes": {
+    "_note": "What hit the pilot -> the categories it can roll, weighted (a cause may feed several). The causes are what GN Core can tell apart (audit 2026-10-29): HeadShot, CockpitDestroyed (lethal), CenterTorsoDestroyed (all health), SideTorso, LegsDestroyed, AmmoExplosion and ComponentExplosion (own), ExternalBlast (area weapons, minefields), Knockdown (by an enemy), Fall (no enemy behind it), Heat (CBTBE), DFASelf, Artillery, DropShip, Fire (burning ground, plain combat damage), Event (events and injuries from before the medical round), default (anything else).",
+    "HeadShot": {
+      "head": 1
+    },
+    "CockpitDestroyed": {
+      "head": 1
+    },
+    "CenterTorsoDestroyed": {
+      "blast": 1,
+      "fractures": 1
+    },
+    "SideTorso": {
+      "blast": 1
+    },
+    "LegsDestroyed": {
+      "fractures": 1
+    },
+    "AmmoExplosion": {
+      "blast": 1
+    },
+    "ComponentExplosion": {
+      "blast": 1
+    },
+    "ExternalBlast": {
+      "blast": 1
+    },
+    "Knockdown": {
+      "fractures": 1
+    },
+    "Fall": {
+      "fractures": 1
+    },
+    "Heat": {
+      "burns": 1
+    },
+    "DFASelf": {
+      "fractures": 1
+    },
+    "Artillery": {
+      "blast": 1
+    },
+    "DropShip": {
+      "fractures": 1
+    },
+    "Fire": {
+      "burns": 1
+    },
+    "Event": {
+      "head": 1,
+      "burns": 1,
+      "blast": 1,
+      "fractures": 1
+    },
+    "default": {
+      "fractures": 1
+    }
+  },
+  "critical": {
+    "_note": "An incapacitated pilot: the game adds a flat cost on top of the injuries (IncapacitatedDamageCost 180, LethalDamageCost 180); costMultiplier scales those two.",
+    "costMultiplier": 1.0
+  },
+  "capability": {
+    "_note": "H4 A. A category with no matching physician aboard heals at missingSpecialist. With a match, the best matching physician's Medicine level sets the speed: 1.0 at levelForFull, plus perLevel for each level above (minus below). With several categories, the slowest sets the pace.",
+    "missingSpecialist": 0.6,
+    "levelForFull": 3,
+    "perLevel": 0.1
+  },
+  "physicians": {
+    "_note": "Physicians' sub-specialties (M21, M25): how many a new physician draws (none / one / two, at most two), and which. Cardiology was dropped (H10 A). A physician at pickLevel with fewer than two chooses one more (H7 A).",
+    "countWeights": {
+      "0": 25,
+      "1": 65,
+      "2": 10
+    },
+    "max": 2,
+    "pickLevel": 8,
+    "specialtyWeights": {
+      "surgery": 1,
+      "emergency": 1,
+      "infectious": 1,
+      "neurology": 1,
+      "radiology": 1,
+      "anesthesiology": 1
+    }
+  },
+  "psychologist": {
+    "_note": "H6 B: only the Psychologist works now. With one aboard, fatigue heals and low morale wears off faster: speedAtBase at levelForBase, plus perLevel a level above; the best Psychologist aboard counts. Without one, both last as long as today. H14 A: with a Psychologist of perkLevel aboard, post-mission fatigue starts perkFatigueDays shorter (never below 1 day).",
+    "speedAtBase": 1.25,
+    "levelForBase": 3,
+    "perLevel": 0.05,
+    "perkLevel": 8,
+    "perkFatigueDays": 1
+  },
+  "death": {
+    "_note": "H8 A: no deaths in the Med Bay. After a mission, an incapacitated pilot's death chance (the game: 0.9, or 1.4 for a lethal injury, minus 0.05 per point of Guts) is lowered by a physician with one of these sub-specialties aboard (reduction at levelForBase, plus perLevel a level above), and by the company stats IncapacitatedDeathChance and LethalDeathChance, which the Hospital Bay carries (-0.05). H12: never below floor (20%) through the medical staff, unless the game's own chance is lower; applied as a second chance after the game's roll.",
+    "reduction": 0.15,
+    "levelForBase": 3,
+    "perLevel": 0.02,
+    "useCompanyStats": true,
+    "floor": 0.2
+  },
+  "capacity": {
+    "_note": "H11 A (2026-10-30). Injured pilots take beds: a unit bed for a category the unit treats, else a general bed (the best online Med Bay upgrade's count), else none. A category with a unit on the ship but no unit bed for this patient heals at noUnit; a patient with no bed at all at overflow. Each Nurse or MedTech looks after patientsPerCarer patients (patientsPerCarerHigh from carerHighLevel); patients beyond them heal at noCarer. The sickest are placed first. Fatigued pilots take no bed.",
+    "generalBeds": {
+      "argoUpgrade_medBay1": 2,
+      "argoUpgrade_medBay2": 4,
+      "argoUpgrade_medBay3": 6,
+      "argoUpgrade_medBay_hospital": 10
+    },
+    "units": {
+      "argoUpgrade_GN_surgery1": {
+        "name": "Surgical Suite",
+        "beds": 2,
+        "categories": [
+          "blast",
+          "fractures"
+        ]
+      },
+      "argoUpgrade_GN_surgery2": {
+        "name": "Second Surgical Suite",
+        "beds": 2,
+        "categories": [
+          "blast",
+          "fractures"
+        ]
+      },
+      "argoUpgrade_GN_surgery3": {
+        "name": "Third Surgical Suite",
+        "beds": 2,
+        "categories": [
+          "blast",
+          "fractures"
+        ]
+      },
+      "argoUpgrade_GN_burnUnit": {
+        "name": "Burn Unit",
+        "beds": 2,
+        "categories": [
+          "burns"
+        ]
+      },
+      "argoUpgrade_GN_neuroUnit": {
+        "name": "Neuro Unit",
+        "beds": 2,
+        "categories": [
+          "head"
+        ]
+      }
+    },
+    "noUnit": 0.75,
+    "overflow": 0.5,
+    "carerRoles": [
+      "nurse",
+      "medtech"
+    ],
+    "patientsPerCarer": 2,
+    "patientsPerCarerHigh": 3,
+    "carerHighLevel": 8,
+    "noCarer": 0.5
+  },
+  "simulator": {
+    "_note": "Owner 2026-10-30: the Medical Simulator (a Med Bays upgrade) trains the medical staff in these roles (MedTechs only) for xpPerDay XP a day, paid per watch like the training modules, up to xpCap total XP. Nothing without food; offline when the Power system falls to grade D, with the training modules. The training modules themselves train MechWarriors and vehicle crews only.",
+    "upgrade": "argoUpgrade_GN_medSim",
+    "xpPerDay": 20,
+    "xpCap": 20000,
+    "roles": [
+      "medtech"
+    ]
+  }
+}

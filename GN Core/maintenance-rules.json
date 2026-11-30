@@ -1,0 +1,56 @@
+{
+  "_note": "Ship maintenance (crew system step 8, 2026-10-29; owner decisions E8, E9, M10, M16, N1-N11). Six systems, each with a condition 0-100 that loses wearPerMonth a month and gets back slider% x wearPerMonth; the slider runs 0-150% of the system's full cost (its share of the Argo base + the upkeep of its installed upgrades, so 100% everywhere is today's bill). Charged with the monthly bill from what accrued each watch. Grades A-F by condition set each system's effect. The Hull caps the others at one grade better than its own. GN Core reads maintenance-rules.json in its folder; the built-in copy is the fallback.",
+  "wearPerMonth": 10,
+  "startCondition": 80,
+  "sliderMax": 150,
+  "sliderStep": 10,
+  "gradeFrom": { "A": 90, "B": 75, "C": 60, "D": 40, "E": 20, "F": 0 },
+
+  "systems": [
+    { "key": "drive",   "name": "Drive",        "argoBase": 16000, "lanes": [ "DRIVE_SYSTEM" ],                          "demandLane": "DRIVE_SYSTEM", "specialty": "fusion" },
+    { "key": "hull",    "name": "Hull",         "argoBase": 16000, "lanes": [ "STRUCTURE", "GN_CARGO_HOLD" ],            "demandLane": "STRUCTURE",    "specialty": "structure" },
+    { "key": "power",   "name": "Power",        "argoBase": 12000, "lanes": [ "POWER_SYSTEM" ],                          "demandLane": "POWER_SYSTEM", "specialty": "electronics" },
+    { "key": "life",    "name": "Life Support", "argoBase": 16000, "lanes": [ "HABITAT_POD", "TRAINING", "RECREATION" ], "demandLane": "HABITAT_POD",  "specialty": "lifesupport" },
+    { "key": "mechbay", "name": "Mech Bay",     "argoBase": 12000, "lanes": [ "MECH_BAY", "REPAIR_REFIT", "BDMechDrops", "BDDropTonnage", "BDMechControl" ] },
+    { "key": "medical", "name": "Medical",      "argoBase": 8000,  "lanes": [ "MED_BAY" ] }
+  ],
+
+  "_effects": "One value per grade, A to F. drive: in-system travel days x; mechbay: bay speed x; medical: healing x; water: share of water recycled; morale: added at each month's close; breakdown: % a month, shown only (events come later).",
+  "effects": {
+    "drive":     [ 0.95, 1.00, 1.10, 1.25, 1.50, 2.00 ],
+    "mechbay":   [ 1.10, 1.00, 0.90, 0.75, 0.60, 0.40 ],
+    "medical":   [ 1.10, 1.00, 0.90, 0.75, 0.60, 0.40 ],
+    "water":     [ 0.95, 0.90, 0.85, 0.75, 0.60, 0.40 ],
+    "morale":    [ 1, 0, -1, -2, -3, -5 ],
+    "breakdown": [ 0, 5, 10, 20, 35, 50 ]
+  },
+
+  "_powerOffline": "Modules the Power system can't run, by its grade; each grade also loses everything listed for the better grades (N6).",
+  "powerUpgrades": [ "argoUpgrade_power1", "argoUpgrade_power2", "argoUpgrade_power3", "argoUpgrade_powerGN" ],
+  "_powerUpgrades": "A2 A (owner 2026-10-30): each Power upgrade owned keeps every module online one grade lower (a module that goes offline at C now goes at D, and so on); at F the C list always goes.",
+  "structureUpgrades": [ "argoUpgrade_structure0", "argoUpgrade_structure1", "argoUpgrade_structure2", "argoUpgrade_structure3" ],
+  "hullWearCutPerStructure": 0.15,
+  "_structureUpgrades": "A3 A (owner 2026-10-30): each Structure upgrade owned cuts the Hull's monthly wear by hullWearCutPerStructure.",
+  "powerOffline": {
+    "C": [ "argoUpgrade_rec_arcade", "argoUpgrade_rec_pool" ],
+    "D": [ "argoUpgrade_rec_gym", "argoUpgrade_rec_library1", "argoUpgrade_rec_library2", "argoUpgrade_rec_lounge1", "argoUpgrade_rec_lounge2",
+           "argoUpgrade_trainingModule1", "argoUpgrade_trainingModule2", "argoUpgrade_trainingModule3", "argoUpgrade_GN_medSim" ],
+    "E": [ "argoUpgrade_rec_hydroponics", "argoUpgrade_mechBay_automation1", "argoUpgrade_mechBay_automation2" ],
+    "F": [ "argoUpgrade_medBay2", "argoUpgrade_medBay3", "argoUpgrade_medBay_hospital", "argoUpgrade_GN_surgery2", "argoUpgrade_GN_surgery3", "argoUpgrade_GN_burnUnit", "argoUpgrade_GN_neuroUnit" ]
+  },
+
+  "_wear": "Extra wear, added together (N5): 10 x (1 + extras). crewShortfall x the missing share of a system's crew (M10); out of spare parts for the first week, then after (M16); past the service life.",
+  "wear": { "crewShortfall": 0.5, "partsFirstWeek": 0.5, "partsAfter": 1.0, "partsWeekDays": 7, "overdue": 0.5 },
+
+  "_service": "Service life until a shipyard overhaul (E8): every month counts 1 and every jump perJump (N7: between 0.25 and 0.5). Overdue: extra wear, and the Hull grade can't be better than overdueHullBest.",
+  "service": { "months": 36, "perJump": 0.375, "overdueHullBest": "C" },
+
+  "_overhaul": "At a shipyard (N9): costMonths x the full monthly cost, paid up front; docked for days; every system back to 100 and the service life reset. No travel and no wear while docked; contracts in the same system are allowed.",
+  "overhaul": { "price": 300000, "days": 14 },
+
+  "_shipyard": "Which worlds have a shipyard (star system retag, 2026-11-02): any system with a tag in anyOf, or with every tag in allOf. Read from the system files.",
+  "shipyard": { "anyOf": [ "planet_service_shipyard" ], "allOf": [] },
+
+  "_contractPay": "Contract pay raise to offset maintenance (E9, N10): the value before negotiation, once, when the contract is made, rounded to roundTo.",
+  "contractPay": { "factor": 1.15, "roundTo": 1000 }
+}

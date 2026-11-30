@@ -1,0 +1,761 @@
+{
+  "_about": [
+    "Provisions price rules for Inner Sphere Simulation. Same model as E:/GNWorkshop/reports/provision-prices/project.py (E4 round 2, 2026-10-27).",
+    "Unit price = standard x climate base x every tag modifier that applies, kept between clampMin and clampMax, then moved back towards standard: 1 + (m - 1) x soften.",
+    "Then the standing multiplier: 1 + adj, adj = -(s/100) x slope, one straight line for every s from -100 to +100 (s = standing; owner decision E17). With slope 0.20: -100 gives x1.20, 0 gives x1.00, +100 gives x0.80.",
+    "Tags are matched in lower case with trailing digits removed (planet_climate_arctic16 counts as planet_climate_arctic).",
+    "Availability rules are tried in order per supply; the first rule whose conditions all hold gives the level (none, scarce, normal, plentiful).",
+    "Edit this file and press RELOAD in the Rules tab (or restart). Delete it to get the defaults back.",
+    "The user's own settings (edited on the Provision Prices page, 2026-10-27), with spare parts at 2.58 t a month.",
+    "Use (provisions rescale, package 1, 2026-10-27): crew = people aboard (water is gross, before recycling, 1 kg = 1 L; medical in crates of medicalCrateKg); units = each active 'Mech or vehicle; ship = per installed Argo upgrade in each lane (its ShipUpgradeCategory) plus the Leopard, a day; the Hydroponic Garden grows gardenFoodKgDay of food; hold = base + perExtraPod per habitat pod after the first (the cargo upgrades add theirs)."
+  ],
+  "supplies": [
+    {
+      "key": "food",
+      "name": "Food",
+      "unit": "t",
+      "standard": 1420,
+      "companyMonth": 1.2
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "unit": "t",
+      "standard": 135,
+      "companyMonth": 11.52
+    },
+    {
+      "key": "parts",
+      "name": "Spare Parts",
+      "unit": "t",
+      "standard": 3230,
+      "companyMonth": 11.09
+    },
+    {
+      "key": "dose",
+      "name": "Medical",
+      "unit": "crate",
+      "standard": 2120,
+      "companyMonth": 9.856
+    }
+  ],
+  "companyMonthNote": "A mid company's month after the rescale (package 1, 2026-10-27): 16 aboard (hires and the commander), Standard rations, 6 'Mechs and 2 vehicles of 55 t, about 300 tech points of repairs, 60 patient-days, the mid Argo's own systems. Food 1.2 t, water 11.5 t, parts 11.1 t, medical 9.9 crates; about 60,000 C-Bills at standard prices (A2).",
+  "clampMin": 0.25,
+  "clampMax": 5,
+  "soften": 0.7,
+  "tagCombine": {
+    "discounts": "best",
+    "surcharges": "worst"
+  },
+  "climateTagPrefix": "planet_climate_",
+  "climates": [
+    {
+      "key": "terran",
+      "name": "Terran (Temperate)",
+      "food": 1,
+      "water": 1
+    },
+    {
+      "key": "tropical",
+      "name": "Tropical",
+      "food": 0.9,
+      "water": 0.4
+    },
+    {
+      "key": "water",
+      "name": "Ocean",
+      "food": 1.1,
+      "water": 0.3
+    },
+    {
+      "key": "arctic",
+      "name": "Arctic",
+      "food": 1.6,
+      "water": 0.6
+    },
+    {
+      "key": "ice",
+      "name": "Ice",
+      "food": 1.9,
+      "water": 0.5
+    },
+    {
+      "key": "rocky",
+      "name": "Rocky",
+      "food": 1.4,
+      "water": 1.5
+    },
+    {
+      "key": "arid",
+      "name": "Arid",
+      "food": 1.5,
+      "water": 6
+    },
+    {
+      "key": "desert",
+      "name": "Desert",
+      "food": 1.8,
+      "water": 8
+    },
+    {
+      "key": "mars",
+      "name": "Mars-like",
+      "food": 2.2,
+      "water": 10
+    },
+    {
+      "key": "lunar",
+      "name": "Lunar (Airless)",
+      "food": 2.5,
+      "water": 20
+    }
+  ],
+  "tagModifiers": [
+    {
+      "tag": "planet_pop_large",
+      "food": 1,
+      "water": 1,
+      "parts": 0.95,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_pop_small",
+      "food": 1.15,
+      "water": 1.1,
+      "parts": 1.3,
+      "dose": 2
+    },
+    {
+      "tag": "planet_other_pirate",
+      "food": 1.2,
+      "water": 1.2,
+      "parts": 1.6,
+      "dose": 1.6
+    },
+    {
+      "tag": "planet_civ_periphery",
+      "food": 1.05,
+      "water": 1,
+      "parts": 1.3,
+      "dose": 4
+    },
+    {
+      "tag": "planet_civ_primitive",
+      "food": 1.4,
+      "water": 1.3,
+      "parts": 3,
+      "dose": 6
+    },
+    {
+      "tag": "planet_econ_agricultural",
+      "food": 0.6,
+      "water": 1,
+      "parts": 1,
+      "dose": 1
+    },
+    {
+      "tag": "planet_econ_rawmaterials",
+      "food": 1,
+      "water": 1,
+      "parts": 0.8,
+      "dose": 2.5
+    },
+    {
+      "tag": "planet_econ_industrial",
+      "food": 1,
+      "water": 1,
+      "parts": 0.45,
+      "dose": 1
+    },
+    {
+      "tag": "planet_econ_depressed",
+      "food": 1.3,
+      "water": 1.2,
+      "parts": 1.4,
+      "dose": 3
+    },
+    {
+      "tag": "planet_econ_hightech",
+      "food": 1,
+      "water": 1,
+      "parts": 0.85,
+      "dose": 0.6
+    },
+    {
+      "tag": "planet_service_hospital",
+      "food": 1,
+      "water": 1,
+      "parts": 1,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_capital_major",
+      "food": 1,
+      "water": 1,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_tradehub",
+      "food": 0.9,
+      "water": 1,
+      "parts": 0.9,
+      "dose": 1
+    },
+    {
+      "tag": "planet_other_factionhq_auriganrestoration",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_axumite",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_castile",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_chainelane",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_circinus",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clanburrock",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clancloudcobra",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clancoyote",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clandiamondshark",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clanfiremandrill",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clanghostbear",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clangoliathscorpion",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clanhellshorses",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clanicehellion",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clanjadefalcon",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clannovacat",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clansgeneric",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clansmokejaguar",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clansnowraven",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clanstaradder",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clansteelviper",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_clanwolf",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_comstar",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_davion",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_delphi",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_elysia",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_hanse",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_illyrian",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_ives",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_jarnfolk",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_kurita",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_liao",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_lothian",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_magistracyofcanopus",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_marian",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_marik",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_oberon",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_outworld",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_rasalhague",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_steiner",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_taurianconcordat",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_tortuga",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    },
+    {
+      "tag": "planet_other_factionhq_valkyrate",
+      "food": 0.9,
+      "water": 0.9,
+      "parts": 0.9,
+      "dose": 0.9
+    }
+  ],
+  "availability": {
+    "noneIfAny": [
+      "planet_pop_none",
+      "planet_other_empty"
+    ],
+    "food": [
+      {
+        "anyTag": [
+          "planet_capital_faction",
+          "planet_capital_major",
+          "planet_capital_minor",
+          "planet_tradehub"
+        ],
+        "level": "plentiful"
+      },
+      {
+        "anyTag": [
+          "planet_econ_agricultural"
+        ],
+        "level": "plentiful"
+      },
+      {
+        "anyTag": [
+          "planet_pop_small"
+        ],
+        "level": "scarce"
+      },
+      {
+        "level": "normal"
+      }
+    ],
+    "water": [
+      {
+        "anyTag": [
+          "planet_capital_faction",
+          "planet_capital_major",
+          "planet_capital_minor",
+          "planet_tradehub"
+        ],
+        "level": "plentiful"
+      },
+      {
+        "climate": [
+          "tropical",
+          "water",
+          "arctic",
+          "ice"
+        ],
+        "level": "plentiful"
+      },
+      {
+        "climate": [
+          "desert",
+          "mars",
+          "lunar"
+        ],
+        "level": "scarce"
+      },
+      {
+        "level": "normal"
+      }
+    ],
+    "parts": [
+      {
+        "anyTag": [
+          "planet_capital_faction",
+          "planet_capital_major",
+          "planet_capital_minor",
+          "planet_tradehub"
+        ],
+        "level": "plentiful"
+      },
+      {
+        "allTags": [
+          "planet_civ_primitive"
+        ],
+        "anyTag": [
+          "planet_other_blackmarket",
+          "planet_other_pirate"
+        ],
+        "level": "scarce"
+      },
+      {
+        "anyTag": [
+          "planet_civ_primitive"
+        ],
+        "level": "none"
+      },
+      {
+        "anyTag": [
+          "planet_econ_industrial"
+        ],
+        "level": "plentiful"
+      },
+      {
+        "anyTag": [
+          "planet_pop_small",
+          "planet_econ_depressed"
+        ],
+        "level": "scarce"
+      },
+      {
+        "level": "normal"
+      }
+    ],
+    "dose": [
+      {
+        "anyTag": [
+          "planet_capital_faction",
+          "planet_capital_major",
+          "planet_capital_minor",
+          "planet_tradehub"
+        ],
+        "level": "plentiful"
+      },
+      {
+        "anyTag": [
+          "planet_civ_primitive"
+        ],
+        "level": "scarce"
+      },
+      {
+        "anyTag": [
+          "planet_econ_hightech",
+          "planet_service_hospital"
+        ],
+        "level": "plentiful"
+      },
+      {
+        "anyTag": [
+          "planet_pop_small",
+          "planet_econ_depressed",
+          "planet_civ_periphery"
+        ],
+        "level": "scarce"
+      },
+      {
+        "level": "normal"
+      }
+    ]
+  },
+  "crew": {
+    "defaultSize": 16,
+    "foodKgPerPersonDay": 2.5,
+    "waterKgPerPersonDay": 40,
+    "waterRecycled": 0.9,
+    "daysPerMonth": 30,
+    "medicalKgPerPersonMonth": 0.4,
+    "medicalKgPerPatientDay": 4,
+    "medicalCrateKg": 25
+  },
+  "units": {
+    "partsWearMonth": 0.01,
+    "partsFluidsMonth": 0.003,
+    "waterLitresDay": 5,
+    "partsKgPerTechPoint": 3
+  },
+  "ship": {
+    "lanes": {
+      "DRIVE_SYSTEM": {
+        "partsKgDay": 15,
+        "waterLitresDay": 30
+      },
+      "POWER_SYSTEM": {
+        "partsKgDay": 8,
+        "waterLitresDay": 20
+      },
+      "STRUCTURE": {
+        "partsKgDay": 10,
+        "waterLitresDay": 0
+      },
+      "HABITAT_POD": {
+        "partsKgDay": 12,
+        "waterLitresDay": 40
+      },
+      "MECH_BAY": {
+        "partsKgDay": 8,
+        "waterLitresDay": 20
+      },
+      "REPAIR_REFIT": {
+        "partsKgDay": 5,
+        "waterLitresDay": 5
+      },
+      "MED_BAY": {
+        "partsKgDay": 3,
+        "waterLitresDay": 10
+      },
+      "TRAINING": {
+        "partsKgDay": 3,
+        "waterLitresDay": 0
+      },
+      "RECREATION": {
+        "partsKgDay": 1,
+        "waterLitresDay": 0
+      },
+      "GN_CARGO_HOLD": {
+        "partsKgDay": 2,
+        "waterLitresDay": 0
+      }
+    },
+    "leopard": {
+      "partsKgDay": 20,
+      "waterLitresDay": 30
+    },
+    "gardenUpgrade": "argoUpgrade_rec_hydroponics",
+    "gardenFoodKgDay": 10
+  },
+  "shortage": {
+    "_note": "Running out (build step 7, 2026-10-29; owner decisions E7, M16). Counted in days since a supply ran out. partsSteps: the 'Mech bays' speed from each step's first day out of spare parts; a bay with an Improviser never drops below improviserFloor. Food: morale -foodMoralePerDay a day, no training, and after desertAfterDays a hire may desert (desertChancePerDay). Water: morale -waterMoralePerDay a day; after waterUnfitAfterDays no lance can launch. Medical: healing x medicalHealFactor. Warnings when a supply has warnDays left.",
+    "partsSteps": [
+      {
+        "fromDay": 1,
+        "factor": 0.5
+      },
+      {
+        "fromDay": 8,
+        "factor": 0.25
+      },
+      {
+        "fromDay": 15,
+        "factor": 0
+      }
+    ],
+    "improviserFloor": 0.5,
+    "foodMoralePerDay": 1,
+    "waterMoralePerDay": 2,
+    "waterUnfitAfterDays": 5,
+    "medicalHealFactor": 0.25,
+    "desertAfterDays": 14,
+    "desertChancePerDay": 0.05,
+    "warnDays": [
+      14,
+      5
+    ]
+  },
+  "hold": {
+    "_note": "Owner 2026-10-30: the cargo hold is 200 t, plus 200 t for each of the five cargo upgrades (to 1,200 t); each habitat pod after Alpha adds perExtraPod (owner BL1, 2026-11-02). Provisions and every stored Mech component (at componentShare, 10%, of its tonnage) count. Anything over is kept off-ship for offShipFeePerTonMonth C-Bills a tonne a month, charged with the monthly bill.",
+    "base": 200,
+    "offShipFeePerTonMonth": 1000,
+    "componentShare": 0.1,
+    "perExtraPod": 50
+  },
+  "standing": {
+    "slope": 0.2,
+    "refuseBelowEnabled": false,
+    "refuseBelow": -80,
+    "pirateFaction": "AuriganPirates",
+    "pirateWorldTags": [
+      "planet_other_pirate"
+    ],
+    "blackMarketTags": [
+      "planet_other_blackmarket"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "Description": {
+    "Cost": 0,
+    "Rarity": 0,
+    "Purchasable": true,
+    "UIName": "",
+    "Id": "argoUpgrade_GN_cargo4",
+    "Name": "Ventral Cargo Pods",
+    "Details": "Pressurised pods clamped under the hull, loaded through the DropShip collar. Another 200 tonnes.",
+    "Icon": "uixSvgIcon_slots"
+  },
+  "Illustration": "uixTxrSpot_ArgoStructure2",
+  "Location": "SHIP",
+  "shipUpgradeCategoryID": "GN_CARGO_HOLD",
+  "AssignedCastDefId": "castDef_FarahDefault",
+  "AssignedCastDescription": "",
+  "RequiredModules": {
+    "items": [
+      "argoUpgrade_GN_cargo3"
+    ],
+    "tagSetSourceFile": ""
+  },
+  "Requirements": [],
+  "TechCost": 30,
+  "PurchaseCost": 1200000,
+  "AdditionalCost": 4800,
+  "Tags": {
+    "items": [
+      "argo_GN_cargo4"
+    ],
+    "tagSetSourceFile": ""
+  },
+  "Stats": [
+    {
+      "typeString": "System.Int32",
+      "name": "GN_CargoHold",
+      "value": "800",
+      "set": true,
+      "valueConstant": ""
+    },
+    {
+      "typeString": "System.Int32",
+      "name": "GN_CargoHold_Display",
+      "value": "800",
+      "set": true,
+      "valueConstant": ""
+    }
+  ],
+  "Actions": []
+}
