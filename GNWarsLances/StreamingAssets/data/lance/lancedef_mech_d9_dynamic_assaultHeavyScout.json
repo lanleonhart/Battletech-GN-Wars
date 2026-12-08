@@ -27,6 +27,7 @@
       "pilotId": "Tagged",
       "unitTagSet": {
         "items": [
+          "unit_light",
           "unit_mech",
           "unit_lance_vanguard",
           "{CUR_TEAM.faction}",
@@ -37,7 +38,38 @@
       "excludedUnitTagSet": {
         "items": [
           "unit_assault",
-          "unit_light",
+          "unit_noncombatant",
+          "unit_urbie"
+        ],
+        "tagSetSourceFile": "Tags/UnitTags"
+      },
+      "pilotTagSet": {
+        "items": [
+          "pilot_npc_d9"
+        ],
+        "tagSetSourceFile": "Tags/PilotTags"
+      },
+      "excludedPilotTagSet": {
+        "items": null,
+        "tagSetSourceFile": "Tags/PilotTags"
+      }
+    },
+    {
+      "unitType": "Mech",
+      "unitId": "Tagged",
+      "pilotId": "Tagged",
+      "unitTagSet": {
+        "items": [
+          "unit_medium",
+          "unit_mech",
+          "unit_lance_vanguard",
+          "{CUR_TEAM.faction}",
+          "unit_legal"
+        ],
+        "tagSetSourceFile": "Tags/UnitTags"
+      },
+      "excludedUnitTagSet": {
+        "items": [
           "unit_noncombatant",
           "unit_urbie"
         ],
@@ -61,38 +93,6 @@
       "unitTagSet": {
         "items": [
           "unit_heavy",
-          "unit_mech",
-          "unit_lance_vanguard",
-          "{CUR_TEAM.faction}",
-          "unit_legal"
-        ],
-        "tagSetSourceFile": "Tags/UnitTags"
-      },
-      "excludedUnitTagSet": {
-        "items": [
-          "unit_noncombatant",
-          "unit_urbie"
-        ],
-        "tagSetSourceFile": "Tags/UnitTags"
-      },
-      "pilotTagSet": {
-        "items": [
-          "pilot_npc_d9"
-        ],
-        "tagSetSourceFile": "Tags/PilotTags"
-      },
-      "excludedPilotTagSet": {
-        "items": null,
-        "tagSetSourceFile": "Tags/PilotTags"
-      }
-    },
-    {
-      "unitType": "Mech",
-      "unitId": "Tagged",
-      "pilotId": "Tagged",
-      "unitTagSet": {
-        "items": [
-          "unit_assault",
           "unit_mech",
           "unit_lance_assassin",
           "{CUR_TEAM.faction}",
@@ -124,7 +124,7 @@
       "pilotId": "Tagged",
       "unitTagSet": {
         "items": [
-          "unit_assault",
+          "unit_heavy",
           "unit_mech",
           "{CUR_TEAM.faction}",
           "unit_legal"

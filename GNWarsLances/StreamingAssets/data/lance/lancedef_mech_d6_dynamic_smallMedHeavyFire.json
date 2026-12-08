@@ -29,39 +29,39 @@
       "unitTagSet": {
         "items": [
           "unit_mech",
+          "unit_light",
+          "unit_lance_vanguard",
+          "{CUR_TEAM.faction}",
+          "unit_legal"
+        ],
+        "tagSetSourceFile": "Tags/UnitTags"
+      },
+      "excludedUnitTagSet": {
+        "items": [
+          "unit_noncombatant",
+          "unit_urbie"
+        ],
+        "tagSetSourceFile": "Tags/UnitTags"
+      },
+      "pilotTagSet": {
+        "items": [
+          "pilot_npc_d6"
+        ],
+        "tagSetSourceFile": "Tags/PilotTags"
+      },
+      "excludedPilotTagSet": {
+        "items": null,
+        "tagSetSourceFile": "Tags/PilotTags"
+      }
+    },
+    {
+      "unitType": "Mech",
+      "unitId": "Tagged",
+      "pilotId": "Tagged",
+      "unitTagSet": {
+        "items": [
+          "unit_mech",
           "unit_medium",
-          "unit_lance_vanguard",
-          "{CUR_TEAM.faction}",
-          "unit_legal"
-        ],
-        "tagSetSourceFile": "Tags/UnitTags"
-      },
-      "excludedUnitTagSet": {
-        "items": [
-          "unit_noncombatant",
-          "unit_urbie"
-        ],
-        "tagSetSourceFile": "Tags/UnitTags"
-      },
-      "pilotTagSet": {
-        "items": [
-          "pilot_npc_d6"
-        ],
-        "tagSetSourceFile": "Tags/PilotTags"
-      },
-      "excludedPilotTagSet": {
-        "items": null,
-        "tagSetSourceFile": "Tags/PilotTags"
-      }
-    },
-    {
-      "unitType": "Mech",
-      "unitId": "Tagged",
-      "pilotId": "Tagged",
-      "unitTagSet": {
-        "items": [
-          "unit_mech",
-          "unit_heavy",
           "{CUR_TEAM.faction}",
           "unit_legal"
         ],
@@ -94,7 +94,7 @@
       "unitTagSet": {
         "items": [
           "unit_mech",
-          "unit_heavy",
+          "unit_medium",
           "{CUR_TEAM.faction}",
           "unit_legal"
         ],
@@ -126,6 +126,7 @@
       "pilotId": "Tagged",
       "unitTagSet": {
         "items": [
+          "unit_heavy",
           "unit_mech",
           "unit_lance_tank",
           "{CUR_TEAM.faction}",
