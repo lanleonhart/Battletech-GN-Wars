@@ -1,8 +1,9 @@
 {
   "Custom": {
+    "AmmoCost": { "PerUnitCost": 10 },
     "Category": [
       {
-        "CategoryID": "LRMAmmo"
+        "CategoryID": "SRMAmmo"
       }
     ],
     "ComponentExplosion": {
@@ -10,25 +11,25 @@
       "HeatDamagePerAmmo": 1,
       "StabilityDamagePerAmmo": 1
     },
-    "InventorySorter": "03000",
+    "InventorySorter": "02820",
     "Flags": {
       "flags": [
         "not_broken"
       ]
     }
   },
-  "AmmoID": "Ammunition_LRM",
-  "Capacity": 60,
+  "AmmoID": "Ammunition_SRMStreak",
+  "Capacity": 30,
   "Description": {
-    "Cost": 7000,
+    "Cost": 4500,
     "Rarity": 0,
     "Purchasable": true,
-    "Manufacturer": "Generic",
-    "Model": "LRM",
-    "UIName": "LRM Ammo [Half]",
-    "Id": "Ammo_AmmunitionBox_Generic_LRM_half",
-    "Name": "LRM Ammo",
-    "Details": "Ammo Bins contain the rounds needed for missile-based weaponry, with at least one bin required per weapon type. \n\nLRM Ammo Bins each contain 60 rounds and may feed multiple weapons.\n\nAmmo Bins will explode and destroy their installed location when they receive a Critical Hit.",
+    "Manufacturer": "Guided Technologies",
+    "Model": "",
+    "UIName": "Streak SRM Ammo [Half]",
+    "Id": "Ammo_AmmunitionBox_SRM_Streak_Half",
+    "Name": "Streak SRM Ammo [Half]",
+    "Details": "Ammo Bins contain the rounds needed for missile-based weaponry, with at least one bin required per weapon type. \n\nStreak SRM Ammo Bins each contain 30 rounds and may feed multiple weapons.\n\nAmmo Bins will explode and destroy their installed location when they receive a Critical Hit.",
     "Icon": "uixSvgIcon_ammoBox_Missile"
   },
   "BonusValueA": "",
@@ -46,9 +47,9 @@
   "statusEffects": [],
   "ComponentTags": {
     "items": [
-      "ammunitionbox_type_standard"
+      "ammunitionbox_type_advanced"
     ],
     "tagSetSourceFile": ""
   },
-  "Category": "LRMAmmo"
+  "Category": "SRMAmmo"
 }

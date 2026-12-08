@@ -1,34 +1,35 @@
 {
   "Custom": {
+    "AmmoCost": { "PerUnitCost": 12.5 },
     "Category": [
       {
-        "CategoryID": "SRMAmmo"
+        "CategoryID": "LRMAmmo"
       }
     ],
     "ComponentExplosion": {
-      "ExplosionDamagePerAmmo": 2.0,
+      "ExplosionDamagePerAmmo": 4.0,
       "HeatDamagePerAmmo": 1,
-      "StabilityDamagePerAmmo": 0
+      "StabilityDamagePerAmmo": 1
     },
-    "InventorySorter": "02900",
+    "InventorySorter": "03000",
     "Flags": {
       "flags": [
         "not_broken"
       ]
     }
   },
-  "AmmoID": "Ammunition_MRM",
-  "Capacity": 50,
+  "AmmoID": "Ammunition_LRM",
+  "Capacity": 60,
   "Description": {
-    "Cost": 15000,
+    "Cost": 7500,
     "Rarity": 0,
     "Purchasable": true,
     "Manufacturer": "Generic",
-    "Model": "MRM",
-    "UIName": "MRM Ammo [Half]",
-    "Id": "Ammo_AmmunitionBox_Generic_MRM_half",
-    "Name": "MRM Ammo",
-    "Details": "Ammo Bins contain the rounds needed for missile-based weaponry, with at least one bin required per weapon type. \n\nMRM Ammo Bins each contain 100 rounds and may feed multiple weapons.\n\nAmmo Bins will explode and destroy their installed location when they receive a Critical Hit.",
+    "Model": "LRM",
+    "UIName": "LRM Ammo [Half]",
+    "Id": "Ammo_AmmunitionBox_Generic_LRM_Half",
+    "Name": "LRM Ammo [Half]",
+    "Details": "Ammo Bins contain the rounds needed for missile-based weaponry, with at least one bin required per weapon type. \n\nLRM Ammo Bins each contain 60 rounds and may feed multiple weapons.\n\nAmmo Bins will explode and destroy their installed location when they receive a Critical Hit.",
     "Icon": "uixSvgIcon_ammoBox_Missile"
   },
   "BonusValueA": "",
@@ -46,9 +47,9 @@
   "statusEffects": [],
   "ComponentTags": {
     "items": [
-      "ammunitionbox_type_advanced"
+      "ammunitionbox_type_standard"
     ],
     "tagSetSourceFile": ""
   },
-  "Category": "SRMAmmo"
+  "Category": "LRMAmmo"
 }
