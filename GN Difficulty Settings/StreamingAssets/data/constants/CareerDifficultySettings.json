@@ -423,7 +423,7 @@
 			"Name": "Ironman Mode",
 			"TelemetryEventName": "",
 			"UIOrder": 0,
-			"Tooltip": "Ironman Mode restricts you to only one save file. All consequences, including 'Mech loss, MechWarrior death, and failed missions are <i>permanent</i>. <color=#F79B26>Running out of funds <i>or</i> failing any Priority Mission will result in campaign loss. This setting is intended for veterans and those seeking a significant challenge.</color>",
+			"Tooltip": "Ironman Mode restricts you to only one save file. All consequences, including Mech loss, MechWarrior death, and failed missions are <i>permanent</i>. <color=#F79B26>Running out of funds <i>or</i> failing any Priority Mission will result in campaign loss. This setting is intended for veterans and those seeking a significant challenge.</color>",
 			"Enabled": false,
 			"Visible": false,
 			"Toggle": true,
@@ -602,10 +602,10 @@
 		},
 		{
 			"ID": "diff_mechConstruction",
-			"Name": "Parts for 'Mech Assembly",
+			"Name": "Parts for Mech Assembly",
 			"TelemetryEventName": "",
 			"UIOrder": 1,
-			"Tooltip": "This setting controls the number of salvaged or purchased 'Mech parts you must acquire to assemble a new 'Mech. Increase this value to make new 'Mechs rarer and more difficult to obtain. <color=#00e600>Save and reload to change during Play</color>",
+			"Tooltip": "This setting controls the number of salvaged or purchased Mech parts you must acquire to assemble a new Mech. Increase this value to make new Mechs rarer and more difficult to obtain. <color=#00e600>Save and reload to change during Play</color>",
 			"Enabled": true,
 			"Visible": true,
 			"Toggle": false,
@@ -700,10 +700,10 @@
 		},
 		{
 			"ID": "diff_mechDestruction",
-			"Name": "'Mech Recovery Chance",
+			"Name": "Mech Recovery Chance",
 			"TelemetryEventName": "",
 			"UIOrder": 2,
-			"Tooltip": "This setting defines the additional chance to recover a destroyed 'Mech. <color=#F79B26>defines the chance of getting your own mechs back for free</color>",
+			"Tooltip": "This setting defines the additional chance to recover a destroyed Mech. <color=#F79B26>defines the chance of getting your own Mechs back for free</color>",
 			"Enabled": true,
 			"Visible": true,
 			"Toggle": false,
@@ -1657,24 +1657,52 @@
 			"Options": [
 				{
 					"ID": "diff_SM_supereasy",
-					"Name": "2500000",
+					"Name": "2000000",
 					"TelemetryEventDesc": "",
 					"DifficultyValue": 0,
-					"CareerScoreModifier": -0.2,
+					"CareerScoreModifier": -0.15,
 					"DifficultyConstants": [
 						{
 							"ConstantType": "Story",
 							"ConstantName": "StartingCBills",
-							"ConstantValue": "2500000"
+							"ConstantValue": "2000000"
 						}
 					]
 				},
 				{
 					"ID": "diff_SM_easy",
-					"Name": "1250000",
+					"Name": "1750000",
 					"TelemetryEventDesc": "",
 					"DifficultyValue": 0,
 					"CareerScoreModifier": -0.1,
+					"DifficultyConstants": [
+						{
+							"ConstantType": "Story",
+							"ConstantName": "StartingCBills",
+							"ConstantValue": "1750000"
+						}
+					]
+				},
+				{
+					"ID": "diff_SM_medium",
+					"Name": "1500000",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.05,
+					"DifficultyConstants": [
+						{
+							"ConstantType": "Story",
+							"ConstantName": "StartingCBills",
+							"ConstantValue": "1500000"
+						}
+					]
+				},
+				{
+					"ID": "diff_SM_hard",
+					"Name": "1250000",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
 					"DifficultyConstants": [
 						{
 							"ConstantType": "Story",
@@ -1684,36 +1712,8 @@
 					]
 				},
 				{
-					"ID": "diff_SM_medium",
-					"Name": "950000",
-					"TelemetryEventDesc": "",
-					"DifficultyValue": 0,
-					"CareerScoreModifier": -0.05,
-					"DifficultyConstants": [
-						{
-							"ConstantType": "Story",
-							"ConstantName": "StartingCBills",
-							"ConstantValue": "950000"
-						}
-					]
-				},
-				{
-					"ID": "diff_SM_hard",
-					"Name": "600000",
-					"TelemetryEventDesc": "",
-					"DifficultyValue": 0,
-					"CareerScoreModifier": 0,
-					"DifficultyConstants": [
-						{
-							"ConstantType": "Story",
-							"ConstantName": "StartingCBills",
-							"ConstantValue": "600000"
-						}
-					]
-				},
-				{
 					"ID": "diff_SM_veryhard",
-					"Name": "250000",
+					"Name": "750000",
 					"TelemetryEventDesc": "",
 					"DifficultyValue": 0,
 					"CareerScoreModifier": 0.05,
@@ -1721,7 +1721,7 @@
 						{
 							"ConstantType": "Story",
 							"ConstantName": "StartingCBills",
-							"ConstantValue": "250000"
+							"ConstantValue": "750000"
 						}
 					]
 				}
