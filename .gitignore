@@ -83,12 +83,17 @@ Log_*.txt
 # Backups made by hand, and the co-op project when it is worked on inside this checkout.
 *.bak-*
 *.coopbak
-CoopMissions/
 CoopProbe/
+# CoopMissions ships (owner, 2026-12-09); its per-machine files never do
+CoopMissions/identity.json
+CoopMissions/logs/
+CoopMissions/cache/
+CoopMissions/*.pdb
+CoopMissions/mod-fingerprint.ps1
 
-# never ship the co-op mod, in any form
 *.rar
-**/CoopMissions*
+**/CoopMissions*.rar
+**/CoopMissions*.zip
 
 # KMiSSioN CustomMaps has no licence file: left out until the owner decides (2026-10-13)
 CustomMaps/

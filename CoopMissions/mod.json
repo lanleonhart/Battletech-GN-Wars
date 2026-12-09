@@ -1,0 +1,105 @@
+{
+  "Name": "CoopMissions",
+  "Enabled": true,
+  "Version": "0.7.92",
+  "Description": "Career co-op. Host a mission from your own campaign and share an invite code; a second commander joins from their own career with their own lance.",
+  "Author": "",
+  "Website": "",
+  "Contact": "",
+
+  "DLL": "CoopMissions.dll",
+  "DLLEntryPoint": "CoopMissions.Main.Init",
+
+  "_comment_dependsOn": "Not requirements, but load-order constraints. We patch these mods' own methods, so their assemblies have to exist by the time we run: ModTek loads a mod after everything it names here. Without Custom Ammo Categories listed we loaded first and its jamming types were simply not there yet.",
+  "OptionallyDependsOn": [
+    "Mission Control",
+    "Custom Ammo Categories",
+    "ShellShuffler"
+  ],
+
+  "Settings": {
+    "MenuKey": "F9",
+    "Port": 16052,
+    "LogVerbose": true,
+    "_comment_diagprofile": "off | normal | barrier | combat | ui | all. Printed in the [DIAG] line at mission start with the list of what is and is not active -- an absent log line from an inactive family is not evidence it did not happen.",
+    "DiagnosticProfile": "normal",
+    "DeepProfiling": false,
+    "_comment_dumps": "The game writes a screenshot, a copy of the whole session log and HTML state comparisons on every verifier desync -- measured at 45 dumps and 259 MB in one five-round mission, and the cause of multi-second frame hitches that grew as the mission ran. With SuppressDesyncDumps on, the dump is declined entirely unless DiagnosticProfile is barrier or all, which keeps the HTML comparisons only.",
+    "SuppressDesyncDumps": true,
+    "_comment_dumpkeep": "How many DumpBox session folders to keep. Nothing in the game ever removes one; they had reached 146 GB across 1079 folders. Pruning runs once per launch on a background thread and never touches the newest folders or anything under an hour old. 0 disables it.",
+    "KeepDumpSessions": 10,
+    "_comment_dumpage": "Anything in DumpBox older than this is removed at launch. The bulk of it is loose .zip archives -- one per desync, up to 283 MB, built for an upload that fails and is never cleaned up (141 GB of the 146 GB measured). KeepDumpSessions still protects the newest few whatever their age. 0 disables pruning.",
+    "PruneDumpsOlderThanHours": 48,
+
+    "_comment_logs": "Uploads the filtered end-of-mission log to the GNWars server so remote testers do not have to send files by hand. The log is always written to Mods/CoopMissions/logs regardless. Key must match the server.",
+    "_comment_mismatch": "Join even if the two installs differ in game data. The stock server refuses on one hash over 21 resource types, so a differing art pack blocks a session. Anything that decides a mission is synced from the host anyway.",
+    "AllowDataMismatch": true,
+
+    "_comment_localmode": "Both players on this one machine. Advertises loopback and skips the rendezvous server and router port mapping. Turn off for a remote guest.",
+    "_comment_camera": "Keeps the camera under your control during missions: no snapping to whoever is shooting, no cinematic zooms. Your own settings in the options screen are restored when the mission ends.",
+    "_comment_reseed": "Other mods whose private random generator we re-seed. EMPTY ON PURPOSE. Replacing another mod's static System.Random while it is drawing from it has now crashed the game twice, in two unrelated mods: SkillBasedInit.RandomnessModifier at a round begin, and IRTweaks.PainHelper.MakeResistCheck during damage resolution. Both were wild-jump access violations a fraction of a millisecond after we swapped the field. Little was lost: initiative is already synced by outcome via InitiativeSync, and the AI only thinks on the host. What remains at risk is pilot-injury and heat variance, which shows up as recoverable desync rather than a crash. Add a name back only to test one deliberately.",
+    "ReseedMods": [],
+
+    "_comment_uidiag": "UI and input diagnostics ([UITREE], [UI], [CLK], [SEL], [BTN]). Off by default -- [UITREE] walks the whole UI hierarchy and writes ~500 lines in round 1, which is a visible hitch. Turn on only when chasing an interface bug. The sync diagnostics are separate and stay on.",
+    "LogUiDiagnostics": false,
+
+    "_comment_handshake": "How long a join may take to complete its handshake. The game hard-codes 1000 ms once with no retry, which is too short over the internet to a host busy with lance configuration -- a tester failed four joins while the host answered 0.9s after the joiner gave up. Set 1000 or lower for stock behaviour.",
+    "HandshakeTimeoutMs": 8000,
+    "_comment_lances": "Both machines field MissionControl's extra lances. The host augments normally and sends its finished spawn list; the guest does not augment (rolling its own from its own career data is what produced different enemy forces) and builds exactly what the host reports. Before this, augmentation was blocked on both machines, so the rosters matched by both being smaller than the same contract played solo. ExtraLanceWaitMs is how long the guest holds its launch waiting for that list before going ahead without it -- a guest with the wrong lances beats a guest stuck on a loading screen. It is 60s because 20s was not enough: on the first live run the guest gave up nine seconds before the host had even sent, and only got the layout in time because its own loading screen outlasted the mistake. Set SyncExtraLances false to go back to blocking both.",
+    "SyncExtraLances": true,
+    "ExtraLanceWaitMs": 60000,
+    "_comment_spawns": "The host announces every unit it spawns and the guest spawns exactly those through the same spawn points, so both machines field the same units with the same GUIDs. The first live deadlock was the host attacking a unit the guest had never spawned. SpawnHoldSeconds is how long the guest holds an unannounced spawn point before releasing it (host used other points for that lance) or spawning it anyway (host said nothing about the lance).",
+    "SyncSpawns": true,
+    "SpawnHoldSeconds": 20,
+    "SkipPatches": [ ],
+    "FreeCamera": true,
+
+    "_comment_aistall": "How long an AI activation may make no progress on the host before its turn is ended automatically. The barrier it waits on has no timeout of its own, so a frozen activation otherwise hangs the mission for both players and takes the logs with it. Raise it if a slow map trips it.",
+
+    "_comment_barrier": "How long a turn barrier may wait for its synchronisation message before the activation runs anyway. The barrier has no timeout of its own, so one missing sync otherwise stops the mission for both players. This is recovery, not a cure - a forced barrier means a sync went missing.",
+
+    "_comment_lockstep": "Replace the turn barrier with host-decides/guest-follows. Off by default - the barrier only failed to pair because the machines fielded different units, and bypassing it stops either completing the handshake that hands control to the local player. Turn on only if the stock barrier still deadlocks with matching rosters.",
+
+    "UseTurnLockstep": true,
+
+    "BarrierStallSeconds": 60,
+
+    "HostAiStallSeconds": 45,
+
+    "_comment_reqsameloc": "Tell the joining commander to travel to the host's system before a drop. Advisory only: it never refuses a drop and never takes a travel contract, it just says where the other company is and offers to route there. The host's value governs the session.",
+    "ReqSameLoc": true,
+
+    "_comment_gnwarscompat": "Play by the GNWars online war's rules: co-op contracts are reported to the war map as one fight, and the joining commander must be in the host's system before a drop (as if ReqSameLoc were true). The host's value governs the rendezvous.",
+    "GNWarsCompat": true,
+
+    "LocalMode": false,
+
+    "_comment_upnp_url": "Machine-specific shortcut past UPnP discovery, found in your log. Falls back to discovery if it goes stale. Blank it if you ever share this file.",
+    "UpnpDescriptionUrl": "",
+
+    "_comment_upnp": "Asks your router to forward the co-op port automatically while hosting, and closes it again afterwards. Set false to forward the port yourself.",
+    "UseUpnp": true,
+
+    "_comment_diagnostic": "Press this key any time to export and upload a diagnostic log, even on a stuck loading screen. Works without a co-op session.",
+    "DiagnosticLogKey": "F10",
+    "UploadLogs": true,
+    "LogUploadUrl": "http://gnwars.net:8000/warServices",
+    "LogUploadKey": "coop-log-2026",
+
+    "_comment_identity": "Callsign is what the other player sees. Blank uses the machine name. The underlying PlayerID is generated once into identity.json and must differ between the two machines.",
+    "Callsign": "",
+
+    "_comment_lance": "Units the joining commander may bring. 0 follows the host contract's limit.",
+    "GuestLanceSize": 4,
+
+    "_comment_network": "Address baked into invite codes you hand out. Blank auto-detects a LAN address. Set your Tailscale/ZeroTier/Radmin address, or your public IP with UDP 16052 forwarded, to play over the internet. Host only.",
+    "AdvertiseAddress": "",
+
+    "_comment_buttons": "Offsets are relative to the ACCEPT button on the Negotiate Contract screen. +X right, +Y up. Tune these without rebuilding.",
+    "ButtonOffsetX": -340.0,
+    "ButtonOffsetY": 0.0,
+    "ButtonSpacing": 165.0,
+    "ButtonsHorizontal": true,
+    "ButtonWidth": 155.0
+  }
+}
