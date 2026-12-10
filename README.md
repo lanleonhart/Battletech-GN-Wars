@@ -11,3 +11,5 @@ Download the following mods before installing the mod pack (These mods are criti
 3.) https://github.com/wmtorode/ColourfulFlashPoints/releases/download/1.1.0/ColourfulFlashpoints.zip
 
 Step 1.) Extract the .DLL files from the mods you downloaded and drag them into their respective folders in "*:\Program Files (x86)\Steam\steamapps\common\BATTLETECH\Mods"   (* Denotes which letter drive you have your game installed)
+
+Privacy: what the war server keeps about you, and how to have it deleted, is in [PRIVACY.md](PRIVACY.md).

@@ -93,8 +93,8 @@
       "laneSpecialties": { "DRIVE_SYSTEM": [ "fusion" ], "POWER_SYSTEM": [ "electronics" ], "STRUCTURE": [ "structure" ], "HABITAT_POD": [ "lifesupport" ] }
     },
     "specialties": {
-      "_note": "What Mech-lab work each specialty speeds. work = work order types; componentTypes = the part's type; idContains = text in the part's id; vehicles = every job on a combat vehicle. partsSaving = spare parts saved on work it speeds.",
-      "armour":      { "work": [ "MechLabModifyArmor" ], "partsSaving": 0.15 },
+      "_note": "What Mech-lab work each specialty speeds. work = work order types; componentTypes = the part's type; idContains = text in the part's id; vehicles = every job on a combat vehicle. partsSaving = spare parts saved on work it speeds: one number for every tier, or one per tier of the helping specialist (owner 2026-12-10: Armor 3 / 5 / 8 / 15%).",
+      "armour":      { "work": [ "MechLabModifyArmor" ], "partsSaving": { "novice": 0.03, "qualified": 0.05, "veteran": 0.08, "master": 0.15 } },
       "structure":   { "work": [ "MechLabMechRepair" ], "partsSaving": 0.15 },
       "weapons":     { "componentTypes": [ "Weapon", "AmmunitionBox" ] },
       "actuators":   { "idContains": [ "Actuator", "Gear_Gyro", "Myomer", "TSM" ] },

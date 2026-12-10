@@ -712,7 +712,7 @@
     "gardenFoodKgDay": 10
   },
   "shortage": {
-    "_note": "Running out (build step 7, 2026-10-29; owner decisions E7, M16). Counted in days since a supply ran out. partsSteps: the 'Mech bays' speed from each step's first day out of spare parts; a bay with an Improviser never drops below improviserFloor. Food: morale -foodMoralePerDay a day, no training, and after desertAfterDays a hire may desert (desertChancePerDay). Water: morale -waterMoralePerDay a day; after waterUnfitAfterDays no lance can launch. Medical: healing x medicalHealFactor. Warnings when a supply has warnDays left.",
+    "_note": "Running out (build step 7, 2026-10-29; owner decisions E7, M16). Counted in days since a supply ran out. partsSteps: the 'Mech bays' speed from each step's first day out of spare parts; a bay team with an Improviser follows improviserSteps instead (owner 2026-12-10: a third week at an eighth of its speed, then stop). Food: morale -foodMoralePerDay a day, no training, and after desertAfterDays a hire may desert (desertChancePerDay). Water: morale -waterMoralePerDay a day; after waterUnfitAfterDays no lance can launch. Medical: healing x medicalHealFactor. Warnings when a supply has warnDays left.",
     "partsSteps": [
       {
         "fromDay": 1,
@@ -727,7 +727,12 @@
         "factor": 0
       }
     ],
-    "improviserFloor": 0.5,
+    "improviserSteps": [
+      { "fromDay": 1, "factor": 0.5 },
+      { "fromDay": 8, "factor": 0.25 },
+      { "fromDay": 15, "factor": 0.125 },
+      { "fromDay": 22, "factor": 0 }
+    ],
     "foodMoralePerDay": 1,
     "waterMoralePerDay": 2,
     "waterUnfitAfterDays": 5,

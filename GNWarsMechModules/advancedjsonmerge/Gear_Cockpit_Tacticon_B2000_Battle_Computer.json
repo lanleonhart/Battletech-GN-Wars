@@ -1,0 +1,11 @@
+{
+    "TargetID": "Gear_Cockpit_Tacticon_B2000_Battle_Computer",
+    "TargetType": "UpgradeDef",
+    "Instructions": [
+        {
+            "JSONPath": "$.ComponentTags.items",
+            "Action": "ArrayConcat",
+            "Value": [ "BLACKLISTED" ]
+        }
+    ]
+}

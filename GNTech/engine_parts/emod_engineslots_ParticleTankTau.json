@@ -150,33 +150,6 @@
           },
           "effectType": "StatisticEffect",
           "Description": {
-            "Id": "StatusEffect-Flight-Mode-RunSpeed",
-            "Name": "",
-            "Details": "",
-            "Icon": "uixSvgIcon_equipment_Gyro"
-          },
-          "nature": "Buff",
-          "statisticData": {
-            "effectsPersistAfterDestruction": false,
-            "statName": "CBTBE_RunMultiMod",
-            "operation": "Float_Multiply",
-            "modValue": "0.4",
-            "modType": "System.Single"
-          }
-        },
-        {
-          "durationData": {
-            "duration": -1,
-            "stackLimit": -1
-          },
-          "targetingData": {
-            "effectTriggerType": "Passive",
-            "effectTargetType": "Creator",
-            "forcePathRebuild": true,
-            "showInStatusPanel": false
-          },
-          "effectType": "StatisticEffect",
-          "Description": {
             "Id": "StatusEffect-GN-Ignore-Mines",
             "Name": "",
             "Details": "",
@@ -292,39 +265,6 @@
           },
           "statisticData": {
             "statName": "RunSpeed",
-            "operation": "Float_Multiply",
-            "modValue": "1.50",
-            "modType": "System.Single",
-            "additionalRules": "NotSet",
-            "targetCollection": "NotSet",
-            "targetWeaponCategory": "NotSet",
-            "targetWeaponType": "NotSet",
-            "targetAmmoCategory": "NotSet",
-            "targetWeaponSubType": "NotSet"
-          }
-        },
-        {
-          "Description": {
-            "Id": "StatusEffect-ParticleTankTau-WalkSpeed",
-            "Name": "FLIGHT MODE: SPEED",
-            "Details": "Flight mode: walk and run distance +50%.",
-            "Icon": "UixSvgIcon_specialEquip_System"
-          },
-          "effectType": "StatisticEffect",
-          "nature": "Buff",
-          "durationData": {
-            "duration": -1,
-            "stackLimit": -1
-          },
-          "targetingData": {
-            "effectTriggerType": "Passive",
-            "effectTargetType": "Creator",
-            "showInTargetPreview": true,
-            "showInStatusPanel": true,
-            "hideApplicationFloatie": true
-          },
-          "statisticData": {
-            "statName": "WalkSpeed",
             "operation": "Float_Multiply",
             "modValue": "1.50",
             "modType": "System.Single",

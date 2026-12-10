@@ -83,11 +83,10 @@
     "_comment_diagnostic": "Press this key any time to export and upload a diagnostic log, even on a stuck loading screen. Works without a co-op session.",
     "DiagnosticLogKey": "F10",
     "UploadLogs": true,
-    "LogUploadUrl": "http://gnwars.net:8000/warServices",
+    "LogUploadUrl": "https://gnwars.net/warServices",
     "LogUploadKey": "coop-log-2026",
 
-    "_comment_identity": "Callsign is what the other player sees. Blank uses the machine name. The underlying PlayerID is generated once into identity.json and must differ between the two machines.",
-    "Callsign": "",
+    "_comment_identity": "The other player sees your company name; co-op needs a career loaded. The underlying PlayerID is generated once into identity.json and must differ between the two machines.",
 
     "_comment_lance": "Units the joining commander may bring. 0 follows the host contract's limit.",
     "GuestLanceSize": 4,

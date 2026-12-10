@@ -1,0 +1,11 @@
+{
+    "TargetID": "Gear_General_Company_Command_Module",
+    "TargetType": "UpgradeDef",
+    "Instructions": [
+        {
+            "JSONPath": "$.statusEffects[?(@.Description.Id == 'StatusEffect-Victoria-Aura1')].statisticData.modValue",
+            "Action": "Replace",
+            "Value": "0.50"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "TargetID": "Gear_General_Close_Quarters_Combat_Suite",
+    "TargetType": "UpgradeDef",
+    "Instructions": [
+        {
+            "JSONPath": "$.statusEffects[?(@.Description.Id == 'StatusEffect-CQCSuite-Defense_ToHitMelee')].statisticData.modValue",
+            "Action": "Replace",
+            "Value": "2.0"
+        },
+        {
+            "JSONPath": "$.statusEffects[?(@.Description.Id == 'StatusEffect-CQCSuite-Defense_ToHitMelee')].Description.Details",
+            "Action": "Replace",
+            "Value": "Provides a [AMT] penalty to Melee attacks against this unit."
+        },
+        {
+            "JSONPath": "$.statusEffects[?(@.Description.Id == 'StatusEffect-CQCSuite-SupportWeaponRangeIncreaseLong')].Description.Details",
+            "Action": "Replace",
+            "Value": "Increases attack range of Support weapons by [AMT]m and grants +2 Difficulty to hit this unit with Melee attacks."
+        }
+    ]
+}

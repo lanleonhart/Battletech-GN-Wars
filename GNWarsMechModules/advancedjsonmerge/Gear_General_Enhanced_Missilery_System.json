@@ -1,0 +1,11 @@
+{
+    "TargetID": "Gear_General_Enhanced_Missilery_System",
+    "TargetType": "UpgradeDef",
+    "Instructions": [
+        {
+            "JSONPath": "$.statusEffects[?(@.Description.Id == 'StatusEffect-EnhMS-ClusterBonusLRM')].statisticData.modValue",
+            "Action": "Replace",
+            "Value": "0.5"
+        }
+    ]
+}

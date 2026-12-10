@@ -1,0 +1,150 @@
+# GN Wars Patch Notes
+
+<!--
+How to add a line (the publisher reads this file):
+- Each change players will see adds one line under "## Unreleased" in the same commit.
+- Groups in this order, only when they have lines: ### New, ### Changed, ### Balance, ### Fixed.
+- One short line per change, in plain words. No mod or folder names.
+- "Mech" never takes an apostrophe. At most one "·" per line.
+- Leave out what players never see (builds, logging, clean-up).
+Publishing renames "## Unreleased" to "## <version> · <date>" and posts the notes to Discord.
+-->
+
+## Unreleased
+
+### New
+- The MAD-GN fights with its beam saber. From range it lifts off, draws, flies straight in, cuts and boosts back. Next to its target it cuts on the spot. (WIP)
+- Press F10 in game to upload your log and get a 6-character Log Code. Post it with /bug on the GN Wars Discord and your report gets the log attached.
+- The launcher shows how many players are online.
+- PRIVACY.md explains what the war server knows about you and how to have it deleted. The launcher has a Privacy button that opens it.
+- The launcher has a Patch Notes tab with the notes for every release.
+- The ship status window has an Engineering tab. Drag an engineer onto a Mech Bay team, a ship system or the upgrade crew; the duty sliders on the Crew tab place everyone else.
+### Changed
+- Acid AC/20 ammo is for sale wherever Acid AC/10 ammo is sold (3 rounds per ton). It shows as "Acid" when you switch ammo in a mission.
+- The war map, co-op and the launcher connect to the war server over HTTPS.
+- The launcher comes as a zip. Extract it and run the launcher from its folder, with the files that came with it kept beside it.
+- Hails in shared space reach only the company you hail.
+- Co-op needs a career loaded. It can no longer be started from the main menu.
+- Co-op log uploads no longer include your computer's name.
+- Enemy AI is back to the game's own behaviour.
+- New careers no longer start with Clan, unarmed or non-combat vehicles, and the Luckner start draws Inner Sphere vehicles like the others.
+- There is one St. Ives start instead of two.
+- The Tacticon B2000 Battle Computer and the Robinson drive train no longer appear in stores or salvage.
+- The events that added pilots to the hiring hall or barracks are gone.
+- A new war wipes the PvP and Solaris record on company cards and in /record, along with the ladder.
+- Engineer specialty and trait descriptions, on the Crew tab and in the Barracks, now say what each one does, with figures.
+- The Mech Bay 2 and Mech Bay 3 upgrades say how many Mech Bay teams they make room for.
+- A Mech Bay team holds five people at most, and each member's skill and traits add to its speed.
+- Local chat shows only what is said while you are in the system. Arriving no longer shows older lines.
+- Faction channels show the last 24 hours of chat.
+- Chat times are in Terran Standard Time (TST), the same for every player. Hover a time to see what TST means.
+- Chat lines no longer carry a LOCAL, HAIL or TRAFFIC tag.
+### Balance
+- Drop costs are 425 C-Bills per ton of each unit you drop (was 500). The share based on each unit's value is unchanged.
+- Missilery Suite: missiles get +50% clustering, as its text says (was about 17 times).
+- Command Module: critical chance ×1.5 (was ×2.5).
+- CQC Suite: melee attacks against it are 2 harder to hit (was 10, close to immune).
+- A Narc'd unit is 1 easier to hit with missiles, instead of a damage bonus that did nothing.
+- Gyros: the Compact Gyro has no stability drawback, and the Ultra Light Gyro takes 15% more stability damage and goes Unsteady 20 sooner.
+- Armor specialists save more spare parts as they rank up: 3% at Novice, 5% at Qualified, 8% at Veteran and 15% at Master (was 15% at every rank).
+- Improviser: when spare parts run out, their team gets a third week at an eighth of its speed before stopping (it used to never drop below half speed).
+- Command Console: +3 Resolve for the whole lance on every action that builds Resolve (it gave nothing before).
+- Small Cockpit: the first critical hit halves sensor and spotting range and lets heat injure the pilot, and the second kills the pilot (the first used to).
+- A destroyed life support lets heat damage injure the pilot, as described.
+- GN Condenser: 15% failure chance per turn (it was certain to fail).
+- GN Particle Tank Tau Flight Mode: walk ×1.9 and run 2.85 times normal walk (was walk ×2.85 with a slower run).
+- Sniper Mode on the GN Sniper Optics stops the Mech running, and Foot Locks cut running to a crawl, as intended.
+- Ballistic FCS: the recoil reduction works.
+- GN torso cockpit: head protection and bleeding immunity work.
+- Zeus AC ammo loses its anti-air effects, which never worked.
+### Fixed
+- Aea and other tropical worlds show their climate instead of ERROR_TAG.
+- Refit and work order times come from the Mech Bay forecast (an armour refit showed 97 days).
+- The UNDERWEIGHT warning in the Mech Lab no longer overlaps other text.
+- The Mech Bay cost setting changes missile install costs too.
+- Pilot portraits stay on screen and clickable after you press Escape.
+- Narc, iNarc, LRM Narc, Taser and Fluid ammo mark the target when they hit.
+- The Weapon Mount, Enhanced Weapon Mount, Cooling Circuit, Compact Gyro and GN Particle Tank load again after you buy or salvage them.
+- The MAD-GN and the GN-000 family use their own model's hardpoints.
+- The GN Saber's Weapon melee option is no longer greyed out by a missing hand actuator.
+- The Heavy Metal crate you get on day one no longer holds unfinished 99-ton LB-X autocannons, COILs or Infernos. Its LB-X packs now give the real LB-X with cluster ammo.
+- The same 99-ton LB-X placeholders no longer turn up in loot or in starting background gear.
+- Removed unfinished and unused parts: the placeholder sensors, the Permet System, and the Launcher and Aile Striker Packs with the parts that came with them.
+- The side-torso blocks of XL engines and the linked halves of other parts (hand-held weapon grips, GN Field emitters and the like) no longer show up as separate salvage. The engines and main parts still drop.
+- The Omni Gyro built into OmniMechs no longer drops as salvage.
+- Salvage gives only the parts that were on the Mech. Equipment is never swapped for a random rare part, and a weapon can only come back as a maker variant of the same weapon.
+- The Argo shows in the 3D system view again, with a stand-in model if its own can't load.
+- The GN Bazooka's hand grip shows as GN Bazooka instead of HandHeld Rail Rifle, and survives a save and reload.
+- Forty vehicle icons and the Coyotl portrait sit in the middle of their cards instead of low or high.
+- Vehicles in the Mech Bay no longer show Heat Sinks, Slots or other Mech refit warnings. They still show damage and missing weapons or ammo.
+- Store cards show the price you actually pay, with your reputation discount, matching the Buy window.
+- Coming back to a system or reconnecting no longer repeats old chat lines.
+- Arrival and departure notices no longer push chat out of a busy system.
+
+## 0.5.20 · 9 December 2026
+
+### New
+- Co-op missions now come with the pack, so two careers can fly one mission together. No separate download is needed.
+- Faction stores change their weapons and equipment every month. Inner Sphere and Periphery stores share their uncommon and rare gear, and Clan stores share theirs.
+- Every vehicle has its own icon, including new ones for the Bandit hovercraft, Wheeled APC, Kokou and Mobile HQ.
+- New line-art Mech portraits, including new Marauder and Marauder II portraits.
+- The Leadership page shows what each post gives your company.
+- Pilots who were with the company on day one are called founders in their service records.
+- Redesigned unit cards in missions, with the faction emblem behind each card.
+### Changed
+- Enemy lances open with a light Mech and get heavier as difficulty rises to 10.
+- Above difficulty 10, enemy lances keep getting heavier, up to four assault Mechs at 19 and 20.
+- Variants of the BattleMaster, Cerberus, Hellion, Highlander, Longbow, Longshot and Mercury now share one 3D model each.
+- The Mech Bay and unit panels show the same icon as the lance cards.
+- Half ammo bins have their own names and are sold in stores.
+- Starting C-Bills can be set to 2.0M, 1.75M, 1.5M, 1.25M or 750k.
+- In co-op, the host now decides all damage, hits are matched by weapon, and enemy details come from the best sensor lock of any friendly unit.
+- On the war map, a contract's third party must own or border the system, or be a mercenary company or pirates.
+### Balance
+- Mech Bay slot 5 now costs 350,000 C-Bills (7,500 upkeep, was 750,000 and 15,000), and slot 6 costs 750,000 (15,000 upkeep, was 2,250,000 and 30,000).
+- Ammo boxes cost about 10 times a full refill, or 15 times for MG, rifle, Narc, rocket and plasma ammo.
+- Nuke SRM ammo boxes weigh 1 t.
+- Engine Cooling 3 and 4 are uncommon, 5 and 6 are advanced.
+- Vehicles carry exactly one bin of ammo for each weapon that uses ammo. The Mars carries two Clan Streak SRM-6s.
+### Fixed
+- Weapons, upgrades, burning terrain and the ECM status show their icons again.
+- The Naga II and Cronus CNS-3M show their own icons. The Copperhead, Tai-sho and Deimos use the icon of the Mech they are built on until they have art.
+- The Hunchback HBK-4G-Gauss and Cronus CNS-3M use the hardpoints of their model.
+- The Silver Bullet Gauss uses Heavy Gauss ammo.
+- The Alsvin and Arvakr APCs appear for the same factions as other vehicles.
+- The deployment window keeps its buttons when the report is long.
+## 0.5.19 · 3 December 2026
+
+### Fixed
+- The Customize Company screen shows its Reset and Save buttons again, so a new company name can be saved.
+- Opening the system view no longer marks the install as modified, so war missions count again.
+## 0.5.18 · 3 December 2026
+
+### New
+- Shared Space is on. The system view shows chat and the other companies in the same system, with their plates.
+## 0.5.17 · 3 December 2026
+
+<!-- 0.5.17 covers six weeks of work (18 Oct to 3 Dec, 30 commits). Highlights only. -->
+
+### New
+- Company management adds provisions, crew, ship maintenance, a medical round and leadership posts. Turn it on or off with the GN Company Sim career setting.
+- New career setting Starting Crew (Lean, Standard or Full).
+- Every star system shows a planet picture that matches its climate, and capitals such as Terra, New Avalon and Luthien have their own.
+- Stores are redesigned, with a black market, faction tabs for 41 factions and stock that depends on the world.
+- SLDF rank insignia in the pilot service record.
+- Melee weapons and shields work. The Sword, Mace, Vibroblades, Flail, Lance, Hatchet and Claws each have their own effect, and shields cut damage taken.
+- The Partial Wing is a real part, with 125% jump range and extra heat sinking.
+### Changed
+- New damage and heat values for 120 weapons.
+- Every part is tagged Standard, Uncommon, Advanced, Clan or GN, and stores stock by those tags.
+- Star systems have new tags, capitals and trade hubs. Circinus is the only pirate capital.
+- Careers load faster and the star map opens faster.
+- Light, Tuned Light and Periphery XL engines can be salvaged and sold like the XL engine.
+### Fixed
+- GN Core's own fonts show on every install (before, only the author's install had them).
+- Two in five Aurigan starts hung on the loading screen.
+- Crit effects for actuators, gyro, engine, sensors and life support work again, and part bonus lines are back.
+- Pilot quirks that did nothing now work, and every quirk describes its real effect.
+- Players without a DLC no longer get GN Mechs and vehicles built on that DLC's models.
+- The Supercharger, Forced Cooling System and Tuned Light Engine can be engaged and work as described.
+- The Turkina TRK-B's targeting computer moves out of the head, and the Jenner JR7-D loses a duplicate engine core.

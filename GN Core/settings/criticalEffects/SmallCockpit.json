@@ -1,0 +1,79 @@
+{
+    "Settings": [
+        {
+            "durationData": {
+                "duration": -1
+            },
+            "targetingData": {
+                "effectTriggerType": "Passive",
+                "effectTargetType": "Creator",
+                "showInTargetPreview": true,
+                "showInStatusPanel": true
+            },
+            "effectType": "StatisticEffect",
+            "Description": {
+                "Id": "SCSensorsDestroyed",
+                "Name": "Small Cockpit Damaged",
+                "Details": "Cramped cockpit damage cuts sensor range by 50%.",
+                "Icon": "uixSvgIcon_equipment_Cockpit"
+            },
+            "statisticData": {
+                "statName": "SensorDistanceMultiplier",
+                "operation": "Float_Multiply",
+                "modValue": "0.5",
+                "modType": "System.Single"
+            },
+            "nature": "Debuff"
+        },
+        {
+            "durationData": {
+                "duration": -1
+            },
+            "targetingData": {
+                "effectTriggerType": "Passive",
+                "effectTargetType": "Creator",
+                "showInTargetPreview": true,
+                "showInStatusPanel": true
+            },
+            "effectType": "StatisticEffect",
+            "Description": {
+                "Id": "SCSensorsDestroyed2",
+                "Name": "Small Cockpit Damaged (Spotting)",
+                "Details": "Cramped cockpit damage cuts spotting range by 50%.",
+                "Icon": "uixSvgIcon_equipment_Cockpit"
+            },
+            "statisticData": {
+                "statName": "SpotterDistanceMultiplier",
+                "operation": "Float_Multiply",
+                "modValue": "0.5",
+                "modType": "System.Single"
+            },
+            "nature": "Debuff"
+        },
+        {
+            "durationData": {
+                "duration": -1
+            },
+            "targetingData": {
+                "effectTriggerType": "Passive",
+                "effectTargetType": "Creator",
+                "showInTargetPreview": true,
+                "showInStatusPanel": true
+            },
+            "effectType": "StatisticEffect",
+            "Description": {
+                "Id": "SCLifeSupportDestroyed",
+                "Name": "Small Cockpit Damaged (Life Support)",
+                "Details": "Cramped cockpit damage exposes the pilot: heat damage can injure them.",
+                "Icon": "uixSvgIcon_equipment_Cockpit"
+            },
+            "statisticData": {
+                "statName": "ReceiveHeatDamageInjury",
+                "operation": "Set",
+                "modValue": "true",
+                "modType": "System.Boolean"
+            },
+            "nature": "Debuff"
+        }
+    ]
+}

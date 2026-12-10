@@ -11,7 +11,7 @@
       "CanActivateAfterMove": false,
       "FailFlatChance": 0,
       "FailRoundsStart": 1,
-      "FailChancePerTurn": 15,
+      "FailChancePerTurn": 0.15,
       "FailCheckOnActivationEnd": true,
       "CanNotBeActivatedManualy": false,
       "statusEffects": [
@@ -64,8 +64,8 @@
           "statisticData": {
             "effectsPersistAfterDestruction": false,
             "statName": "CBTBE_RunMultiMod",
-            "operation": "Float_Multiply",
-            "modValue": "1.5",
+            "operation": "Float_Add",
+            "modValue": "0.75",
             "modType": "System.Single"
           }
         }

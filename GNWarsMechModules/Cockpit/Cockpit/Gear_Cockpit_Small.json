@@ -14,125 +14,17 @@
         "CategoryID": "Cockpit"
       }
     ],
-    "InventorySorter": "08752"
-  },
-  "CriticalHitStates": {
-    "MaxStates": 1,
-    "DeathMethod": "PilotKilled",
-    "HitEffects": [
-      {
-        "State": 1,
-        "StatusEffect": {
-          "durationData": {
-            "duration": -1,
-            "stackLimit": -1
-          },
-          "targetingData": {
-            "effectTargetsCreator": true,
-            "effectTriggerType": "Passive",
-            "effectTargetType": "Creator"
-          },
-          "effectType": "StatisticEffect",
-          "Description": {
-            "Id": "SCSensorsDestroyed",
-            "Name": "",
-            "Details": "",
-            "Icon": "uixSvgIcon_equipment_Cockpit"
-          },
-          "nature": "Debuff",
-          "statisticData": {
-            "statName": "SensorDistanceAbsolute",
-            "operation": "Float_Multiply",
-            "modValue": "0.5",
-            "modType": "System.Single"
-          }
-        }
-      },
-      {
-        "State": 1,
-        "StatusEffect": {
-          "durationData": {
-            "duration": -1,
-            "stackLimit": -1
-          },
-          "targetingData": {
-            "effectTargetsCreator": true,
-            "effectTriggerType": "Passive",
-            "effectTargetType": "Creator"
-          },
-          "effectType": "StatisticEffect",
-          "Description": {
-            "Id": "SCSensorsDestroyed2",
-            "Name": "",
-            "Details": "",
-            "Icon": "uixSvgIcon_equipment_Cockpit"
-          },
-          "nature": "Debuff",
-          "statisticData": {
-            "statName": "SpotterDistanceAbsolute",
-            "operation": "Float_Multiply",
-            "modValue": "0.5",
-            "modType": "System.Single"
-          }
-        }
-      },
-      {
-        "State": 1,
-        "StatusEffect": {
-          "durationData": {
-            "duration": -1,
-            "stackLimit": -1
-          },
-          "targetingData": {
-            "effectTargetsCreator": true,
-            "effectTriggerType": "Passive",
-            "effectTargetType": "Creator"
-          },
-          "effectType": "StatisticEffect",
-          "Description": {
-            "Id": "SCLifeSupportDestroyed",
-            "Name": "",
-            "Details": "",
-            "Icon": "uixSvgIcon_equipment_Cockpit"
-          },
-          "nature": "Debuff",
-          "statisticData": {
-            "statName": "InjureOnOverheat",
-            "operation": "Set",
-            "modValue": "true",
-            "modType": "System.Boolean"
-          }
-        }
-      },
-      {
-        "State": 1,
-        "StatusEffect": {
-          "durationData": {
-            "duration": -1,
-            "stackLimit": -1
-          },
-          "targetingData": {
-            "effectTargetsCreator": true,
-            "effectTriggerType": "Passive",
-            "effectTargetType": "Creator"
-          },
-          "effectType": "StatisticEffect",
-          "Description": {
-            "Id": "SCLifeSupportDestroyed",
-            "Name": "",
-            "Details": "",
-            "Icon": "uixSvgIcon_equipment_Cockpit"
-          },
-          "nature": "Debuff",
-          "statisticData": {
-            "statName": "ReceiveShutdownInjury",
-            "operation": "Set",
-            "modValue": "true",
-            "modType": "System.Boolean"
-          }
-        }
-      }
-    ]
+    "InventorySorter": "08752",
+    "CriticalEffects": {
+      "PenalizedEffectIDs": [
+        [
+          "SCSensorsDestroyed",
+          "SCSensorsDestroyed2",
+          "SCLifeSupportDestroyed"
+        ]
+      ],
+      "DeathMethod": "PilotKilled"
+    }
   },
   "Flags": [
     "not_broken"
@@ -146,7 +38,7 @@
     "UIName": "Cockpit Small",
     "Id": "Gear_Cockpit_Small",
     "Name": "Small Cockpit",
-    "Details": "The Small Cockpit weighs 2/3rds of the standard version, at the expense of being cramped. Injuring a pilot on Shutdown.",
+    "Details": "The Small Cockpit weighs 2/3rds of the standard version, at the expense of being cramped. Its first critical hit halves sensor and spotting range and lets heat damage injure the pilot. A second critical hit kills the pilot.",
     "Icon": "uixSvgIcon_equipment_Cockpit"
   },
   "BonusValueA": "",
