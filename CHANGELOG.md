@@ -3,7 +3,9 @@
 <!--
 How to add a line (the publisher reads this file):
 - Each change players will see adds one line under "## Unreleased" in the same commit.
-- Groups in this order, only when they have lines: ### New, ### Changed, ### Balance, ### Fixed.
+- Group lines by area (### Combat HUD, ### Missions, ### Captain's Quarters, ### Barracks, ### Star Map, ### Co-op, ### Launcher, ### Discord; add an area when needed).
+- Start each line with New:, Changed:, Balance: or Fixed:. A fix says plainly what was wrong; a change says what changed and how.
+- Dates read month first: March 14, 3025.
 - One short line per change, in plain words. No mod or folder names.
 - "Mech" never takes an apostrophe. At most one "·" per line.
 - Leave out what players never see (builds, logging, clean-up).
@@ -12,7 +14,50 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
-## 0.5.21 · 10 December 2026
+### Combat HUD
+- Changed: The combat HUD is smaller (82% of its old size) and rearranged. The panels along the bottom line up, and when you field more than four units the panels beside the lance move over to make room.
+- Changed: Unit names over units always show at full size, so you no longer need to hold Alt. Long names wrap to two lines.
+- Changed: Unit names are white for your units, light blue for allies and red for enemies. The pilot name and glow on the unit card match.
+- New: Careful Maneuvers pilot ability. Move up to 60 m, ignoring terrain, pathing limits and mines. It's free. Use it to get stuck units moving. Units that drop in mid-mission and units in a reloaded save have it too.
+- Fixed: The Vision and Sensors icon was missing.
+- Fixed: Nine target marks showed nothing: sensors offline, sensor contact, visual contact, tagged, Narced, stealth, mimetic, ECM shield and probe pinged. They now have icons.
+
+### Missions
+- Fixed: Contracts at difficulty 11 to 20 got the same enemy lances as difficulty 10. They now get their own, stronger lances.
+
+### Captain's Quarters
+- Changed: Text in the Crew, Finances, Medical, Maintenance, Review and Bill tabs is bigger and easier to read.
+- Changed: Crew counts now read "1 Crewmember" or "5 Crewmembers".
+- New: Unassign All button in Engineering.
+- New: Engineer tiles show the engineer's trait. Hover to see their specialties.
+- Changed: Every Mech part now has a specialty. Limb actuators fall under Myomer & Actuators, heat sinks under Fusion & Drives, and fire control, targeting and head parts under Electronics & Power.
+- Fixed: Dragging an engineer back to the roster didn't take them off duty. Now it does.
+- Fixed: Engineers who weren't on a Mech Bay team still sped up repairs with their specialty. Only team members count now.
+
+### Barracks
+- Changed: A pilot's abilities and attributes are each one column you can scroll, side by side. Personal traits such as blood type have a white corner mark.
+- Changed: The left side of the service record is one column you can scroll.
+- Changed: The service record shows faction logos instead of faction names. Hover a logo to see the name.
+- Changed: Dates read month first, like March 14, 3025.
+- New: Decorations button. It opens a window with the pilot's medals and ribbons.
+
+### Star Map
+- Fixed: Some faction crests on the orbital board were blank.
+
+### Co-op
+- Fixed: Your partner's pilots had no portraits in missions.
+- Fixed: Some of your partner's units showed the wrong pilot, with the wrong portrait, skills and traits.
+- Fixed: Errors at mission start when your partner's units loaded too early.
+
+### Launcher
+- Fixed: Some worlds on the launcher's war map showed the wrong faction's influence.
+- Fixed: Mods taken out of the pack could keep loading. What an update replaces or removes is now kept outside the Mods folder.
+
+### Discord
+- New: Star League Rank Roles. They will sync with the server in a future update.
+- Changed: The HyperPulse war report is now one picture every 15 minutes instead of a wall of text. It includes player results.
+
+## 0.5.21 · December 10, 2026
 
 ### New
 - The MAD-GN fights with its beam saber. From range it lifts off, draws, flies straight in, cuts and boosts back. Next to its target it cuts on the spot. (WIP)
@@ -83,7 +128,7 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 - Coming back to a system or reconnecting no longer repeats old chat lines.
 - Arrival and departure notices no longer push chat out of a busy system.
 
-## 0.5.20 · 9 December 2026
+## 0.5.20 · December 9, 2026
 
 ### New
 - Co-op missions now come with the pack, so two careers can fly one mission together. No separate download is needed.
@@ -115,16 +160,16 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 - The Silver Bullet Gauss uses Heavy Gauss ammo.
 - The Alsvin and Arvakr APCs appear for the same factions as other vehicles.
 - The deployment window keeps its buttons when the report is long.
-## 0.5.19 · 3 December 2026
+## 0.5.19 · December 3, 2026
 
 ### Fixed
 - The Customize Company screen shows its Reset and Save buttons again, so a new company name can be saved.
 - Opening the system view no longer marks the install as modified, so war missions count again.
-## 0.5.18 · 3 December 2026
+## 0.5.18 · December 3, 2026
 
 ### New
 - Shared Space is on. The system view shows chat and the other companies in the same system, with their plates.
-## 0.5.17 · 3 December 2026
+## 0.5.17 · December 3, 2026
 
 <!-- 0.5.17 covers six weeks of work (18 Oct to 3 Dec, 30 commits). Highlights only. -->
 

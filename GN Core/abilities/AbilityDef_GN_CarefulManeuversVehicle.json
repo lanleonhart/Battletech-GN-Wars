@@ -1,0 +1,144 @@
+{
+  "Description": {
+    "Id": "AbilityDef_GN_CarefulManeuversVehicle",
+    "Name": "Careful Maneuvers",
+    "Details": "Use before moving. For this turn the vehicle moves 60 m at most, but ignores terrain effects, pathing limits and mines. Gets a vehicle out of terrain it is stuck in. Free to use.",
+    "Icon": "GNCarefulManeuvers"
+  },
+  "ActivationTime": "ConsumedByMovement",
+  "ActivationCooldown": 0,
+  "Targeting": "ActorSelf",
+  "ResolveCost": 0,
+  "EffectData": [
+    {
+      "durationData": {
+        "duration": 1,
+        "stackLimit": 1
+      },
+      "targetingData": {
+        "effectTriggerType": "OnActivation",
+        "effectTargetType": "Creator",
+        "forcePathRebuild": true,
+        "showInStatusPanel": true
+      },
+      "effectType": "StatisticEffect",
+      "nature": "Buff",
+      "Description": {
+        "Id": "StatusEffect-GN_CarefulV_Cruise",
+        "Name": "Careful Maneuvers",
+        "Details": "Moving 60 m at most this turn. Terrain effects, pathing limits and mines are ignored.",
+        "Icon": "GNCarefulManeuvers"
+      },
+      "statisticData": {
+        "statName": "CruiseSpeed",
+        "operation": "Set",
+        "modValue": "60",
+        "modType": "System.Single"
+      }
+    },
+    {
+      "durationData": {
+        "duration": 1,
+        "stackLimit": 1
+      },
+      "targetingData": {
+        "effectTriggerType": "OnActivation",
+        "effectTargetType": "Creator",
+        "forcePathRebuild": true,
+        "showInStatusPanel": false
+      },
+      "effectType": "StatisticEffect",
+      "nature": "Buff",
+      "Description": {
+        "Id": "StatusEffect-GN_CarefulV_Flank",
+        "Name": "Careful Maneuvers",
+        "Details": "",
+        "Icon": "GNCarefulManeuvers"
+      },
+      "statisticData": {
+        "statName": "FlankSpeed",
+        "operation": "Set",
+        "modValue": "60",
+        "modType": "System.Single"
+      }
+    },
+    {
+      "durationData": {
+        "duration": 1,
+        "stackLimit": 1
+      },
+      "targetingData": {
+        "effectTriggerType": "OnActivation",
+        "effectTargetType": "Creator",
+        "forcePathRebuild": true,
+        "showInStatusPanel": false
+      },
+      "effectType": "StatisticEffect",
+      "nature": "Buff",
+      "Description": {
+        "Id": "StatusEffect-GN_CarefulV_Pathing",
+        "Name": "Careful Maneuvers",
+        "Details": "",
+        "Icon": "GNCarefulManeuvers"
+      },
+      "statisticData": {
+        "statName": "CUPathingUnaffected",
+        "operation": "Set",
+        "modValue": "True",
+        "modType": "System.Boolean"
+      }
+    },
+    {
+      "durationData": {
+        "duration": 1,
+        "stackLimit": 1
+      },
+      "targetingData": {
+        "effectTriggerType": "OnActivation",
+        "effectTargetType": "Creator",
+        "forcePathRebuild": true,
+        "showInStatusPanel": false
+      },
+      "effectType": "StatisticEffect",
+      "nature": "Buff",
+      "Description": {
+        "Id": "StatusEffect-GN_CarefulV_Terrain",
+        "Name": "Careful Maneuvers",
+        "Details": "",
+        "Icon": "GNCarefulManeuvers"
+      },
+      "statisticData": {
+        "statName": "CUDesignMasksUnaffected",
+        "operation": "Set",
+        "modValue": "True",
+        "modType": "System.Boolean"
+      }
+    },
+    {
+      "durationData": {
+        "duration": 1,
+        "stackLimit": 1
+      },
+      "targetingData": {
+        "effectTriggerType": "OnActivation",
+        "effectTargetType": "Creator",
+        "forcePathRebuild": true,
+        "showInStatusPanel": false
+      },
+      "effectType": "StatisticEffect",
+      "nature": "Buff",
+      "Description": {
+        "Id": "StatusEffect-GN_CarefulV_Mines",
+        "Name": "Careful Maneuvers",
+        "Details": "",
+        "Icon": "GNCarefulManeuvers"
+      },
+      "statisticData": {
+        "statName": "CULandminesUnaffected",
+        "operation": "Set",
+        "modValue": "True",
+        "modType": "System.Boolean"
+      }
+    }
+  ]
+}

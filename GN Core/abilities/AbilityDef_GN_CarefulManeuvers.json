@@ -1,0 +1,144 @@
+{
+  "Description": {
+    "Id": "AbilityDef_GN_CarefulManeuvers",
+    "Name": "Careful Maneuvers",
+    "Details": "Use before moving. For this turn the unit moves 60 m at most and cannot sprint, but ignores terrain effects, pathing limits and mines. Gets a unit out of terrain it is stuck in. Free to use.",
+    "Icon": "GNCarefulManeuvers"
+  },
+  "ActivationTime": "ConsumedByMovement",
+  "ActivationCooldown": 0,
+  "Targeting": "ActorSelf",
+  "ResolveCost": 0,
+  "EffectData": [
+    {
+      "durationData": {
+        "duration": 1,
+        "stackLimit": 1
+      },
+      "targetingData": {
+        "effectTriggerType": "OnActivation",
+        "effectTargetType": "Creator",
+        "forcePathRebuild": true,
+        "showInStatusPanel": true
+      },
+      "effectType": "StatisticEffect",
+      "nature": "Buff",
+      "Description": {
+        "Id": "StatusEffect-GN_Careful_Walk",
+        "Name": "Careful Maneuvers",
+        "Details": "Moving 60 m at most this turn, no sprinting. Terrain effects, pathing limits and mines are ignored.",
+        "Icon": "GNCarefulManeuvers"
+      },
+      "statisticData": {
+        "statName": "WalkSpeed",
+        "operation": "Set",
+        "modValue": "60",
+        "modType": "System.Single"
+      }
+    },
+    {
+      "durationData": {
+        "duration": 1,
+        "stackLimit": 1
+      },
+      "targetingData": {
+        "effectTriggerType": "OnActivation",
+        "effectTargetType": "Creator",
+        "forcePathRebuild": true,
+        "showInStatusPanel": false
+      },
+      "effectType": "StatisticEffect",
+      "nature": "Buff",
+      "Description": {
+        "Id": "StatusEffect-GN_Careful_Run",
+        "Name": "Careful Maneuvers",
+        "Details": "",
+        "Icon": "GNCarefulManeuvers"
+      },
+      "statisticData": {
+        "statName": "CBTBE_RunMultiMod",
+        "operation": "Set",
+        "modValue": "-1.5",
+        "modType": "System.Single"
+      }
+    },
+    {
+      "durationData": {
+        "duration": 1,
+        "stackLimit": 1
+      },
+      "targetingData": {
+        "effectTriggerType": "OnActivation",
+        "effectTargetType": "Creator",
+        "forcePathRebuild": true,
+        "showInStatusPanel": false
+      },
+      "effectType": "StatisticEffect",
+      "nature": "Buff",
+      "Description": {
+        "Id": "StatusEffect-GN_Careful_Pathing",
+        "Name": "Careful Maneuvers",
+        "Details": "",
+        "Icon": "GNCarefulManeuvers"
+      },
+      "statisticData": {
+        "statName": "CUPathingUnaffected",
+        "operation": "Set",
+        "modValue": "True",
+        "modType": "System.Boolean"
+      }
+    },
+    {
+      "durationData": {
+        "duration": 1,
+        "stackLimit": 1
+      },
+      "targetingData": {
+        "effectTriggerType": "OnActivation",
+        "effectTargetType": "Creator",
+        "forcePathRebuild": true,
+        "showInStatusPanel": false
+      },
+      "effectType": "StatisticEffect",
+      "nature": "Buff",
+      "Description": {
+        "Id": "StatusEffect-GN_Careful_Terrain",
+        "Name": "Careful Maneuvers",
+        "Details": "",
+        "Icon": "GNCarefulManeuvers"
+      },
+      "statisticData": {
+        "statName": "CUDesignMasksUnaffected",
+        "operation": "Set",
+        "modValue": "True",
+        "modType": "System.Boolean"
+      }
+    },
+    {
+      "durationData": {
+        "duration": 1,
+        "stackLimit": 1
+      },
+      "targetingData": {
+        "effectTriggerType": "OnActivation",
+        "effectTargetType": "Creator",
+        "forcePathRebuild": true,
+        "showInStatusPanel": false
+      },
+      "effectType": "StatisticEffect",
+      "nature": "Buff",
+      "Description": {
+        "Id": "StatusEffect-GN_Careful_Mines",
+        "Name": "Careful Maneuvers",
+        "Details": "",
+        "Icon": "GNCarefulManeuvers"
+      },
+      "statisticData": {
+        "statName": "CULandminesUnaffected",
+        "operation": "Set",
+        "modValue": "True",
+        "modType": "System.Boolean"
+      }
+    }
+  ]
+}

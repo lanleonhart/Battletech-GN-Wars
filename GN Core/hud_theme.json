@@ -13,5 +13,49 @@
   "FrameColour": "olive",
   "LanceRows": 1,
   "LanceCardSize": 133,
-  "_help": "Mission HUD theme. Frame: panels, lines and icons. Text: all text. Hot: reds. Colours are #rrggbb. FrameStyle: holo (corner brackets and a soft tint on every panel) or solid. PanelOpacity: 0 to 100, how dark the backing behind each panel is (0 = see-through). PanelFrames: pad (the tactical pad's casing round each panel) or holo (brackets only); FrameThickness: the casing's thickness. LanceRows: 1 or 2 rows of lance cards; LanceCardSize: their size in percent (both read when the lance is laid out: at mission start). Save; colours update within two seconds."
+  "Layout": {
+    "Scale": 0.82,
+    "Objectives": {
+      "X": 1.35,
+      "Y": 19.82
+    },
+    "Level": {
+      "X": 2.76,
+      "Y": 76.56
+    },
+    "Status": {
+      "X": 6.39,
+      "Y": 76.57
+    },
+    "Info": {
+      "X": 6.31,
+      "Bottom": 75.85
+    },
+    "Tray": {
+      "X": 6.21,
+      "Y": 80.92
+    },
+    "Heat": {
+      "X": 29.25
+    },
+    "Fire": {
+      "X": 33.18
+    },
+    "Command": {
+      "X": 62.32
+    },
+    "Resolve": {
+      "X": 66.73
+    },
+    "Lance": {
+      "X": 39.81,
+      "Y": 82.06
+    },
+    "Weapons": {
+      "X": 74.08,
+      "Bottom": 98.46
+    },
+    "_help": "Where each mission HUD panel stands, in percent of the screen, measured to its outer edge with its casing: X from the left, Y from the top down to the panel's top edge, Bottom from the top down to its bottom edge (the info window and the weapon panel grow upward with their text and weapons, so they hold their bottom). Heat, Fire, Command and Resolve share the Tray's top, so they take only an X. Level is the initiative hex above the tray, Status the row of status icons and the evasion readout beside it. Scale: every panel at this share of the size it had before the layout (the bottom console still shrinks first to fit a long lance, as before). A panel with no X keeps the place it had before the layout; a panel given here takes only the keys written (a spot given with Y and no Bottom holds its top). Save; the HUD follows within two seconds."
+  },
+  "_help": "Mission HUD theme. Frame: panels, lines and icons. Text: all text. Hot: reds. Colours are #rrggbb. FrameStyle: holo (corner brackets and a soft tint on every panel) or solid. PanelOpacity: 0 to 100, how dark the backing behind each panel is (0 = see-through). PanelFrames: pad (the tactical pad's casing round each panel) or holo (brackets only); FrameThickness: the casing's thickness; FrameColour: olive, gunmetal, blackened, or any #rrggbb tint. LanceRows: 1 or 2 rows of lance cards; LanceCardSize: their size in percent (both read when the lance is laid out: at mission start and each time this file is saved). Layout: where each panel stands and how large (its own help below). Enabled: the theme. Console / Models: the bottom console layout and the 3D readouts (read when a mission starts). FrameLog: a frame-time line in the log every 20 s. Save; colours update within two seconds."
 }
