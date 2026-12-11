@@ -12,6 +12,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.21 · 10 December 2026
+
 ### New
 - The MAD-GN fights with its beam saber. From range it lifts off, draws, flies straight in, cuts and boosts back. Next to its target it cuts on the spot. (WIP)
 - Press F10 in game to upload your log and get a 6-character Log Code. Post it with /bug on the GN Wars Discord and your report gets the log attached.
