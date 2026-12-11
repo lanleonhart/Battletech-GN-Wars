@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.22 · December 11, 2026
+
 ### Combat HUD
 - Changed: The combat HUD is smaller (82% of its old size) and rearranged. The panels along the bottom line up, and when you field more than four units the panels beside the lance move over to make room.
 - Changed: Unit names over units always show at full size, so you no longer need to hold Alt. Long names wrap to two lines.
