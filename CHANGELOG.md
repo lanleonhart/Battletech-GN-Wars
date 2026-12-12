@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.23 · December 12, 2026
+
 ### Combat
 - Fixed: The MAD-GN's custom beam saber animation.
 
