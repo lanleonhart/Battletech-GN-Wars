@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.24 · December 12, 2026
+
 ### Linux Hotfix
 - Fixed: On Linux, many Mechs, pilots, turrets and parts did not load.
 
