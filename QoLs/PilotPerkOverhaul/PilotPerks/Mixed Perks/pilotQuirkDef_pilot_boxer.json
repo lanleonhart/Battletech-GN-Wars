@@ -2,7 +2,7 @@
     "id": "pilotQuirkDef_pilot_boxer",
     "tag": "pilot_boxer",
     "quirkName": "Boxer",
-    "description": "Prefers to settle things with the 'Mech's fists.\nIn combat: punches +1 Accuracy and +10% damage; kicks -1 Accuracy and -10% damage. Salary +30%.",
+    "description": "Prefers to settle things with the Mech's fists.\nIn combat: punches +1 Accuracy and +10% damage; kicks -1 Accuracy and -10% damage. Salary +30%.",
     "effectData": [
       {
         "durationData": {
@@ -18,8 +18,8 @@
         "effectType": "StatisticEffect",
         "Description": {
           "Id": "Enhanced-Melee-Punch",
-          "Name": "Enhanced-Melee-DMG",
-          "Details": "Melee Damage Modifier",
+          "Name": "Punch Damage Bonus",
+          "Details": "+10% punch damage.",
           "Icon": "uixSvgIcon_equipment_ActuatorArm"
         },
         "nature": "Buff",
@@ -44,8 +44,8 @@
         "effectType": "StatisticEffect",
         "Description": {
           "Id": "PunchAccDebuff",
-          "Name": "Punch Accuracy Penalty",
-          "Details": "Punch Accuracy Reduction",
+          "Name": "Punch Accuracy Bonus",
+          "Details": "+1 Accuracy on punches.",
           "Icon": ""
         },
         "nature": "Buff",
@@ -70,8 +70,8 @@
         "effectType": "StatisticEffect",
         "Description": {
           "Id": "Enhanced-Melee-Punch",
-          "Name": "Enhanced-Melee-DMG",
-          "Details": "Melee Damage Modifier",
+          "Name": "Kick Damage Penalty",
+          "Details": "-10% kick damage.",
           "Icon": "uixSvgIcon_equipment_ActuatorArm"
         },
         "nature": "Buff",
@@ -96,8 +96,8 @@
         "effectType": "StatisticEffect",
         "Description": {
           "Id": "PunchAccDebuff",
-          "Name": "Punch Accuracy Penalty",
-          "Details": "Punch Accuracy Reduction",
+          "Name": "Kick Accuracy Penalty",
+          "Details": "-1 Accuracy on kicks.",
           "Icon": ""
         },
         "nature": "Buff",

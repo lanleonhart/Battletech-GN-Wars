@@ -2,7 +2,7 @@
     "id": "pilotQuirkDef_pilot_taekwondo",
     "tag": "pilot_taekwondo",
     "quirkName": "Taekwondo",
-    "description": "Prefers to fight with the 'Mech's feet.\nIn combat: kicks +1 Accuracy and +10% damage; punches -1 Accuracy and -5% damage. Salary +30%.",
+    "description": "Prefers to fight with the Mech's feet.\nIn combat: kicks +1 Accuracy and +10% damage; punches -1 Accuracy and -5% damage. Salary +30%.",
     "effectData": [
       {
         "durationData": {
@@ -18,8 +18,8 @@
         "effectType": "StatisticEffect",
         "Description": {
           "Id": "Enhanced-Melee-Punch",
-          "Name": "Enhanced-Melee-DMG",
-          "Details": "Melee Damage Modifier",
+          "Name": "Punch Damage Penalty",
+          "Details": "-5% punch damage.",
           "Icon": "uixSvgIcon_equipment_ActuatorArm"
         },
         "nature": "Buff",
@@ -45,7 +45,7 @@
         "Description": {
           "Id": "PunchAccDebuff",
           "Name": "Punch Accuracy Penalty",
-          "Details": "Punch Accuracy Reduction",
+          "Details": "-1 Accuracy on punches.",
           "Icon": ""
         },
         "nature": "Buff",
@@ -70,8 +70,8 @@
         "effectType": "StatisticEffect",
         "Description": {
           "Id": "Enhanced-Melee-Punch",
-          "Name": "Enhanced-Melee-DMG",
-          "Details": "Melee Damage Modifier",
+          "Name": "Kick Damage Bonus",
+          "Details": "+10% kick damage.",
           "Icon": "uixSvgIcon_equipment_ActuatorArm"
         },
         "nature": "Buff",
@@ -96,8 +96,8 @@
         "effectType": "StatisticEffect",
         "Description": {
           "Id": "PunchAccDebuff",
-          "Name": "Punch Accuracy Penalty",
-          "Details": "Punch Accuracy Reduction",
+          "Name": "Kick Accuracy Bonus",
+          "Details": "+1 Accuracy on kicks.",
           "Icon": ""
         },
         "nature": "Buff",

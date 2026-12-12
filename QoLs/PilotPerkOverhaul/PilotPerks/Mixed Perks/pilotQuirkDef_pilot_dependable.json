@@ -2,7 +2,7 @@
   "id": "pilotQuirkDef_pilot_dependable",
   "tag": "pilot_dependable",
   "quirkName": "Dependable",
-  "description": "Always finds a way to come through in a pinch.\nIn combat: +2 Initiative, -5% jam chance, -3 Accuracy on indirect fire. Salary +35%.",
+  "description": "Always finds a way to come through in a pinch.\nIn combat: +2 Initiative, -5% jam chance, -1 Accuracy on indirect fire. Salary +35%.",
   "effectData": [
     {
       "durationData": {
@@ -18,8 +18,8 @@
       "effectType": "StatisticEffect",
       "Description": {
         "Id": "PilotInitiative",
-        "Name": "Improved Initiative",
-        "Details": "Provides + 1 Initiative.",
+        "Name": "Initiative Bonus",
+        "Details": "+2 Initiative.",
         "Icon": "uixSvgIcon_equipment_Cockpit"
       },
       "nature": "Buff",
@@ -42,8 +42,8 @@
       "effectType": "StatisticEffect",
       "Description": {
         "Id": "LocationJam",
-        "Name": "Decreased Jam Chance ",
-        "Details": "Less likely to Jam",
+        "Name": "Decreased Jam Chance",
+        "Details": "Weapons are 5% less likely to jam.",
         "Icon": "uixSvgIcon_ability_mastertactician"
       },
       "statisticData": {
@@ -69,15 +69,15 @@
       "effectType": "StatisticEffect",
       "Description": {
         "Id": "StatusEffect-Indirect_Bonus",
-        "Name": "Improved Indirect Hit Chance",
-        "Details": "Indirect Attacks Have a +1 Acc.",
+        "Name": "Indirect Fire Penalty",
+        "Details": "-1 Accuracy on indirect fire.",
         "Icon": "uixSvgIcon_equipment_TTS"
       },
       "nature": "Buff",
       "statisticData": {
         "statName": "ToHitIndirectModifier",
         "operation": "Float_Add",
-        "modValue": "3.0",
+        "modValue": "1.0",
         "modType": "System.Single"
       }
     }

@@ -2,7 +2,7 @@
     "id": "pilotQuirkDef_pilot_thrustvector",
     "tag": "pilot_thrustvector",
     "quirkName": "Enhanced Thrust Vectoring",
-    "description": "Has precise control of a 'Mech in the air.\nIn combat: +10% jump distance, -1 jump heat, +1 evasion gained when moving. Salary +140%.",
+    "description": "Has precise control of a Mech in the air.\nIn combat: +10% jump distance, -1 jump heat, +1 evasion gained when moving. Salary +40%.",
     "effectData": [
       {
       "durationData": {
@@ -44,8 +44,8 @@
       "effectType": "StatisticEffect",
       "Description": {
         "Id": "StatusEffect-JumpHeat",
-        "Name": "Jump Jets Generate Extra Heat ",
-        "Details": "This Jump Jets generation extra Heat per Hex",
+        "Name": "Reduced Jump Heat",
+        "Details": "-1 jump heat.",
         "Icon": "uixSvgIcon_equipment_ThermalExchanger"
       },
       "nature": "Buff",
@@ -70,8 +70,8 @@
       "effectType": "StatisticEffect",
       "Description": {
         "Id": "GainEvasion",
-        "Name": "Gain Evasive PIPs",
-        "Details": "Gains Additional Evasion Pips While Active.",
+        "Name": "Extra Evasion",
+        "Details": "+1 evasion gained when moving.",
         "Icon": "uixSvgIcon_equipment_Gyro"
       },
       "nature": "Buff",
@@ -86,7 +86,7 @@
     "quirkEffects": [
       {
         "type": "PilotCostFactor",
-        "modifier": 1.4,
+        "modifier": 0.4,
         "secondaryModifier": 0.0,
         "affectedIds": []
       }

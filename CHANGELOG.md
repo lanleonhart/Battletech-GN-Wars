@@ -14,6 +14,47 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Combat
+- Fixed: The MAD-GN's custom beam saber animation.
+
+### Combat HUD
+- Changed: On unit cards with a faction logo, the logo is smaller and the unit name stays on one line.
+- Changed: The extra ability buttons opened by the abilities button now sit in a row above the lance cards.
+- Changed: When a unit's card is closed, its target marks (sensors, ECM, tagged, Narced and others) sit in one row under its name.
+
+### Weapons
+- Changed: The GN Vulcan, GN Vulcan Tau, Beam Spray Gun and Standard Bazooka use new firing sounds.
+
+### Mech Bay
+- Fixed: A Mech mixing standard heat sinks with a double heat sink kit wasn't marked invalid. Now it is.
+- Fixed: The stock Hammer HMR-3M carried a double heat sink kit with standard heat sinks. It now uses standard heat sinks throughout.
+- Fixed: The stock Bullshark BSK-MAZ had double heat sinks without the double heat sink kit. It now has the kit.
+
+### Missions
+- Fixed: Mercenary and pirate factions with no Mechs of their own, such as the Razorback Mercs, could join a battle as the third party and field random Mechs. They are no longer picked.
+
+### Barracks
+- Fixed: 15 pilots had an Inconspicuous, Technician or Ex-ComStar perk that did nothing. These perks now work, including on pilots you have already hired.
+- Fixed: Perk descriptions now match what each perk really does.
+- Fixed: Some perks showed the wrong good or bad color, and LAM Specialist had none.
+- Fixed: Spelling of the Aurigan and Goliath Scorpion background tags.
+
+### Timeline
+- Fixed: Tasks listed out of order when one finished partway through a day. An injury healing in 1D 8H showed below a financial report due in 2D.
+- Fixed: Units whose picture was renamed showed a blank icon on the timeline.
+
+### Shared Space
+- New: HPG Network chat. A new tab in the system view's chat reaches every company online, wherever they are, and its list shows who is online and where.
+- Fixed: Breaking an alliance didn't take you out of that faction's chat channel until you reconnected. Now you leave it at once.
+
+### Star Map
+- Fixed: A planet's Administrator showed the company name instead of the player's Discord name.
+- Fixed: The install check warning showed for installs the server had already cleared.
+
+### Discord
+- Changed: The HyperPulse war report now posts every 30 minutes instead of every 15.
+- New: Registered players get the Recruit role. Players who registered earlier get it too.
+
 ## 0.5.22 · December 11, 2026
 
 ### Combat HUD
