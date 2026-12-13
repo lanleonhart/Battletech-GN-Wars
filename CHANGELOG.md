@@ -14,6 +14,9 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Loading
+- Fixed: Loading a save or starting a new career could hang forever on Linux.
+
 ### Career Start
 - Changed: The GundTECH career start is gone.
 
