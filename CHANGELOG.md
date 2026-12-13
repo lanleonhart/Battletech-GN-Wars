@@ -14,6 +14,29 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Combat HUD
+- Fixed: ECM and sensor icons stay under the unit card when it opens.
+
+### Ammo
+- Balance: AC AP: -10% Damage, 20% Structure Damage.
+- Balance: AC HEAP: -20% Damage, 35% Structure Damage, Double Heat.
+- Changed: AC Zeus: x2 Damage vs VTOLs, x0.75 Damage vs others.
+- Changed: ATM ER: +30% Range.
+- Changed: ATM HE: +25% Damage.
+- Changed: iATM ER: +35% Range.
+- Changed: iATM HE: +35% Damage.
+- Changed: MRM Apollo: +1 Cluster, -1 Accuracy.
+- Changed: AX SRM: x1.5 Armor Damage, no Structure Damage, Acid debuff.
+- Changed: SRM Artemis V: ignores 1 Evasive, tighter Cluster.
+- Changed: SRM Tandem: x0.5 Armor Damage, x1.5 Structure Damage.
+- Balance: MG Incendiary Tracer: 2 Damage, +2 Heat Damage.
+- Fixed: Listen-Kill LRM and SRM are no longer always stopped by AMS.
+- Fixed: LRM Dead-Fire medium range.
+- Fixed: LRM Narc no longer does negative damage.
+- Fixed: Long Tom Suppressant damage reduction.
+- Fixed: Thumper Air-Burst AOE Heat.
+- Changed: Special ammo bins list their effects.
+
 ## 0.5.27 · December 13, 2026
 
 ### Loading
