@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.26 · December 13, 2026
+
 ### Linux
 - Fixed: Started through Steam with Proton, the game could stop after loading reached 100% and never show the main menu.
 
