@@ -14,6 +14,17 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Linux
+- Fixed: On Linux, missions broke a few seconds after loading and the combat screen filled with errors.
+
+### Missions
+- Fixed: Hovercraft could not enter forest. They move through it like wheeled vehicles again.
+- Fixed: After a mission, the system view could open looking straight into the star. It now returns to ship view, facing away from the star.
+
+### Mech Bay
+- Fixed: Stored vehicles such as the Mobile HQ could not be scrapped. Scrapping now removes them and pays out.
+- Fixed: The Nova showed a Supernova picture and the Nova Cat showed a Nova. Each now shows its own picture.
+
 ## 0.5.29 · December 13, 2026
 
 ### Co-op
