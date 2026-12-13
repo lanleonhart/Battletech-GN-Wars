@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.25 · December 12, 2026
+
 ### Star Map
 - New: Civilian Union Class DropShips travel between worlds on a fixed timetable. Each one has a row in the In System list and stays a minute at the main world to dock, unload cargo and prepare to depart.
 - New: Double-click a Union in the list or the view to view it with the camera.
