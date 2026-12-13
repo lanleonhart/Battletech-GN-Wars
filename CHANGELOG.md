@@ -14,6 +14,26 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Linux
+- Fixed: Started through Steam with Proton, the game could stop after loading reached 100% and never show the main menu.
+
+### Star Map
+- Fixed: Time ran three times faster than the chosen travel pace after loading a career with mission time still to add while someone was in the Med Bay.
+- Fixed: The 3D system view switched off after a mission if a nearby ship was jumping when the mission loaded.
+
+### Stores
+- Changed: Stores on Clan-owned worlds now sell to companies at Indifferent standing or better, not only Liked. Clans charge 35% more for everything they sell.
+
+### Mech Lab
+- Fixed: The Panther PNT-9R and Shadow Hawk SHD-2H could show "MISSING Hand Held" and refuse to save.
+
+### Vehicles
+- Fixed: Hovercraft paid full movement costs on water, ice, forest and other rough ground. They now use their own lower costs.
+- Fixed: The armored Mobile HQ and Swiftwind spawned with more armor than they should have.
+
+### Combat HUD
+- Changed: The LOG and CHAT buttons are smaller, closer to the size of the game's own buttons.
+
 ## 0.5.25 · December 12, 2026
 
 ### Star Map
