@@ -14,6 +14,9 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Career Start
+- Changed: The GundTECH career start is gone.
+
 ### Stores
 - Changed: Stores on Clan-owned worlds need Liked standing again, and Clan prices are back to normal.
 
