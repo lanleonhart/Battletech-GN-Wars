@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.28 · December 13, 2026
+
 ### Combat HUD
 - Fixed: ECM and sensor icons stay under the unit card when it opens.
 
