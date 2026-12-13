@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.29 · December 13, 2026
+
 ### Co-op
 - Fixed: The guest's turn could freeze with no unit able to move. The guest now follows the host's initiative and phase every turn.
 - Fixed: A mission could start with the guest in turn-based combat while the host was still in free movement.
