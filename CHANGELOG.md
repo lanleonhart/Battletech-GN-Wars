@@ -19,6 +19,7 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ### Weapons
 - Changed: Listen-Kill LRM and SRM ammo now also improves accuracy by 1, on top of ignoring 1 Evasive charge.
+- Balance: Ultra AC ammo now costs 2.25 times as much as AC ammo of the same size.
 
 ## 0.5.26 · December 13, 2026
 
