@@ -14,6 +14,9 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Stores
+- Changed: Stores on Clan-owned worlds need Liked standing again, and Clan prices are back to normal.
+
 ### Weapons
 - Changed: Listen-Kill LRM and SRM ammo now also improves accuracy by 1, on top of ignoring 1 Evasive charge.
 
