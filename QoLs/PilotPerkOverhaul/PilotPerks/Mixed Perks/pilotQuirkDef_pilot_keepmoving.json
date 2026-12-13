@@ -2,7 +2,7 @@
     "id": "pilotQuirkDef_pilot_keepmoving",
     "tag": "pilot_keepmoving",
     "quirkName": "Keep Moving!",
-    "description": "Always on the run, afraid of being hit while standing still.\nIn combat: +50% run distance, -90% walk distance. Salary +55%.",
+    "description": "Always on the run, afraid of being hit while standing still.\nIn combat: +50% run distance, -50% walk distance. Salary +55%.",
     "effectData": [
       {
         "Description" : {
@@ -27,7 +27,7 @@
         "statisticData" : {
             "statName" : "CBTBE_RunMultiMod",
             "operation" : "Float_Add",
-            "modValue" : "21.0",
+            "modValue" : "3.0",
             "modType" : "System.Single"
         }
       },
@@ -35,7 +35,7 @@
         "Description" : {
             "Id" : "QuirkKeepMovingWalk",
             "Name" : "Keep Moving!",
-            "Details" : "Walk distance -90%.",
+            "Details" : "Walk distance -50%.",
             "Icon" : "UixSvgIcon_specialEquip_System"
         },
         "effectType" : "StatisticEffect",
@@ -54,7 +54,7 @@
         "statisticData" : {
             "statName" : "WalkSpeed",
             "operation" : "Float_Multiply",
-            "modValue" : "0.10",
+            "modValue" : "0.50",
             "modType" : "System.Single"
         }
       }     

@@ -14,6 +14,45 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Star Map
+- New: Civilian Union Class DropShips travel between worlds on a fixed timetable. Each one has a row in the In System list and stays a minute at the main world to dock, unload cargo and prepare to depart.
+- New: Double-click a Union in the list or the view to view it with the camera.
+- Changed: Ship name tags stay close to their world when you zoom out, and the tag for a group of ships grows upward instead of covering the world.
+- Changed: The travel pace buttons sit under the timeline's play button, on a framed plate, for better accessibility.
+- Changed: Systems with two names show only the first, and long names end in "…".
+- Fixed: The planet card kept its old height after the pace buttons and trip time moved out, leaving empty space at the bottom. It is now only as tall as what it shows.
+- Fixed: Worlds flickered to their night side when the camera turned up close.
+- Fixed: The Argo's orbit line jittered when zoomed in.
+- Fixed: The lock-on reticle looked blocky up close.
+- Fixed: Memory slowly grew as other ships came, went and jumped.
+
+### HPG Network
+- New: Right-click a company in another system to open its card.
+- New: A Chat tab in the F9 console during missions.
+- New: Chat tabs light up gold when they have unread messages.
+- New: The In System, Online and Allied lists scroll with the mouse wheel.
+- Changed: An NPC company with five or more ships shows as one row, such as "ComStar Forces ×8".
+
+### Combat HUD
+- Changed: The combat log's button now reads LOG.
+
+### Missions
+- Fixed: The portrait you click to pick your deployment spot showed Darius with the callsign "ROT IN HELL". It now shows the Leopard and reads "DEPLOY".
+
+### Weapons
+- Balance: The PPC makes 26 heat instead of 30.
+
+### Pilots
+- Fixed: Keep Moving! let a Mech run up to 900 m. It now gives +50% run distance and -50% walk distance.
+- Fixed: The pilot Kraken and the Deimos showed each other's portraits.
+
+### Menus
+- Fixed: Arrows, close buttons and minus signs showed as empty squares in the Barracks, planet board, Refit and service record.
+
+### Co-op
+- Fixed: The party list showed an empty square instead of each player's color bar.
+- New: In co-op missions, a CHAT button beside LOG opens a chat window under the combat log for the two commanders.
+
 ## 0.5.24 · December 12, 2026
 
 ### Linux Hotfix
