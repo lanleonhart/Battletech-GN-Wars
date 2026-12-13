@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.27 · December 13, 2026
+
 ### Loading
 - Fixed: Loading a save or starting a new career could hang forever on Linux.
 
