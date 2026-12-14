@@ -14,6 +14,25 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Missions
+- Fixed: The lance screen froze before a mission, and no Mech could be dragged into a slot, if you owned a J. Edgar Light Hover Tank (Cell).
+- Fixed: The Sniper cannon on the Deathstrike turret had the same fault, which could cause errors in missions with that turret.
+
+### Combat HUD
+- Fixed: In co-op the mission HUD could stay unarranged for the first rounds, with the weapon panel over the lance cards. It now sets itself up as soon as deployment ends.
+- Fixed: On ultrawide screens the mission HUD spread across the whole width. It now sits together in the middle, as on a 16:9 screen.
+
+### Co-op
+- Changed: Co-op chat now shows your company name.
+- Fixed: The co-op chat window drifted away from the combat log on some screens. It now stays under it.
+
+### War Map
+- Changed: Winning on a planet your faction already holds alone now fortifies it by half the mission's gain, up from a tenth.
+- Changed: How long a player is shown as active on the War Map increased from 60 to 240 minutes.
+
+### Vehicles
+- Fixed: Vehicles with missing turret armor have been given 85% of their front armor. Vehicles you already own need to be stored and readied again to get it.
+
 ## 0.5.30 · December 13, 2026
 
 ### Linux
