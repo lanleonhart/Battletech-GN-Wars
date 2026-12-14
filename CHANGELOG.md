@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.31 · December 13, 2026
+
 ### Missions
 - Fixed: The lance screen froze before a mission, and no Mech could be dragged into a slot, if you owned a J. Edgar Light Hover Tank (Cell).
 - Fixed: The Sniper cannon on the Deathstrike turret had the same fault, which could cause errors in missions with that turret.
