@@ -14,6 +14,35 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Co-op
+- Fixed: Pressing Eject froze the other player's game. An eject now happens on both machines.
+- Fixed: After an eject, the other player's game could stall for up to 30 seconds before carrying on.
+- Fixed: A unit's turn could end on one machine but not the other, leaving the round stuck.
+- Fixed: The Launch Contract button did not invite your co-op partner. It now sends the invite, the same as picking the contract in the Command Center.
+- Fixed: Your partner's pilots showed blank faces in the roster, the lance briefing and the mission.
+- Fixed: Every co-op mission warned that the two rosters held different units.
+- Fixed: The install check warned about mods that are switched off.
+- Fixed: The guest's game filled its log with the same spawn point line every frame.
+- Fixed: The mission HUD stayed unarranged until the guest's first unit took its turn.
+- Changed: The diagnostic log key (F10) sends at most one log a minute and tells you how long to wait. Pressing it while a log is still sending says so.
+
+### Combat HUD
+- Fixed: On ultrawide screens the combat log and its LOG button ran off the right edge.
+- Changed: The Withdraw button sits level with the LOG and CHAT buttons.
+- Fixed: The co-op chat window was open when a mission started. It now starts closed, and new lines still show in the small window under the combat log.
+
+### Mech Bay
+- New: Scrap several stored Mech parts at once: pick the count with − and +, then confirm once.
+- Fixed: Long chassis names ran off the edge of the stored chassis card. They now shrink to fit.
+- Changed: Vehicle loadouts can no longer be refit. The Vehicles Editable option is off for everyone, since GN vehicles are built to fixed loadouts.
+- Fixed: Mechs carrying Industrial TSM could not fire, which caused a long pause in missions.
+
+### Store
+- Fixed: Opening the store before the lance screen could break the store's Mech panel.
+
+### Discord
+- Fixed: A registered player who was missing the Recruit role only got it when the bot restarted. They now get it straight away.
+
 ## 0.5.31 · December 13, 2026
 
 ### Missions
