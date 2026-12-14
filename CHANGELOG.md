@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.32 · December 14, 2026
+
 ### Co-op
 - Fixed: Pressing Eject froze the other player's game. An eject now happens on both machines.
 - Fixed: After an eject, the other player's game could stall for up to 30 seconds before carrying on.
