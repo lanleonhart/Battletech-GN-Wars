@@ -38,14 +38,14 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ### Star Map
 - New: The planet panel on the star map can be dragged anywhere on screen by clicking and holding it. (Suggested by Drakz)
-- Changed: In the system view, the main world's orbit is drawn in pale green so it's easy to pick out.
+- Changed: In the system view, the main world's orbit is pale green so it's easy to pick out.
 - Changed: Contracts in other systems on the Command Center show the destination beside the skulls, with jumps and days of travel underneath. (Suggested by Kevin G)
 - Fixed: Planets slowly ran out of contracts. Every planet's contracts now refill at the end of each month.
 - Fixed: Pressing Enter to send a chat message no longer opens the deploy window on a priority contract.
 - Fixed: In the system view, the main world always shows its name. In systems with large gas giants it could be left unnamed until clicked.
 
 ### Career
-- Fixed: Coming back from a mission in debt could end the career at once, before you could sell any salvage. You now get the chance to sell first, as in the base game.
+- Fixed: Coming back from a mission in debt could end the career at once, before you could sell any salvage. You can now sell first, as in the base game.
 
 ### Combat
 - Balance: SRM ammo now explodes for 10 damage per missile when hit, up from 8, the same as one SRM shot.
@@ -54,14 +54,14 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 - Fixed: The pilot panel in missions could lose its console backing.
 
 ### Missions
-- Fixed: Units carrying a Light, Medium or Heavy Rifle (such as the J. Edgar Light Hover Tank (Cell)) were refused at deployment and never appeared in missions.
+- Fixed: Units carrying a Light, Medium or Heavy Rifle were refused at deployment and never appeared in missions.
 - Fixed: The Panther PNT-9RALA and Hatamoto-Kaze HTM-27V could be picked for enemy lances but never spawned.
 - Fixed: The Streak SRM 4 and 6, both Kali Yama UAC/20s, the Fluid Gun, the Light TAG and the Taser are recognized correctly when salvaged or bought.
 - Fixed: Choosing the Deep Periphery background no longer records you as from the Rimward Periphery.
 
 ### Discord
-- Changed: On split-control planets, the war report shows a small faction emblem and share over each faction's part of the bar, so the shares no longer run off the edge.
-- Fixed: The HPG War Report now posts every 30 minutes, including quiet half hours with no fighting.
+- Changed: On split-control planets, the war report puts each faction's emblem and share over its part of the bar, so the shares no longer run off the edge.
+- Fixed: The HPG War Report now posts every 30 minutes, including quiet half hours.
 - Fixed: Joining St. Ives now gives you the St. Ives role on Discord, as does any faction whose role uses the faction's full name.
 
 ## 0.5.32 · December 14, 2026
