@@ -20,13 +20,13 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 - Fixed: The store's Mech panel showed the first Mech's equipment on top of the selected Mech's after the first visit to the store.
 
 ### Mech Lab
-- Fixed: 230 items only showed under the All filter. The filter buttons now find them, including most ammo, support weapons, Gauss, Rotary ACs, MMLs, melee weapons, actuators, targeting computers and heat sink kits.
-- Fixed: The most common ammo (AC, Gauss, LRM, SRM, Machine Gun, Flamer and LB-X) also only showed under All. It now shows under its filter button.
+- Fixed: Many items only showed under the All filter, including the most common ammo, support weapons, Gauss, Rotary ACs, MMLs, melee weapons, actuators, targeting computers and heat sink kits. The filter buttons now find them.
 
 ### Mech Bay
 - New: Automatic Mech Assembly career setting. Turn it off to keep complete sets of Mech parts in storage and build them with Ready when you choose. It can be changed mid-career. (Suggested by GreenSnapper)
 - Fixed: Pressing Ready on a complete set of stored Mech parts did nothing. It now builds the Mech.
 - Fixed: Scrapping a vehicle added its built-in parts (engine, tracks, armor and the like) to your Mech Lab inventory, where they could be fitted to Mechs. Only its removable equipment comes back now.
+- Fixed: A vehicle put in storage came back from Ready as an empty hull. Stored vehicles now keep their whole loadout.
 
 ### Provisions
 - New: The timeline shows how long each supply will last: Food Depleted, Water Depleted, Spare Parts Depleted and Medical Supplies Depleted, each with its own crate icon.
@@ -39,13 +39,13 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 ### Star Map
 - New: The planet panel on the star map can be dragged anywhere on screen by clicking and holding it. (Suggested by Drakz)
 - Changed: In the system view, the main world's orbit is pale green so it's easy to pick out.
-- Changed: Contracts in other systems on the Command Center show the destination beside the skulls, with jumps and days of travel underneath. (Suggested by Kevin G)
+- Changed: Contracts in other systems on the Command Center show the employer's crest, destination and skulls, with jumps and days of travel underneath. (Suggested by Kevin G)
 - Fixed: Planets slowly ran out of contracts. Every planet's contracts now refill at the end of each month.
 - Fixed: Pressing Enter to send a chat message no longer opens the deploy window on a priority contract.
-- Fixed: In the system view, the main world always shows its name. In systems with large gas giants it could be left unnamed until clicked.
+- Fixed: In the system view, the main world always shows its name. Next to large gas giants it could be left unnamed.
 
 ### Career
-- Fixed: Coming back from a mission in debt could end the career at once, before you could sell any salvage. You can now sell first, as in the base game.
+- Fixed: Coming back from a mission in debt could end the career before you could sell any salvage. You can now sell first, as in the base game.
 
 ### Combat
 - Balance: SRM ammo now explodes for 10 damage per missile when hit, up from 8, the same as one SRM shot.
@@ -54,15 +54,18 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 - Fixed: The pilot panel in missions could lose its console backing.
 
 ### Missions
-- Fixed: Units carrying a Light, Medium or Heavy Rifle were refused at deployment and never appeared in missions.
+- Fixed: Units carrying a Light, Medium or Heavy Rifle were refused at deployment and never appeared.
 - Fixed: The Panther PNT-9RALA and Hatamoto-Kaze HTM-27V could be picked for enemy lances but never spawned.
 - Fixed: The Streak SRM 4 and 6, both Kali Yama UAC/20s, the Fluid Gun, the Light TAG and the Taser are recognized correctly when salvaged or bought.
 - Fixed: Choosing the Deep Periphery background no longer records you as from the Rimward Periphery.
 
+### Launcher
+- Changed: Collect Logs also packs the game's ModTek folder, so one zip carries every game log.
+
 ### Discord
 - Changed: On split-control planets, the war report puts each faction's emblem and share over its part of the bar, so the shares no longer run off the edge.
 - Fixed: The HPG War Report now posts every 30 minutes, including quiet half hours.
-- Fixed: Joining St. Ives now gives you the St. Ives role on Discord, as does any faction whose role uses the faction's full name.
+- Fixed: Joining St. Ives now gives you the St. Ives role on Discord.
 
 ## 0.5.32 · December 14, 2026
 
