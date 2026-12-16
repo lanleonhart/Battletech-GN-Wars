@@ -699,6 +699,36 @@
 			]
 		},
 		{
+			"ID": "diff_autoassembly",
+			"Name": "Automatic Mech Assembly",
+			"TelemetryEventName": "",
+			"UIOrder": 1,
+			"Tooltip": "On: a Mech is built as soon as you have all of its parts. Off: parts stay in storage, and you build the Mech by pressing Ready on its complete set of parts in the Mech Bay. You can change this during a career.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": false,
+			"DefaultIndex": 0,
+			"Options": [
+				{
+					"ID": "diff_autoassembly_on",
+					"Name": "On",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_autoassembly_off",
+					"Name": "Off",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
 			"ID": "diff_mechDestruction",
 			"Name": "Mech Recovery Chance",
 			"TelemetryEventName": "",

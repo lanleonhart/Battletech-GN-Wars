@@ -21,8 +21,8 @@
         "Tooltip": "Show Energy weapons",
         "Filter": {
           "ComponentTypes": [
-          "Weapon"
-        ],
+            "Weapon"
+          ],
           "Categories": [
             "Energy"
           ]
@@ -33,8 +33,8 @@
         "Tooltip": "Show PPC and Plasma weapons",
         "Filter": {
           "ComponentTypes": [
-          "Weapon"
-        ],
+            "Weapon"
+          ],
           "Categories": [
             "PPC"
           ]
@@ -49,8 +49,8 @@
             "UAC",
             "LBX",
             "HVAC",
-            "Rifle"
-            
+            "Rifle",
+            "RAC"
           ]
         }
       },
@@ -59,11 +59,12 @@
         "Tooltip": "Show Gauss weapons",
         "Filter": {
           "ComponentTypes": [
-          "Weapon"
-        ],
+            "Weapon"
+          ],
           "Categories": [
             "GAUSS",
-          "HAG"
+            "HAG",
+            "Gauss"
           ]
         }
       },
@@ -76,19 +77,19 @@
           ]
         }
       },
-      
       {
         "Icon": "uixSvgIcon_weapon_Missile",
         "Tooltip": "Show SRM, ATM, MRM weapons",
         "Filter": {
           "ComponentTypes": [
-          "Weapon"
-        ],
+            "Weapon"
+          ],
           "Categories": [
             "SRM",
             "RL",
             "MRM",
-            "ATM"
+            "ATM",
+            "MML"
           ]
         }
       },
@@ -97,11 +98,12 @@
         "Tooltip": "Show LRM, and Thunderbolt weapons",
         "Filter": {
           "ComponentTypes": [
-          "Weapon"
-        ],
+            "Weapon"
+          ],
           "Categories": [
             "LRM",
-            "TBOLT"
+            "TBOLT",
+            "MML"
           ]
         }
       },
@@ -110,7 +112,7 @@
         "Tooltip": "Show GN Weapons",
         "Filter": {
           "ComponentTypes": [
-						"Weapon"
+            "Weapon"
           ],
           "Categories": [
             "GN",
@@ -123,14 +125,15 @@
         "Tooltip": "Show HandHeld Weapons",
         "Filter": {
           "ComponentTypes": [
-						"Weapon"
+            "Weapon"
           ],
           "Categories": [
             "BHH",
             "BFW",
             "MHH",
             "EHH",
-            "Melee"
+            "Melee",
+            "HandHeld"
           ]
         }
       },
@@ -139,10 +142,11 @@
         "Tooltip": "Show Support weapons",
         "Filter": {
           "ComponentTypes": [
-          "Weapon"
-        ],
+            "Weapon"
+          ],
           "Categories": [
-            "Support"
+            "Support",
+            "AntiPersonnel"
           ]
         }
       }
@@ -197,7 +201,13 @@
             "LBX",
             "UAC",
             "HVAC",
-            "Rifle"
+            "Rifle",
+            "ACAmmo",
+            "UACAmmo",
+            "RACAmmo",
+            "LBXAmmo",
+            "HVACAmmo",
+            "VehicleAmmo"
           ]
         }
       },
@@ -210,7 +220,8 @@
           ],
           "Categories": [
             "GAUSS",
-            "HAG"
+            "HAG",
+            "GaussAmmo"
           ]
         }
       },
@@ -222,7 +233,8 @@
             "AmmunitionBox"
           ],
           "Categories": [
-            "ART"
+            "ART",
+            "ArtilleryAmmo"
           ]
         }
       },
@@ -236,9 +248,10 @@
           "Categories": [
             "SRM",
             "MRM",
-            "ATM"
-
-            
+            "ATM",
+            "SRMAmmo",
+            "ATMAmmo",
+            "RocketAmmo"
           ]
         }
       },
@@ -250,8 +263,10 @@
             "AmmunitionBox"
           ],
           "Categories": [
-           "TBOLT",
-           "LRM"
+            "TBOLT",
+            "LRM",
+            "LRMAmmo",
+            "HeavyMissileAmmo"
           ]
         }
       },
@@ -263,7 +278,24 @@
             "AmmunitionBox"
           ],
           "Categories": [
-            "Support"
+            "Support",
+            "SupportAmmo",
+            "MGAmmo"
+          ]
+        }
+      },
+      {
+        "Icon": "handslot",
+        "Tooltip": "Show HandHeld weapon ammo",
+        "Filter": {
+          "ComponentTypes": [
+            "AmmunitionBox"
+          ],
+          "Categories": [
+            "BHH",
+            "BFW",
+            "MHH",
+            "EHH"
           ]
         }
       }
@@ -321,12 +353,9 @@
             "HeatSink"
           ],
           "NotCategories": [
-            "EngineHeatBlock",
             "EngineShield",
-            "EnginePart",
             "EngineCore",
-            "Cooling"
-          
+            "EngineSlots"
           ]
         }
       },
@@ -462,13 +491,17 @@
           ],
           "Categories": [
             "Optical Sensors",
-            "Upgrade"
+            "Upgrade",
+            "FCS",
+            "WeaponAttachment",
+            "Misc",
+            "IFF"
           ],
           "NotCategories": [
             "Quirk",
             "Armor",
             "Structure",
-             "Gyro"
+            "Gyro"
           ]
         }
       },
@@ -484,16 +517,17 @@
             "LegHip",
             "LegUpperActuator",
             "LegLowerActuator",
-            "LegFootActuator"
+            "LegFootActuator",
+            "LegActuator"
           ],
           "NotCategories": [
             "Quirk",
             "Armor",
             "Structure",
-              "Quirk",
-              "Armor",
-              "Structure",
-              "HandHeld"
+            "Quirk",
+            "Armor",
+            "Structure",
+            "HandHeld"
           ]
         }
       },
@@ -511,16 +545,17 @@
             "ArmLowerActuator",
             "ArmHandActuator",
             "OmniHandActuator",
-            "OmniLowerActuator"
+            "OmniLowerActuator",
+            "ArmActuator"
           ],
-            "NotCategories": [
-              "Quirk",
-              "Armor",
-              "Structure",
-                "Quirk",
-                "Armor",
-                "Structure",
-                "HandHeld"
+          "NotCategories": [
+            "Quirk",
+            "Armor",
+            "Structure",
+            "Quirk",
+            "Armor",
+            "Structure",
+            "HandHeld"
           ]
         }
       },
@@ -536,9 +571,7 @@
             "MS",
             "Melee"
           ],
-            "NotCategories": [
-              
-          ]
+          "NotCategories": []
         }
       },
       {
@@ -549,10 +582,10 @@
           "ComponentTypes": [
             "Upgrade"
           ],
-            "Categories": [
+          "Categories": [
             "CASE",
             "CASE2",
-            "Hand Held",
+            "HandHeld",
             "HeadOpticMS"
           ],
           "NotCategories": [
