@@ -26,7 +26,7 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 ### Mech Bay
 - New: Automatic Mech Assembly career setting. Turn it off to keep complete sets of Mech parts in storage and build them with Ready when you choose. It can be changed mid-career. (Suggested by GreenSnapper)
 - Fixed: Pressing Ready on a complete set of stored Mech parts did nothing. It now builds the Mech.
-- Fixed: Scrapping or storing a vehicle no longer puts its built-in parts in storage.
+- Fixed: Scrapping a vehicle added its built-in parts (engine, tracks, armor and the like) to your Mech Lab inventory, where they could be fitted to Mechs. Only its removable equipment comes back now.
 
 ### Provisions
 - New: The timeline shows how long each supply will last: Food Depleted, Water Depleted, Spare Parts Depleted and Medical Supplies Depleted, each with its own crate icon.
