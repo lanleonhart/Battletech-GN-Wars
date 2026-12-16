@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.33 · December 16, 2026
+
 ### Store
 - New: The store has a new look: four reels to browse (Mechs, Weapons, Ammo and Equipment), and Discount Dan's Bargains with seven discounted items, restocked every month.
 - Changed: Worlds with no population have no store, so the Store button is greyed out there. Pirate worlds with a Black Market keep it.
