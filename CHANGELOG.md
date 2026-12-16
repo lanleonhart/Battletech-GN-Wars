@@ -14,6 +14,9 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Combat
+- Fixed: Clan armor now includes CASE, as its description says. Clan Ferro-Fibrous and Clan standard armor contain ammo explosions in every location.
+
 ## 0.5.33 · December 16, 2026
 
 ### Store
