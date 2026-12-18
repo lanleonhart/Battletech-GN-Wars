@@ -14,6 +14,9 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Combat
+- Fixed: Called Shot gave its accuracy bonus but did not let you pick a location unless the target was knocked down or shut down. You can now pick any location except the head.
+
 ## 0.5.36 · December 18, 2026
 
 ### Star Map
