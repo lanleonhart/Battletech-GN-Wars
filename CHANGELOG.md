@@ -30,6 +30,7 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 - Fixed: Duels could fill lance slots past the contract's unit limit.
 - Changed: Enemy forces are more varied. A mission never fields the same Mech twice, and at most two of one chassis, where the faction has the units.
 - Changed: Every type of Endo-Steel and Ferro-Fibrous, Clan ones included, can now be salvaged.
+- Fixed: The Hornet HNT-151, Thorn THE-S and Valkyrie VLK-QA and VLK-QF were marked as short-range Mechs, so enemy lances picked them for close-range slots.
 
 ### Mech Bay
 - Fixed: A Mech could carry two ECMs. A Mech now carries at most one each of ECM, active probe, C3 Slave, MASC, Triple-Strength Myomer, Supercharger and Forced Cooler. The Electronic Warfare Suite counts as both ECM and a probe.
@@ -39,6 +40,7 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 - New: Vehicles can be put in storage and made Ready again, keeping their loadout and damage. Scrapping a stored vehicle returns its parts, like scrapping an active one. (Suggested by GreenSnapper)
 - Changed: The Weapons Order window has up and down arrows on each weapon, so you can move it one place per click instead of dragging.
 - Fixed: The stock Commando COM-2D was overweight. It carried a Large Laser where its design has a Medium Laser, and now matches the design.
+- Fixed: Naga II OmniMechs listed their built-in engine, gyro and Endo-Steel under part names that don't exist.
 
 ### Captain's Quarters
 - Fixed: Company Leadership cut the Drop Bay bonuses off with "...". The text column is wider, so every bonus shows in full.
@@ -74,7 +76,7 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 - New: Artillery FASCAM is sold where artillery ammo is sold.
 
 ### Launcher
-- New: Added the community asset bundle for aerospace units and DropShips. The first update downloads it and refreshes the Tanks and Miscellaneous bundles once (about 3 GB). Launcher 2.0.1 is required. Thanks to BloodyDoves for these assets.
+- New: Added the community asset bundle for aerospace units and DropShips. The first update downloads it and refreshes the Tanks and Miscellaneous bundles once (about 3 GB). Launcher 2.0.1 is required. Thanks to BloodyDoves and the CAB for these assets.
 - New: If BattleTech is installed in more than one place, the launcher asks which copy you play and keeps GN Wars up to date in that one.
 
 ## 0.5.33 · December 16, 2026
