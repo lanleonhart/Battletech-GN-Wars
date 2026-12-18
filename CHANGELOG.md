@@ -14,6 +14,9 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Star Map
+- Fixed: On the Command Center, a local contract showed the travel time of the last travel contract you selected. The Travel line now shows In System for local contracts and each travel contract's own days.
+
 ## 0.5.35 · December 18, 2026
 
 ### Launcher
