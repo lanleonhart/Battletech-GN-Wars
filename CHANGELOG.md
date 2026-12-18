@@ -14,6 +14,9 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Launcher
+- Fixed: Most of the 0.5.34 changes were missing from the update, among them the Argo upgrade queue, the Weapons Order arrows, DropShip classes, the store card grid, enemy lance variety, vehicle storage and the Command Center contract names. This update delivers everything listed in the 0.5.34 notes.
+
 ## 0.5.34 · December 18, 2026
 
 ### Combat
