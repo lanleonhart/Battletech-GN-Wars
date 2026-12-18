@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.34 · December 18, 2026
+
 ### Combat
 - Fixed: The 3D wireframe of a unit sometimes showed hovercraft and some other vehicles lying on their side.
 - Fixed: Clan armor now includes CASE, as its description says. Clan Ferro-Fibrous and Clan standard armor contain ammo explosions in every location.
