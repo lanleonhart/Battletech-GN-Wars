@@ -1,14 +1,14 @@
 [
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Dev_Core"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -16,14 +16,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_major, !planet_capital_faction",
+      "tag": "planet_capital_major, !planet_capital_faction, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Dev_Core"
   },
   {
     "conditions": {
-      "tag": "planet_capital_major, !planet_capital_faction",
+      "tag": "planet_capital_major, !planet_capital_faction, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -76,25 +76,28 @@
   },
   {
     "conditions": {
-      "rep": "LIKED"
+      "rep": "LIKED",
+      "tag": "!planet_pop_none"
     },
     "items": "GN_Standing_Liked"
   },
   {
     "conditions": {
-      "rep": "FRIENDLY"
+      "rep": "FRIENDLY",
+      "tag": "!planet_pop_none"
     },
     "items": "GN_Standing_Friendly"
   },
   {
     "conditions": {
-      "rep": "HONORED"
+      "rep": "HONORED",
+      "tag": "!planet_pop_none"
     },
     "items": "GN_Standing_Honored"
   },
   {
     "conditions": {
-      "tag": "planet_econ_industrial",
+      "tag": "planet_econ_industrial, !planet_pop_none",
       "rep": "+INDIFFERENT",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
@@ -102,7 +105,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_econ_industrial",
+      "tag": "planet_econ_industrial, !planet_pop_none",
       "rep": "+LIKED",
       "owner": "AllClans"
     },
@@ -110,7 +113,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_econ_rawmaterials",
+      "tag": "planet_econ_rawmaterials, !planet_pop_none",
       "rep": "+INDIFFERENT",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
@@ -118,7 +121,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_econ_rawmaterials",
+      "tag": "planet_econ_rawmaterials, !planet_pop_none",
       "rep": "+LIKED",
       "owner": "AllClans"
     },
@@ -126,7 +129,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_econ_agricultural",
+      "tag": "planet_econ_agricultural, !planet_pop_none",
       "rep": "+INDIFFERENT",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
@@ -134,7 +137,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_econ_agricultural",
+      "tag": "planet_econ_agricultural, !planet_pop_none",
       "rep": "+LIKED",
       "owner": "AllClans"
     },
@@ -142,7 +145,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_econ_depressed",
+      "tag": "planet_econ_depressed, !planet_pop_none",
       "rep": "+INDIFFERENT",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
@@ -150,7 +153,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_econ_depressed",
+      "tag": "planet_econ_depressed, !planet_pop_none",
       "rep": "+LIKED",
       "owner": "AllClans"
     },
@@ -158,7 +161,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_econ_hightech",
+      "tag": "planet_econ_hightech, !planet_pop_none",
       "rep": "+INDIFFERENT",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
@@ -166,7 +169,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_econ_hightech",
+      "tag": "planet_econ_hightech, !planet_pop_none",
       "rep": "+LIKED",
       "owner": "AllClans"
     },
@@ -174,14 +177,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_World_FactionCapital"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -189,14 +192,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_major, !planet_capital_faction",
+      "tag": "planet_capital_major, !planet_capital_faction, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_World_MajorCapital"
   },
   {
     "conditions": {
-      "tag": "planet_capital_major, !planet_capital_faction",
+      "tag": "planet_capital_major, !planet_capital_faction, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -204,14 +207,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_minor, !planet_capital_faction, !planet_capital_major",
+      "tag": "planet_capital_minor, !planet_capital_faction, !planet_capital_major, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_World_MinorCapital"
   },
   {
     "conditions": {
-      "tag": "planet_capital_minor, !planet_capital_faction, !planet_capital_major",
+      "tag": "planet_capital_minor, !planet_capital_faction, !planet_capital_major, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -219,14 +222,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_bluediamond",
+      "tag": "planet_name_bluediamond, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_BlueDiamond"
   },
   {
     "conditions": {
-      "tag": "planet_name_bluediamond",
+      "tag": "planet_name_bluediamond, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -234,14 +237,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_crossing",
+      "tag": "planet_name_crossing, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Crossing"
   },
   {
     "conditions": {
-      "tag": "planet_name_crossing",
+      "tag": "planet_name_crossing, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -249,14 +252,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_decus",
+      "tag": "planet_name_decus, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Decus"
   },
   {
     "conditions": {
-      "tag": "planet_name_decus",
+      "tag": "planet_name_decus, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -264,14 +267,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_fieferana",
+      "tag": "planet_name_fieferana, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Fieferana"
   },
   {
     "conditions": {
-      "tag": "planet_name_fieferana",
+      "tag": "planet_name_fieferana, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -279,14 +282,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_goshen",
+      "tag": "planet_name_goshen, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Goshen"
   },
   {
     "conditions": {
-      "tag": "planet_name_goshen",
+      "tag": "planet_name_goshen, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -294,14 +297,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_halmyredeans",
+      "tag": "planet_name_halmyredeans, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_HalmyreDeans"
   },
   {
     "conditions": {
-      "tag": "planet_name_halmyredeans",
+      "tag": "planet_name_halmyredeans, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -309,14 +312,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_hassad",
+      "tag": "planet_name_hassad, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Hassad"
   },
   {
     "conditions": {
-      "tag": "planet_name_hassad",
+      "tag": "planet_name_hassad, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -324,14 +327,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_hurik",
+      "tag": "planet_name_hurik, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Hurik"
   },
   {
     "conditions": {
-      "tag": "planet_name_hurik",
+      "tag": "planet_name_hurik, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -339,14 +342,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_icar",
+      "tag": "planet_name_icar, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Icar"
   },
   {
     "conditions": {
-      "tag": "planet_name_icar",
+      "tag": "planet_name_icar, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -354,14 +357,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_ikast",
+      "tag": "planet_name_ikast, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Ikast"
   },
   {
     "conditions": {
-      "tag": "planet_name_ikast",
+      "tag": "planet_name_ikast, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -369,14 +372,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_kigamboni",
+      "tag": "planet_name_kigamboni, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Kigamboni"
   },
   {
     "conditions": {
-      "tag": "planet_name_kigamboni",
+      "tag": "planet_name_kigamboni, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -384,14 +387,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_launam",
+      "tag": "planet_name_launam, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Launam"
   },
   {
     "conditions": {
-      "tag": "planet_name_launam",
+      "tag": "planet_name_launam, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -399,14 +402,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_lonaconing",
+      "tag": "planet_name_lonaconing, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Lonaconing"
   },
   {
     "conditions": {
-      "tag": "planet_name_lonaconing",
+      "tag": "planet_name_lonaconing, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -414,14 +417,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_newolympia",
+      "tag": "planet_name_newolympia, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_NewOlympia"
   },
   {
     "conditions": {
-      "tag": "planet_name_newolympia",
+      "tag": "planet_name_newolympia, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -429,14 +432,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_principia",
+      "tag": "planet_name_principia, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Principia"
   },
   {
     "conditions": {
-      "tag": "planet_name_principia",
+      "tag": "planet_name_principia, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -444,14 +447,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_shibukawa",
+      "tag": "planet_name_shibukawa, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Shibukawa"
   },
   {
     "conditions": {
-      "tag": "planet_name_shibukawa",
+      "tag": "planet_name_shibukawa, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -459,14 +462,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_sierpc",
+      "tag": "planet_name_sierpc, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Sierpc"
   },
   {
     "conditions": {
-      "tag": "planet_name_sierpc",
+      "tag": "planet_name_sierpc, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -474,14 +477,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_tikonov",
+      "tag": "planet_name_tikonov, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Tikonov"
   },
   {
     "conditions": {
-      "tag": "planet_name_tikonov",
+      "tag": "planet_name_tikonov, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -489,14 +492,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_tokasha",
+      "tag": "planet_name_tokasha, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Tokasha"
   },
   {
     "conditions": {
-      "tag": "planet_name_tokasha",
+      "tag": "planet_name_tokasha, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -504,14 +507,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_udibi",
+      "tag": "planet_name_udibi, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Udibi"
   },
   {
     "conditions": {
-      "tag": "planet_name_udibi",
+      "tag": "planet_name_udibi, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -519,14 +522,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_valentina",
+      "tag": "planet_name_valentina, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Valentina"
   },
   {
     "conditions": {
-      "tag": "planet_name_valentina",
+      "tag": "planet_name_valentina, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -534,14 +537,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_yuris",
+      "tag": "planet_name_yuris, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Yuris"
   },
   {
     "conditions": {
-      "tag": "planet_name_yuris",
+      "tag": "planet_name_yuris, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -549,14 +552,14 @@
   },
   {
     "conditions": {
-      "tag": "planet_name_zortman",
+      "tag": "planet_name_zortman, !planet_pop_none",
       "owner": "AuriganDirectorate, AuriganMercenaries, AuriganPirates, AuriganRestoration, Axumite, BaumannGroup, Betrayers, BlackCalderaDefense, BlackWidowCompany, BountyHunterAssociates, Castile, Chainelane, Circinus, ComStar, Davion, Delphi, DuchyOfAndurien, EdCorbu, Elysia, EmeraldDawn, FlakJackals, GrayDeathLegion, Hanse, HostileMercenaries, HouseKhulan, HouseNakano, Illyrian, Ives, JarnFolk, KellHounds, Kurita, Liao, Locals, LocalsBrockwayRefugees, Lothian, MagistracyCentrella, MagistracyOfCanopus, MajestyMetals, Marian, Marik, MasonsMarauders, MercenaryReviewBoard, Moderbjorn, Nautilus, NoFaction, Oberon, Outworld, PaladinProtectionLLC, ProfHorvat, Rasalhague, RazorbackMercs, RedHareRegiment, Rim, SecuritySolutionsInc, SelfEmployed, SelfEmployed_Farah, SelfEmployed_Sumire, SelfEmployed_Yang, SianTriumphant, SteelBeast, Steiner, TaurianConcordat, Template, Tortuga, Unknown, Valkyrate, WordOfBlake"
     },
     "items": "GN_Hub_Zortman"
   },
   {
     "conditions": {
-      "tag": "planet_name_zortman",
+      "tag": "planet_name_zortman, !planet_pop_none",
       "owner": "AllClans",
       "rep": "+LIKED"
     },
@@ -564,42 +567,42 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "AuriganRestoration"
     },
     "items": "GN_Sig_AuriganRestoration"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Axumite"
     },
     "items": "GN_Sig_Axumite"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Castile"
     },
     "items": "GN_Sig_Castile"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Chainelane"
     },
     "items": "GN_Sig_Chainelane"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Circinus"
     },
     "items": "GN_Sig_Circinus"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanBurrock",
       "rep": "+LIKED"
     },
@@ -607,7 +610,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanCloudCobra",
       "rep": "+LIKED"
     },
@@ -615,7 +618,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanCoyote",
       "rep": "+LIKED"
     },
@@ -623,7 +626,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanDiamondShark",
       "rep": "+LIKED"
     },
@@ -631,7 +634,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanFireMandrill",
       "rep": "+LIKED"
     },
@@ -639,7 +642,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanGhostBear",
       "rep": "+LIKED"
     },
@@ -647,7 +650,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanGoliathScorpion",
       "rep": "+LIKED"
     },
@@ -655,7 +658,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanHellsHorses",
       "rep": "+LIKED"
     },
@@ -663,7 +666,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanIceHellion",
       "rep": "+LIKED"
     },
@@ -671,7 +674,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanJadeFalcon",
       "rep": "+LIKED"
     },
@@ -679,7 +682,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanNovaCat",
       "rep": "+LIKED"
     },
@@ -687,7 +690,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanSmokeJaguar",
       "rep": "+LIKED"
     },
@@ -695,7 +698,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanSnowRaven",
       "rep": "+LIKED"
     },
@@ -703,7 +706,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanStarAdder",
       "rep": "+LIKED"
     },
@@ -711,7 +714,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanSteelViper",
       "rep": "+LIKED"
     },
@@ -719,7 +722,7 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ClanWolf",
       "rep": "+LIKED"
     },
@@ -727,140 +730,140 @@
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "ComStar"
     },
     "items": "GN_Sig_ComStar"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Davion"
     },
     "items": "GN_Sig_Davion"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Delphi"
     },
     "items": "GN_Sig_Delphi"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Hanse"
     },
     "items": "GN_Sig_Hanse"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Illyrian"
     },
     "items": "GN_Sig_Illyrian"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Ives"
     },
     "items": "GN_Sig_Ives"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "JarnFolk"
     },
     "items": "GN_Sig_JarnFolk"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Kurita"
     },
     "items": "GN_Sig_Kurita"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Liao"
     },
     "items": "GN_Sig_Liao"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Lothian"
     },
     "items": "GN_Sig_Lothian"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "MagistracyOfCanopus"
     },
     "items": "GN_Sig_MagistracyOfCanopus"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Marian"
     },
     "items": "GN_Sig_Marian"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Marik"
     },
     "items": "GN_Sig_Marik"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Oberon"
     },
     "items": "GN_Sig_Oberon"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Outworld"
     },
     "items": "GN_Sig_Outworld"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Rasalhague"
     },
     "items": "GN_Sig_Rasalhague"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Steiner"
     },
     "items": "GN_Sig_Steiner"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "TaurianConcordat"
     },
     "items": "GN_Sig_TaurianConcordat"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "Tortuga"
     },
     "items": "GN_Sig_Tortuga"
   },
   {
     "conditions": {
-      "tag": "planet_capital_faction",
+      "tag": "planet_capital_faction, !planet_pop_none",
       "owner": "WordOfBlake"
     },
     "items": "GN_Sig_WordOfBlake"

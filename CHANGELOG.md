@@ -14,6 +14,69 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Combat
+- Fixed: The 3D wireframe of a unit sometimes showed hovercraft and some other vehicles lying on their side.
+- Fixed: Clan armor now includes CASE, as its description says. Clan Ferro-Fibrous and Clan standard armor contain ammo explosions in every location.
+- Fixed: MMLs can fire indirectly in LRM mode, and the Clan Arrow IV can fire indirectly. SRM mode stays direct fire only.
+- Fixed: MRMs could fire indirectly.
+- Changed: Clan LRMs can fire indirectly.
+- Balance: FASCAM minefields are larger and hit harder. LRM FASCAM mines cover twice the area, deal 6 damage and 10 stability damage; Augmented deal 10 and 15; artillery FASCAM deals 20 and 20. (Suggested by S-thorup)
+- New: While you place and turn a Mech, the facing arc shows the edges of your firing arc and a band at each weapon's maximum range, with its name and range. This is experimental.
+- Changed: After firing, a Mech keeps its torso turned toward what it shot at instead of swinging back to center to feel more immersive.
+- Fixed: 22 Mech variants, among them the Mongoose MON-66, Catapult CPLT-C4C and Victor VTR-11D, had no armor on parts of their rear torso. Their torso armor is split between front and rear again, with the same total.
+
+### Missions
+- New: In Capture Escort contracts you now control the convoy. In co-op the convoy stays under AI control for now.
+- Fixed: Duels could fill lance slots past the contract's unit limit.
+- Changed: Enemy forces are more varied. A mission never fields the same Mech twice, and at most two of one chassis, where the faction has the units.
+- Changed: Every type of Endo-Steel and Ferro-Fibrous, Clan ones included, can now be salvaged.
+
+### Mech Bay
+- Fixed: A Mech could carry two ECMs. A Mech now carries at most one each of ECM, active probe, C3 Slave, MASC, Triple-Strength Myomer, Supercharger and Forced Cooler. The Electronic Warfare Suite counts as both ECM and a probe.
+- Changed: Ammo in the Mech Lab now has the same color as the weapon that fires it.
+- Fixed: A refit could list one part twice and move it to the wrong place, such as 3 lower leg actuators in one leg and none in the other. Mechs damaged this way are repaired when the career loads.
+- Fixed: Life Support upgrades (Gunnery, Guts, Piloting and Tactics, A and B) accidentally slot into the cockpit.
+- New: Vehicles can be put in storage and made Ready again, keeping their loadout and damage. Scrapping a stored vehicle returns its parts, like scrapping an active one. (Suggested by GreenSnapper)
+- Changed: The Weapons Order window has up and down arrows on each weapon, so you can move it one place per click instead of dragging.
+- Fixed: The stock Commando COM-2D was overweight. It carried a Large Laser where its design has a Medium Laser, and now matches the design.
+
+### Captain's Quarters
+- Fixed: Company Leadership cut the Drop Bay bonuses off with "...". The text column is wider, so every bonus shows in full.
+
+### Engineering
+- New: Argo upgrades can be queued. While one is building, the upgrade popup adds to a queue, including upgrades that need one already queued. Each starts on its own when the one before it finishes and is charged when work starts, so taking one off the queue costs nothing. A ticker across the top of the upgrade screen lists the queue. (Suggested by GreenSnapper)
+- Fixed: With a pilot whose quirk lowers Argo upgrade prices, cancelling an upgrade or buying one while another was building threw an error, left the new upgrade unstarted and kept the price lowered until the game restarted.
+
+### Barracks
+- Fixed: Commander Customization showed two voice pickers. Pronoun is back to He, She and They, and the Voice row sets the voice.
+
+### Star Map
+- Fixed: Blue flickering in Shared Space that got worse after every mission. A company that jumps out now plays its jump once and is gone.
+- Fixed: Civilian DropShips did not come back to the system view after a mission.
+- New: Other companies and civilian traffic in Shared Space can now fly different DropShip classes (Union, Overlord, Fortress, Broadsword, Dosojin and Model 97), with drives that fire while under way.
+- Changed: Civilian ship icons and info cards are 25% larger.
+- Changed: The planet card on the Navigation map now opens on the left side of the screen. You can still drag it anywhere.
+- Fixed: On the Command Center, contracts that need travel now show the faction icon over the jump count and the difficulty over the travel time.
+- Fixed: Contracts that need travel did not show their destination on the Command Center. The destination now sits on its own line above the icon and difficulty.
+- Changed: On the Command Center, the destination and travel time of a contract that needs travel sit just above or below its marker, joined to it by a short line, so it's clear which contract they belong to.
+
+### Settings
+- Fixed: Text piled on top of itself on the Difficulty tab of the in-career Settings menu. It now uses the same layout as New Career, and settings that can only be chosen at career start show as Locked for This Career.
+
+### New Career
+- Changed: Every career start now has 5 or 6 possible starting planets in its own faction's space.
+- Changed: The Luckner and duplicate Steiner career starts are removed.
+
+### Store
+- Fixed: The provisions entries on the Argo timeline (Food Depleted and the others) had no icon. Each now shows its supply's icon.
+- Changed: The store is back to its card grid from before the last update. Discount Dan's Bargains is gone for now.
+- Changed: Only uninhabited worlds have no store. Worlds with a token population now have a small store selling basic ammo, weapons and gear, and Provisions with scarce stock.
+- New: Artillery FASCAM is sold where artillery ammo is sold.
+
+### Launcher
+- New: Added the community asset bundle for aerospace units and DropShips. The first update downloads it and refreshes the Tanks and Miscellaneous bundles once (about 3 GB). Launcher 2.0.1 is required. Thanks to BloodyDoves for these assets.
+- New: If BattleTech is installed in more than one place, the launcher asks which copy you play and keeps GN Wars up to date in that one.
+
 ## 0.5.33 · December 16, 2026
 
 ### Store
