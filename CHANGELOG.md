@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.38 · December 20, 2026
+
 ### Company Bases
 Introducing Company Bases, a way to have your own base of operations and a long-term goal for your company. In the current iteration the full tech tree takes almost a full year in game. Your base will have personnel, Mech bays and storage, as well as a factory to produce goods.
 
