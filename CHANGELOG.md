@@ -14,6 +14,90 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Company Bases
+Introducing Company Bases, a way to have your own base of operations and a long-term goal for your company. In the current iteration the full tech tree takes almost a full year in game. Your base will have personnel, Mech bays and storage, as well as a factory to produce goods.
+
+*Company Bases are experimental and subject to change.*
+
+- New: Company bases. Found a base on a planet whose owner is Friendly with you from the new Base button under Store, build its upgrades one at a time, and find it marked on the star map.
+- New: Build the Command Center for a second build slot, so two upgrades can go up at once.
+- New: Your base's upkeep is paid with your monthly bill.
+- New: Transfers. Once your base has a Warehouse, a shuttle carries Mechs, parts and gear between the Argo and the base while you're in orbit, up to 300 tons each way on a 2-day trip. Mechs from your bays keep their loadout and damage. Provisions need a Logistics Depot.
+- New: Salvage the Argo has no room for can go to your base by civilian DropShip.
+- New: You get a notice when a base upgrade finishes, when the shuttle lands and when a salvage delivery arrives.
+- New: Your other careers can look at the base, but only the career that founded it can build, send the shuttle or make changes.
+- New: You can rename or abandon your base from the Base tab.
+- Changed: The Argo has a storage limit by weight, raised by Structure upgrades. The store won't sell you more than the Argo can hold.
+- Changed: Leaving or switching factions cancels a faction-only base upgrade under way and refunds half its cost.
+- Changed: Planet upgrades are gone, along with their daily income and mission bonus. Bases replace them.
+
+### Trade Hubs
+- New: Surplus Vehicles. Trade Hub worlds that aren't capitals have a new Surplus Vehicles tab in the store, selling 20 vehicles at a discount and 30 vehicle parts, 1 to 3 of each.
+- New: The Surplus Vehicles stock is different on every visit. It restocks when you arrive and again at the end of each month.
+- New: 27 Periphery worlds are now Trade Hubs, with a shipyard, a hiring hall and a black market.
+
+### Combat
+- Fixed: Clan Ultra autocannons fired one shot on double fire and none on single fire. The Inner Sphere UAC/20 had the same fault. Double fire now fires 2 shots and single fire 1.
+- Balance: Clan Ultra autocannons on single fire make half the heat of double fire.
+- Fixed: Mechs moved about 7% farther than they should. Movement now uses the same hex size as melee.
+- Balance: Acid ammo no longer loses damage per shot. It deals 50% more damage to armor and normal damage to internal structure.
+- Fixed: Blackout contracts failed the moment you deployed with fewer than 2 units. The first objective now needs 1.
+- Fixed: When an escort convoy arrived, the lance panel shrank and the convoy's long vehicle names ran into each other.
+- Fixed: Friendly units that arrive mid-mission, such as an escort convoy, had their info card drawn at the center of the map instead of over them.
+
+### Mechs
+- Fixed: The starting Locust LCT-1V, the Locust LCT-1M and the Bull Shark BSK-M3 were missing heat sinks. A Locust you already own needs 4 Standard heat sinks added in the Mech Bay; they weigh nothing.
+- Fixed: The Crimson Langur and the Griffin GRF-4N had no engine.
+- Fixed: The Bull Shark BSK-M3 was 2.5 tons overweight. Its armor now matches its design, and both AC/5s have their own ammo.
+- Fixed: The Cyclops CP-10-HQ and CP-10-Z were missing their built-in battle computer, and the CP-10-HQ its command module.
+- Fixed: The Vindicator VND-1X and Phoenix Hawk PXH-3S had machine guns with no ammo.
+- Changed: The Atlas AS7-D-HT, Black Knight BL-6b-KNT, Highlander HGN-732b and Griffin GRF-4N engines use double heat sinks, matching the ones they carry.
+- Fixed: In Mech Bay storage, the scrap row ran under the Ready button.
+
+### Store
+- Fixed: Some Mechs, such as the Zeus ZEU-X, cost nothing in the store.
+- Changed: Mech parts cost 18% of their chassis price.
+- Changed: 61 Mechs that were priced far too low now cost about the same per ton as other Inner Sphere or Clan Mechs.
+- Changed: Special ammo descriptions now say exactly what each ammo does, with damage changes as percentages.
+- Changed: 36 special ammo boxes have clearer names that say which ammo they hold, such as Canister AC/20 Ammo, Dead-Fire LRM Ammo and LB 10-X Cluster Ammo.
+
+### Contracts
+- New: A won Convoy Ambush has a 1 in 8 chance of a supply crate holding 4 to 8 components and Mech parts, plus provisions.
+- Changed: You can place your own lance at the start of Blackout contracts. (Suggested by Darklon)
+- Fixed: When negotiating a contract, dragging the salvage slider within one step changed your pay. The slider now snaps to whole salvage points, and the bar shows one cell per point.
+- Fixed: Accepting a travel contract while docked for a DropShip overhaul left the Argo with no route. The game now tells you the Argo is in dock, and a stuck save gets its route back when it loads.
+- Fixed: An accepted priority contract dropped off the Command Center after a month change or a reload.
+
+### Company
+- New: Eleven new pilots are up for hire: Reese, Dorfler, Ace, Durascus, Indigo, Moscone, Tetra, Vera, Walsh, Deutrona and Vexar.
+- New: A DropShip overhaul shows on the timeline with a countdown to the day you leave dock.
+- Changed: Life Support grade C no longer lowers morale. Morale recovers by 1 each month toward 28 (by 2 when below 11) in any month without running out of food or water.
+- Fixed: A finished DropShip overhaul showed 35 months of service life after the next month change. It now reads 36 until a full month has passed.
+- Fixed: The "has returned to duty" message could repeat many times while traveling.
+- Changed: Abandoned worlds and worlds with no population have no Hiring Hall.
+- Fixed: With the GN Company Sim off, the Mech Bay 2 and Mech Bay 3 upgrades promised extra repair teams. Those careers repair one Mech at a time in Yang's bay, and the descriptions now say only what the upgrades do.
+
+### F9 Console
+- New: The F9 console has a Blueprint Shop, paid from your War Account, and a Your Blueprints list of the ones you own.
+- Fixed: Buttons no longer cut their labels short.
+- Fixed: The mouse wheel now scrolls lists of clickable rows, such as the Base and Blueprint lists.
+
+### Star Map
+- Fixed: The Argo jumped back and forth in the system view while time ran.
+
+### HPG Chat
+- Fixed: After a server restart, chat stopped working until you restarted the game. It now reconnects within about 90 seconds and says so in every tab.
+
+### Co-op
+- Fixed: On some connections co-op went silent and the game blamed an old build. Co-op now sends smaller packets, and the popup says the other game isn't answering.
+
+### Discord
+- New: #hpg-war-reporting posts a Daily Dispatch at 12:00 UTC and a Frontline Report every 2 hours, covering the last 24 hours of battles.
+- Changed: The planet upgrade, blueprint and factory commands are gone. All of that happens in the game now.
+
+### Launcher
+- Changed: Collect Logs gathers one more log file, so bug reports carry more detail.
+
 ## 0.5.37 · December 18, 2026
 
 ### Combat
