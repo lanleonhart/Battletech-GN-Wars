@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.39 · December 20, 2026
+
 ### Company Bases
 - New: Factory production. Order a blueprint from F9, Factory, Production and a line builds it over and over until you press Remove. 2 lines, 4 with Advanced Manufacturing.
 - New: Everything your factory makes goes to a new Factory Store tab in the store on your base's planet. Other companies can buy from it, and you get 1% of what they pay in your War Account.
