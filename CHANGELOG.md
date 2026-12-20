@@ -23,7 +23,7 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 - New: Base posts: Base Commander (upkeep -10%), Quartermaster (Warehouse upkeep -15%), Factory Foreman (factory 10% faster) and Chief Engineer (bays 25% faster). Posted MechWarriors can't deploy from the Argo.
 
 ### Contracts
-- Changed: Company difficulty is now the average value of your last 8 drops instead of the Mechs you own. Duels don't count.
+- Changed: Company difficulty is now the average value of your last 8 drops instead of the Mechs you own. Duels don't count. Some companies may notice a spike in difficulty.
 - Changed: The skull bar shows difficulty past 10 in a new color instead of staying at 5 skulls.
 
 ### Mech Bay
