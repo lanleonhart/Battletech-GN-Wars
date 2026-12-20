@@ -14,6 +14,27 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Company Bases
+- New: Factory production. Order a blueprint from F9, Factory, Production and a line builds it over and over until you press Remove. 2 lines, 4 with Advanced Manufacturing.
+- New: Everything your factory makes goes to a new Factory Store tab in the store on your base's planet. Other companies can buy from it, and you get 1% of what they pay in your War Account.
+- New: Repair Bay. Build a Mech Repair Facility, then open Repair Bay in the Base tab to repair or refit Mechs stored at your base. Refits use parts from the base's Warehouse. 2 Mechs at a time, 4 with Facility II.
+- New: Argo repairs are 25% faster in orbit over your base, 50% with Mech Repair Facility II.
+- New: Base Staff. Drag engineers onto Repair Bay crews on the Base tab's Staff screen, 5 per bay. They ride the next shuttle down (2 days, Argo in orbit). The Repair Bay needs a crew to work. Posted staff are still paid.
+- New: Base posts: Base Commander (upkeep -10%), Quartermaster (Warehouse upkeep -15%), Factory Foreman (factory 10% faster) and Chief Engineer (bays 25% faster). Posted MechWarriors can't deploy from the Argo.
+
+### Contracts
+- Changed: Company difficulty is now the average value of your last 8 drops instead of the Mechs you own. Duels don't count.
+- Changed: The skull bar shows difficulty past 10 in a new color instead of staying at 5 skulls.
+
+### Mech Bay
+- Fixed: Storing a vehicle and making it Ready again doubled its weapons and equipment. Affected vehicles are repaired when the career loads.
+
+### Barracks
+- Fixed: The Mech Kills tally cut off rows that didn't fit. It now scrolls.
+
+### Co-op
+- Fixed: After enemy reinforcements arrived, the guest could get stuck between rounds while the host showed it was the guest's turn.
+
 ## 0.5.38 · December 20, 2026
 
 ### Company Bases
