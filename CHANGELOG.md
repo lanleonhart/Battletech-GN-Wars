@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.40 · December 21, 2026
+
 ### Provisions
 - Changed: The Argo has one storage limit again, the Cargo Hold on the Provisions page. The separate Argo Storage limit from 0.5.38 is gone, so the store, convoy crates and the base shuttle no longer turn items away for lack of room.
 - Changed: Mechs and vehicles in storage now take Cargo Hold space at 10% of their tonnage, the same as stored components. Mech parts and the Mechs in your bays don't count. The Provisions page lists stored Mechs on their own row.
