@@ -14,6 +14,37 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Provisions
+- Changed: The Argo has one storage limit again, the Cargo Hold on the Provisions page. The separate Argo Storage limit from 0.5.38 is gone, so the store, convoy crates and the base shuttle no longer turn items away for lack of room.
+- Changed: Mechs and vehicles in storage now take Cargo Hold space at 10% of their tonnage, the same as stored components. Mech parts and the Mechs in your bays don't count. The Provisions page lists stored Mechs on their own row.
+- Changed: A full Cargo Hold never blocks a purchase. Whatever doesn't fit is stored off-ship for 1,000 C-Bills a tonne a month.
+- Changed: The first provision warning now comes at 30 days left, then 14 and 5. (Suggested by Hydragyros)
+
+### Company Bases
+- Changed: The Transfers screen's storage gauge now shows the Cargo Hold.
+- Changed: When salvage puts the Cargo Hold over, you can keep it aboard and pay the off-ship fee, ship it to your base, or leave it behind.
+- Fixed: Endo-Steel and Ferro-Fibrous were missing from the Blueprint Shop. They're now there as Advanced blueprints, with Light Endo-Steel, Reinforced Structure, Light, Heavy and Hardened Ferro-Fibrous, and Light and Heavy Armor.
+- Fixed: Vehicle names showed twice in the base's storage and transfer lists. They now show once.
+
+### Contracts
+- Balance: Difficulty now goes up one point for every 7 million C-Bills of average drop value, down from 10 million. A 50 million C-Bill lance moves from difficulty 5 to 7.
+- Fixed: Nuclear Arrow IV, Long Tom, Sniper and Thumper ammo could be loaded into enemy units and then turn up in your salvage. Nuclear ammo no longer appears in salvage.
+
+### Combat
+- Fixed: Careful Maneuvers could drop into the extra abilities row when a pilot had 3 or more abilities. It now always takes a slot in the ability tray.
+- Balance: Plasma Rifle hits now add 14 heat to the target.
+
+### Mech Bay
+- Changed: Automatic Mech Assembly now starts Off. A complete set of parts waits in storage until you press Ready on it in the Mech Bay. Careers that already picked a setting keep it; turn it on or off any time in Settings, Difficulty.
+- Fixed: Stored vehicles were labelled Mech and drawn as a Mech silhouette. They now say Vehicle or Battle Armour, and vehicles show the vehicle icon.
+- Fixed: Storage listed every unit whichever hangar was picked. The Mechs, Vehicles and Battle Armour hangars now each show only their own units.
+
+### Vehicles
+- Balance: The Sturmfeur Heavy Tank with two LRM 20s carries 6 tons of LRM ammo, up from 2.
+
+### Co-op
+- Fixed: On some networks co-op messages from one player were lost, and the host was told the other player had an old build even when both were up to date. Co-op messages are now smaller, and the warning says no reply came from the other game.
+
 ## 0.5.39 · December 20, 2026
 
 ### Company Bases
