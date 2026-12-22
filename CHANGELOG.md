@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.42 · December 22, 2026
+
 ### Discord
 - New: War Record: right-click any member, open Apps, then War Record to see their company's record as a card: lifetime earnings, missions, allies, highest and average difficulty, and their last mission. Only you see it, and it never shows anyone's balance.
 - New: /status tells you whether the war server is up and when the next turn is.
