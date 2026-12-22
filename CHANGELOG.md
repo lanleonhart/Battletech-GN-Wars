@@ -14,6 +14,9 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Mech Bay
+- Fixed: Stored vehicles and Battle Armour never showed in Mech Bay storage, and the Vehicles button left storage for the vehicle bays. In storage, the hangar buttons now show that hangar's stored units.
+
 ## 0.5.41 · December 21, 2026
 
 ### War Map
