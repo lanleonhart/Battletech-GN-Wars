@@ -1,0 +1,19 @@
+{
+  "TargetType": "BehaviorVariableScope",
+  "TargetIDs": [
+    "global",
+    "global_def",
+    "global_ruthless",
+    "global_sensorlock",
+    "personality_aggressive",
+    "personality_disciplined",
+    "personality_qapersonality"
+  ],
+  "Instructions": [
+    {
+      "JSONPath": "$.behaviorVariables[?(@.k == 'Float_AcceptableHeatLevel')].v.floatVal",
+      "Action": "Replace",
+      "Value": 0.3
+    }
+  ]
+}
