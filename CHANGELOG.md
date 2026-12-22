@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.41 · December 21, 2026
+
 ### War Map
 - Changed: Each mission type now moves planetary control by its own share of the usual gain. Solo Duel and Duo Duel 30%, Rescue 40%, Simple Battle 65%, Assassinate, Capture Base and Destroy Base 70%, Defend Base and Three Way Battle 90%, Blackout 110%, Ambush Convoy and Capture Escort 115%, Attack Defend and Fire Mission 130%. A planet's climate cap still limits every mission.
 
