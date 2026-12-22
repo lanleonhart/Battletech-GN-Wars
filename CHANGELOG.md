@@ -14,6 +14,25 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Discord
+- New: War Record: right-click any member, open Apps, then War Record to see their company's record as a card: lifetime earnings, missions, allies, highest and average difficulty, and their last mission. Only you see it, and it never shows anyone's balance.
+- New: /status tells you whether the war server is up and when the next turn is.
+- New: /faction shows a faction's planets and how many it won or lost last turn, its battles, its top threat, companies active today and its leader. Faction names fill in as you type.
+- New: /base shows your base: what's built and building, factory lines, repairs and refits, shipments on the way and what's in storage.
+- New: Faction chat now reaches Discord. Each faction's Discord channel and its chat in the game share their lines both ways: lines from the game show in the channel under the company's name and faction logo, and registered members can answer from Discord. Messages from members who haven't registered stay in Discord.
+- Changed: /world now always shows the planet's full readout, lists the companies present (or None) and shows the planet's picture. Planet names fill in as you type and no longer need the right capitals, in /world and the planet lord commands.
+- Changed: /factionstats now answers in the channel where only you can see it, instead of by DM. It lists the leader, the members and every world, with each world's lord. It no longer fails for large factions or when your DMs are closed.
+- Changed: Removed what was never filled in: /checktreasury, the Ambassador, Special Operative and Council lines in /factionstats, and Faction Influence in /stats.
+- Changed: Bot commands now work in any channel on the server.
+- Fixed: Slower commands could time out and answer nothing at all. Every command now answers, and private answers stay private.
+- Fixed: Some players' names were blank on the war map and in bot replies. Names now come from your name on this server, and blank ones have been filled in.
+
+### Company Bases
+- Balance: The Warehouse now holds 2,500 t, up from 500 t.
+
+### HPG Chat
+- New: Lines sent from your faction's Discord channel show a small Discord icon in place of the faction emblem.
+
 ### Mech Bay
 - Fixed: Stored vehicles and Battle Armour never showed in Mech Bay storage, and the Vehicles button left storage for the vehicle bays. In storage, the hangar buttons now show that hangar's stored units.
 
