@@ -14,6 +14,28 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### War Map
+- Changed: Each mission type now moves planetary control by its own share of the usual gain. Solo Duel and Duo Duel 30%, Rescue 40%, Simple Battle 65%, Assassinate, Capture Base and Destroy Base 70%, Defend Base and Three Way Battle 90%, Blackout 110%, Ambush Convoy and Capture Escort 115%, Attack Defend and Fire Mission 130%. A planet's climate cap still limits every mission.
+
+### Combat
+- Fixed: Enemy AI Mechs ignored their heat limits and kept firing all the way to heat 120, where an ammo explosion was certain. They now stop building heat at about 54, or 66 for pilots with high Guts.
+- Balance: Ammo explodes from heat less often. The chance is now 10% at heat 57, 30% at 69, 50% at 84, 80% at 105, 95% at 120, and certain at 135. It used to be 40% at 60, 60% at 90 and certain at 120. Pilot Guts still lowers it.
+- Balance: Ammo explosions do far less damage. Each round now explodes for at most 1.5 times its tabletop damage, with heat and stability damage cut by the same share. A full box now does: Machine Gun 3,000 to 600, AC/2 1,125 to 135, SRM 1,000 to 300, LRM 480 to 180, AC/20 500 to 150.
+
+### Co-op
+- Fixed: At high ping the guest's game could freeze on an enemy turn, because the enemy's move arrived before the message saying whose turn it was. The turn message now always comes first, and the guest waits for the turn to start before playing the move.
+- Fixed: A turn stuck waiting on a lost move is now cleared after 30 seconds instead of freezing the mission.
+- Changed: A dropped connection now has 75 seconds to recover before the session ends, up from 25. Short drops pause the game instead of ending it.
+- Changed: Joining a co-op game tries again if the first request gets no answer.
+- Fixed: Critical hits could land on different components on each player's screen. They now match.
+- Fixed: A knockdown or shutdown that one player's game missed stayed different for the rest of the mission. It now catches up at the next activation.
+- Fixed: A vehicle or turret could be destroyed on the guest's screen while still fighting on the host's.
+- Fixed: When the guest changed a weapon's firing mode or ammo, the host switched it back and fired the old one.
+- Fixed: A melee attack by a Mech with no support weapons paused for 6 seconds before finishing.
+
+### Company Bases
+- Fixed: The Base tab could come up empty if the Logistics Depot or Mech Repair Facility icon hadn't loaded yet. The tab now opens, but those two icons may still show blank for now.
+
 ## 0.5.40 · December 21, 2026
 
 ### Provisions
