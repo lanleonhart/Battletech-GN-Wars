@@ -4,7 +4,7 @@
 			"ID": "diff_gn_companysim",
 			"Name": "GN Company Sim",
 			"TelemetryEventName": "",
-			"UIOrder": -20,
+			"UIOrder": -21,
 			"Tooltip": "Runs the Argo as a working ship. On: hire engineers and medical staff, keep the hold stocked with food, water, spare parts and medical supplies, pay for the upkeep of six ship systems, and treat injuries by type. Off: the game's own repairs, healing and upkeep, with MechWarriors and Vehicle Crews only. This can't be changed once the career starts.",
 			"Enabled": true,
 			"Visible": true,
@@ -34,7 +34,7 @@
 			"ID": "diff_gn_provuse",
 			"Name": "Provisions Use",
 			"TelemetryEventName": "",
-			"UIOrder": -19,
+			"UIOrder": -20,
 			"Tooltip": "How fast the company uses food, water, spare parts and medical supplies.",
 			"Enabled": true,
 			"Visible": true,
@@ -64,6 +64,68 @@
 					"TelemetryEventDesc": "",
 					"DifficultyValue": 0,
 					"CareerScoreModifier": 0.05,
+					"DifficultyConstants": []
+				}
+			]
+		},
+		{
+			"ID": "diff_gn_meduse",
+			"Name": "Medical Use",
+			"TelemetryEventName": "",
+			"UIOrder": -19,
+			"Tooltip": "How fast the company uses medical supplies, on top of Provisions Use. Most of it goes on treating injured pilots.",
+			"Enabled": true,
+			"Visible": true,
+			"Toggle": false,
+			"StartOnly": true,
+			"DefaultIndex": 3,
+			"Options": [
+				{
+					"ID": "diff_gn_meduse_25",
+					"Name": "25%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.03,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_meduse_50",
+					"Name": "50%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.02,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_meduse_75",
+					"Name": "75%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": -0.01,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_meduse_100",
+					"Name": "Normal",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_meduse_125",
+					"Name": "125%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.01,
+					"DifficultyConstants": []
+				},
+				{
+					"ID": "diff_gn_meduse_150",
+					"Name": "150%",
+					"TelemetryEventDesc": "",
+					"DifficultyValue": 0,
+					"CareerScoreModifier": 0.02,
 					"DifficultyConstants": []
 				}
 			]
