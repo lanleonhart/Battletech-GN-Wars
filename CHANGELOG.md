@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.43 · December 23, 2026
+
 ### UI
 - Changed: The gold buttons are gone. GN's screens now use worn switchgear keys: the F9 console, Barracks, Ship Status, the Command Center, the store, the Mech Bay, Provisions, chat tabs and popups. A chat tab's lamp blinks while it has unread lines.
 
