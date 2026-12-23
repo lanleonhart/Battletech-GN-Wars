@@ -14,6 +14,42 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### UI
+- Changed: The gold buttons are gone. GN's screens now use worn switchgear keys: the F9 console, Barracks, Ship Status, the Command Center, the store, the Mech Bay, Provisions, chat tabs and popups. A chat tab's lamp blinks while it has unread lines.
+
+### Command Center
+- Fixed: Contracts could be taken while the Argo was travelling, which could leave you stuck after the mission. Out of orbit, the board now shows "You must be in orbit to take contracts." Setting a course to a contract in another system still works.
+- Fixed: The board's difficulty skulls were always red and filled only to 5. They now match the contract's details.
+- Changed: With employers that give reputation, pay now takes exactly what salvage and reputation leave, so moving the sliders back and forth no longer wins or loses a little pay.
+
+### Star Map
+- Fixed: Clicking Travel with the 3D system view up could hide the whole interface, timeline and menu included, until you reloaded. The Argo's departure now always finishes and the interface comes back.
+- Fixed: 63 faction-held worlds, Shaun among them, were marked Uninhabited and had no store. They now count as inhabited: a small store with the basics, scarce Provisions, and the contracts an inhabited world gets.
+
+### Provisions
+- New: Setting a course or taking a travel contract warns you when a supply will run out before you arrive, with Open Store, Travel Anyway and Cancel. (Suggested by Hydragyros)
+- New: Career start setting Medical Use, from 25% to 150%, on top of Provisions Use. It sets how fast the company uses medical supplies; most of it goes on treating injured pilots. Careers already running stay at Normal. (Suggested by Darklon)
+
+### Company
+- Changed: Hiring halls offer support staff by planet population: 2 Medical and 2 Engineering staff on small worlds, 3 on medium and 5 on large, with one more Vehicle Crew than that. Worlds with a hiring hall add 2 of each. (Suggested by GreenSnapper)
+
+### Company Bases
+- Fixed: The Factory Store tab didn't show for other players at a planet with a base Factory. It's now always in the store, greyed where no base on the planet has a Factory.
+- Fixed: The shuttle could be sent during a mission. Send it once the mission is over; a trip that lands during a mission unloads after it.
+
+### Mech Bay
+- Fixed: Vehicles kept destroyed weapons and parts after repairs. Repair now replaces destroyed parts at full part price, and the button is always on the vehicle's card, greyed when there's nothing to repair.
+- Fixed: Parts of six Mechs couldn't be scrapped: Cestus CTS-6YD, Falcon FLC-4NF, Hatamoto-Kaze HTM-27V, Panther PNT-9R, Shadow Hawk SHD-2D and Stalker STK-4P. They now scrap and pay like any other.
+
+### Combat HUD
+- Fixed: Lance cards showed the wrong initiative number. They now show the same number as the game and dim once the unit has acted.
+
+### Co-op
+- Changed: Both commanders must be in orbit at the same system to drop together. A guest still flying in gets the brief on arrival, and the host can't deploy until then.
+
+### Balance
+- Balance: The stock LRM 10 takes 2 slots again, like every other LRM 10. (Suggested by Darklon)
+
 ## 0.5.42 · December 22, 2026
 
 ### Discord
