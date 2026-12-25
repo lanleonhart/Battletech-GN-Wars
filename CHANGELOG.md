@@ -2,22 +2,18 @@
 
 <!--
 How to add a line (the publisher reads this file):
-- Each change players will see adds one line under "## Unreleased" in the same commit.
-- Group lines by area (### Combat HUD, ### Missions, ### Captain's Quarters, ### Barracks, ### Star Map, ### Co-op, ### Launcher, ### Discord; add an area when needed).
-- Start each line with New:, Changed:, Balance: or Fixed:. A fix says plainly what was wrong; a change says what changed and how.
-- Dates read month first: March 14, 3025.
-- One short line per change, in plain words. No mod or folder names.
-- "Mech" never takes an apostrophe. At most one "·" per line.
-- Leave out what players never see (builds, logging, clean-up).
-Publishing renames "## Unreleased" to "## <version> · <date>" and posts the notes to Discord.
--->
-
-## Unreleased
+- Each change players will see adds one line under "## Unreleased
 
 ### Company Bases
-- Changed: Civilian DropShips are real ships from the civilian traffic. Hiring one takes the nearest free ship that can carry your cargo off its route, and it flies to you from wherever it is, 3 days or more. Everyone in the system sees it come alongside your Argo under its own name, and it shows in the In System list. It goes back on its route after it leaves you.
-- New: A Rendezvous entry on the timeline counts down to the day your hired DropShip reaches the Argo.
-- Fixed: A hired civilian DropShip could turn up beside the Argo the moment it was hired.
+- Changed: Civilian DropShips are real ships from the civilian traffic. Hiring one takes the nearest free ship that can carry your cargo off its route, and it takes as long to reach you as the same trip would take your Argo.
+- New: Your hired DropShip jumps into your system and flies in from the jump point, so it shows in the In System list under its own name and everyone in the system sees it.
+- New: It comes alongside your Argo on the rendezvous day, stays 36 hours to transfer the cargo, then flies back out to the jump point.
+- New: The timeline counts down to the rendezvous, then to the day the DropShip leaves.
+- Fixed: A hired civilian DropShip could turn up beside the Argo the moment it was hired, or show twice.
+- Fixed: Base notices now pause the game clock while they are open.
+
+### Star Map
+- Fixed: The Argo shook when the camera followed another ship near it.
 
 ## 0.5.44 · December 25, 2026
 
