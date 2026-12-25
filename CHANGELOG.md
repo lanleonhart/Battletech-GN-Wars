@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.45 · December 25, 2026
+
 ### Company Bases
 - Changed: Civilian DropShips are real ships from the civilian traffic. Hiring one takes the nearest free ship that can carry your cargo off its route, and it takes as long to reach you as the same trip would take your Argo.
 - New: Your hired DropShip jumps into your system and flies in from the jump point, so it shows in the In System list under its own name and everyone in the system sees it.
