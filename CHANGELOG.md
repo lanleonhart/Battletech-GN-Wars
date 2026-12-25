@@ -2,7 +2,17 @@
 
 <!--
 How to add a line (the publisher reads this file):
-- Each change players will see adds one line under "## Unreleased
+- Each change players will see adds one line under "## Unreleased" in the same commit.
+- Group lines by area (### Combat HUD, ### Missions, ### Captain's Quarters, ### Barracks, ### Star Map, ### Co-op, ### Launcher, ### Discord; add an area when needed).
+- Start each line with New:, Changed:, Balance: or Fixed:. A fix says plainly what was wrong; a change says what changed and how.
+- Dates read month first: March 14, 3025.
+- One short line per change, in plain words. No mod or folder names.
+- "Mech" never takes an apostrophe. At most one "·" per line.
+- Leave out what players never see (builds, logging, clean-up).
+Publishing renames "## Unreleased" to "## <version> · <date>" and posts the notes to Discord.
+-->
+
+## Unreleased
 
 ### Company Bases
 - Changed: Civilian DropShips are real ships from the civilian traffic. Hiring one takes the nearest free ship that can carry your cargo off its route, and it takes as long to reach you as the same trip would take your Argo.
