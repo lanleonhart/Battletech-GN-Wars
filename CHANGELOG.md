@@ -14,6 +14,48 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Combat
+- New: Torsos move like a pilot is at the controls. While a Mech walks, sprints or jumps, its torso eases back to centre. When the move ends it turns to its last target if that target is still alive, seen and in its firing arc, otherwise to the nearest seen enemy in the arc. After firing it stays on its target until it moves again. Melee and death from above still face forward. Looks only: nothing about hits or rules changes.
+- New: Weapons kick the torso when they fire. Guns on the right side twist it right and guns on the left twist it left, then it springs back; quick shots stack. Big guns kick hardest (an AC/20 or Gauss rifle more than an AC/2), arm-mounted guns more than torso guns, each missile a little, and energy weapons not at all. Centre torso and head weapons don't twist it. Looks only.
+- New: Yang has been up to his devilish tricks. Your own vehicles can now roll out with surprise ammo, as enemy units do. At the start of a mission each of their ammo boxes has a 45% chance to hold another ammo of the same kind and weight. Your vehicles get their own ammo back after the mission. Not in co-op missions.
+
+### Combat HUD
+- Changed: The faction emblem on unit cards sits in the same spot on every card again, at 80% brightness. The automatic fit left some emblems faint and hard to see, and full strength was too bright.
+- Changed: The status marks under unit cards (sight, sensor lock, ECM, Narc, TAG, stealth and the rest) are bigger and easier to read. They line up from the left with no gaps, so a lone mark no longer sits part way along the card.
+- New: Hold Alt and point at a status mark under a unit card to see what it means. The tip opens after 0.2 seconds. The sight and sensor lock marks also say when you don't have them and what that costs your attacks.
+- New: New icons for the sight mark (an eye) and the sensor lock mark (a radar).
+
+### Weapons
+- Fixed: The Brigadier machine guns (+1 and +2) fired 10 shots, double the damage of every other machine gun. They now fire 5 shots like the rest.
+- Fixed: Narc LRM ammo could only be fired by Narc launchers, though it's sold as LRM ammo. LRM launchers now fire it.
+- Balance: Narc LRM hits now stack up to 3 times (+3 to hit). The to-hit bonus used to stack to +10 and the easier-to-detect bonus had no limit. The ammo and box text now describe Narc-homing LRMs.
+- Fixed: The Acid SRM text didn't explain why its bonus drops between turns. It now says each hit adds 5% (up to +25%) and each hit's 5% wears off after the target's next 2 activations, so the total falls as older hits expire.
+
+### Mechs
+- Fixed: The King Crab KGC-0000 carried its left AC/20 in the Left Torso. It's back in the Left Arm, matching the right. King Crabs you already own keep their saved loadout.
+- Fixed: The Command Console description promised controls for a second MechWarrior, which it never had. That line is gone: the Console raises your lance's initiative, as it always did.
+
+### Mech Bay
+- Balance: Scrapping a Mech or vehicle part pays a quarter of what it did. A part that paid 300,000 C-Bills now pays 75,000. Whole Mechs and equipment scrap for the same as before.
+
+### Barracks
+- Fixed: Pilot service records could read "No of 1 recorded kills" or "1 kills in 1 missions". The long-range line is left out when no kill was long-range, and a single kill or mission now reads correctly.
+
+### Flashpoints
+- Fixed: Flashpoints against a story-only enemy, such as the Baumann Group in Of Unknown Origin, showed a false deployment problem warning. The story's own picks are left alone and the warning no longer shows.
+
+### Discord
+- Fixed: GN Wars bot commands didn't work in some channels. They now work in every channel the bot can see.
+
+### Company Bases
+- New: Away from your base, Transfers now hires civilian DropShips to carry cargo either way, fitted Mechs and provisions included. The smallest ship that fits comes from the nearest inhabited world: a Model 97 (500 t), a Union (1,000 t) or a Dosojin (2,000 t). Cargo for the base stays aboard until its ship comes alongside the Argo, and cargo from the base comes aboard only when its ship reaches you; if you move on, it follows you. Each ship charges a fee, and you can watch it come alongside in the system view. Load the items with the arrows, then press Hire the DropShip.
+- New: Pick several items at once in Transfers. Click picks one item, Ctrl-click adds or drops one, and Shift-click picks every item between your last click and this one. The arrows, or the Left and Right keys, then move one of each picked item; hold Shift to move all of each.
+- Changed: Nuclear ammunition blueprints are gone from the Blueprint Shop. Any you own are removed and the price you paid goes back into your War Account. Their production lines stop, and nuclear ammo in Factory stores and Warehouses is removed.
+
+### Coming Features
+- Mix and Match Mech Assembly: build a Mech from parts of its sister variants (same model and weight), using the CustomSalvage mod. It needs time to be tested before it joins the pack.
+- Mech and Mech Part Blueprints for your base's Factory.
+
 ## 0.5.43 · December 23, 2026
 
 ### UI

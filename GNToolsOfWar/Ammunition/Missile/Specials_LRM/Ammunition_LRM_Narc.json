@@ -3,14 +3,14 @@
         "Id": "Ammunition_LRM_Narc",
         "Name": "LRM Ammo",
         "UIName": "NARC",
-        "Details": "Narc pods for the 2-pod Narc Launcher: each pod that hits gives attacks on the target +1 accuracy for its next 2 activations (stacks up to +10) and makes it 5% easier to detect.",
+        "Details": "Narc-homing LRMs: each missile that hits gives attacks on the target +1 accuracy for its next 2 activations and makes it 5% easier to detect, stacking up to 3 times (+3).",
         "Icon": null,
         "Cost": 0,
         "Rarity": 0,
         "Purchasable": false
     },
     "Type": "Normal",
-    "Category": "NARC",
+    "Category": "LRM",
     "AIBattleValue": 70,
     "HeatGenerated": 0,
     "HeatGeneratedModifier": 1,
@@ -25,7 +25,7 @@
                 "useActivationsOfTarget": true,
                 "ticksOnEndOfRound": false,
                 "ticksOnMovements": false,
-                "stackLimit": 10,
+                "stackLimit": 3,
                 "clearedWhenAttacked": false
             },
             "targetingData": {
@@ -78,7 +78,7 @@
                 "useActivationsOfTarget": false,
                 "ticksOnEndOfRound": false,
                 "ticksOnMovements": false,
-                "stackLimit": -1,
+                "stackLimit": 3,
                 "clearedWhenAttacked": false
             },
             "targetingData": {
