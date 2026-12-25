@@ -14,6 +14,11 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Company Bases
+- Changed: Civilian DropShips are real ships from the civilian traffic. Hiring one takes the nearest free ship that can carry your cargo off its route, and it flies to you from wherever it is, 3 days or more. Everyone in the system sees it come alongside your Argo under its own name, and it shows in the In System list. It goes back on its route after it leaves you.
+- New: A Rendezvous entry on the timeline counts down to the day your hired DropShip reaches the Argo.
+- Fixed: A hired civilian DropShip could turn up beside the Argo the moment it was hired.
+
 ## 0.5.44 · December 25, 2026
 
 ### Combat
