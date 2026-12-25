@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.44 · December 25, 2026
+
 ### Combat
 - New: Torsos move like a pilot is at the controls. While a Mech walks, sprints or jumps, its torso eases back to centre. When the move ends it turns to its last target if that target is still alive, seen and in its firing arc, otherwise to the nearest seen enemy in the arc. After firing it stays on its target until it moves again. Melee and death from above still face forward. Looks only: nothing about hits or rules changes.
 - New: Weapons kick the torso when they fire. Guns on the right side twist it right and guns on the left twist it left, then it springs back; quick shots stack. Big guns kick hardest (an AC/20 or Gauss rifle more than an AC/2), arm-mounted guns more than torso guns, each missile a little, and energy weapons not at all. Centre torso and head weapons don't twist it. Looks only.
