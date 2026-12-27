@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.46 · December 27, 2026
+
 ### Support Lances
 - New: A support lance is an extra lance that joins a mission. The game rolls for an allied one and an enemy one separately, so you can get either, both or neither. The chance depends on the mission's difficulty, where each half skull is 1 (5 skulls is 10). Duels never get one.
 - New: Allied support lances can now join you, one at most. Chance by difficulty: 10% at 1 to 3, 15% at 4 and 5, 20% at 6 and 7, 25% at 8 and 9, 30% at 10 and 11, 35% at 12 and 13, 40% at 14 and 15, 45% at 16 and 17, 50% at 18 and 19, and 55% at 20.
