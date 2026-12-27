@@ -14,6 +14,79 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Support Lances
+- New: A support lance is an extra lance that joins a mission. The game rolls for an allied one and an enemy one separately, so you can get either, both or neither. The chance depends on the mission's difficulty, where each half skull is 1 (5 skulls is 10). Duels never get one.
+- New: Allied support lances can now join you, one at most. Chance by difficulty: 10% at 1 to 3, 15% at 4 and 5, 20% at 6 and 7, 25% at 8 and 9, 30% at 10 and 11, 35% at 12 and 13, 40% at 14 and 15, 45% at 16 and 17, 50% at 18 and 19, and 55% at 20.
+- Balance: Enemy support lances now build up with difficulty. None at 1 and 2, then 10% at 3 and 5% more each level: 25% at 6, 45% at 10, up to 65% at 14 and 15. After that it's 70% at 16 and 17, 75% at 18 and 19, and 80% at 20.
+- Balance: A second enemy support lance can only appear from difficulty 15. It rolls after the first one arrives, at the same chance, so you'll meet two in about 42% of missions at difficulty 15 and 64% at 20.
+
+### Missions
+- New: Clans now fight in Stars of 5, and ComStar and Word of Blake in Level IIs of 6, instead of lances of 4. It applies from difficulty 3, to enemies and allies alike. To make up for the extra numbers the units tend to be lighter, so the whole force weighs about the same as a normal lance.
+- Fixed: Missions around difficulty 10 could draw assault lances meant for difficulty 11 to 20. Those mixed Mech and vehicle lances now appear at the difficulty they were built for.
+- Fixed: Most convoys at difficulty 10 were heavy combat vehicles meant for difficulty 11 and up. Difficulty 10 convoys are now trucks and APCs.
+
+### Weapons
+- Changed: LRM FASCAM volleys now lay mines around a target they hit. Before, only missiles that missed and struck the ground laid any. Enemy FASCAM works the same way.
+- Balance: Augmented FASCAM mines now deal 8 stability damage each, down from 15. One move can set off several, and that alone could knock a Mech down. Their damage hasn't changed.
+- Fixed: The PPC Capacitor did nothing. Fitted in the same location as a PPC, it now gives that PPC a Capacitor mode: +25 damage and +25 heat per shot, with a 15% chance to jam. Snub-Nose PPCs gain +15 damage instead.
+
+### Mech Bay
+- Fixed: Mechs couldn't be moved between Mech Bay slots or bays once a company had an extra hangar. They drag as they should again.
+- Fixed: Vehicle parts could show at the bottom of the Mechs list in Storage and be missing from the Vehicles list. Each list now shows only its own units and parts. Nothing was lost.
+
+### Barracks
+- Fixed: The Barracks was slow to open and redrew the whole list each time you clicked a pilot. It opens faster, a pilot's panel opens right away, and a double click no longer closes it again.
+- Fixed: Skill names and labels in the Barracks could be cut off. They now show in full.
+
+### Star Map
+- Fixed: Some worlds looked active with nobody there. A large star center now only means a player or war company is on the world, and it clears once they fight the war somewhere else. An open star map also brings itself up to date about every 10 minutes.
+- Fixed: Searching the star map, for Trade Hub for example, left disputed worlds, contested worlds and worlds with companies lit when they didn't match. Now only matching worlds stay lit.
+- Fixed: Empty worlds captured during the war, Aquileia among them, still counted as Uninhabited, so they had no store or Provisions. A world now counts as inhabited once a faction takes it.
+
+### Provisions
+- Fixed: One injured pilot could drop Medical Supplies from about 100 days left to about 8. The count assumed treatment would never end; it now stops when each pilot recovers. No supplies were lost.
+
+### Store
+- Fixed: Stores sold flamer ammo boxes that no weapon can use, since flamers carry their own ammo. They're gone from every store. Boxes you already own stay in your inventory.
+- Fixed: Clan stores could sell the Woodsman WDM-FB, a placeholder Mech that was never meant to be sold. It and its parts are no longer sold.
+
+### Flashpoints
+- Fixed: Flashpoints against a story-only enemy, such as the Baumann Group in Of Unknown Origin II, could field a placeholder Mech like the Woodsman WDM-FB. Those slots now use local forces instead.
+
+### Player Ranks
+- New: Registered players now earn a rank by fighting in the war. It belongs to your Discord account and covers this war only: it never drops while the war lasts, and everyone starts again at the next one. Everything you've done this war already counts.
+- New: Service is the points total behind your rank. A war victory earns 3, plus 1 at difficulty 10 or higher. Winning the mission that captures a world earns 15 more. Every 4 enemy Mechs your company destroys in a mission earns 1, up to 2 a mission. Winning a contract that doesn't count toward the war earns 1, and only your first 5 of those each day count. Duels earn nothing.
+- New: Up to Sergeant you only need Service. From Master Sergeant up, a rank also needs the milestones listed below. You climb one rank at a time, and you need everything on a rank's line to reach it.
+- New: Your company card shows your rank, what the next one needs and how far along you are. Mission reports tell you when you're promoted or earn a commendation.
+- New: Your Discord role follows your rank. Use /rank to see your progress. A daily report lists promotions and commendations.
+
+### Rank Requirements
+- New: Everyone starts as Recruit. Private needs 20 Service, Corporal 50 and Sergeant 90.
+- New: Master Sergeant needs 140 Service, 10 war victories, 3 worlds fought on.
+- New: Warrant Officer needs 200 Service, 25 Mech kills, 2 weeks served.
+- New: Lieutenant needs 270 Service, 60 Mech kills, 2 weeks served, 1 choice.
+- New: Captain needs 360 Service, 120 Mech kills, 3 weeks served, a win at difficulty 9, 2 choices.
+- New: Major needs 450 Service, 200 Mech kills, 4 weeks served, a win at difficulty 11, 1 capture, 2 choices.
+- New: Colonel needs 560 Service, 320 Mech kills, 5 weeks served, a win at difficulty 12, 2 captures, 2 choices.
+- New: Lieutenant General needs 700 Service, 480 Mech kills, 6 weeks served, a win at difficulty 14, 3 captures, 2 choices.
+- New: Major General needs 880 Service, 650 Mech kills, 7 weeks served, a win at difficulty 16, 4 captures, 3 choices.
+- New: General needs 1,100 Service, 850 Mech kills, 8 weeks served, a win at difficulty 18, 6 captures, 3 choices.
+- New: Choices are goals you pick from a list, so you can climb your own way: captures, worlds held, co-op missions, worlds fought on, a victory streak, control won, or wins against long odds. Your company card and /rank show the numbers for your next rank.
+- New: A week counts as served once you win a war mission in it. Up to 16 Mech kills count per mission.
+
+### Commendations
+- New: Commendations are awards that add extra Service. Some can be earned more than once in a war.
+- New: Iron Wall (10 Service, up to 3 times): win 5 war missions defending the same world, held by your side, while the enemy has at least 10% of it.
+- New: Spearhead (10, up to 3 times): win 3 missions where your faction's support is -10 or worse.
+- New: Brothers in Arms (10, up to 3 times): fly 10 co-op missions with the same partner.
+- New: Hard Duty Ribbon (15): win 10 war missions at difficulty 12 or higher.
+- New: Far Ranger (10): win war missions on worlds of 5 different climates.
+- New: Steady Service (10): serve 4 weeks in a row.
+- New: Every One Home (10, up to 2 times): win 5 missions at difficulty 10 or higher without your side losing a Mech.
+- New: Headhunter (10, up to 2 times): destroy 10 Mechs with head shots, up to 3 counted per mission.
+- New: Death From Above (10): destroy 5 Mechs with Death From Above, up to 2 counted per mission.
+- New: Giant Killer (5, up to 3 times): destroy an assault Mech with a light Mech at difficulty 6 or higher. One a day counts.
+
 ## 0.5.45 · December 25, 2026
 
 ### Company Bases
