@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.47 · December 28, 2026
+
 ### Missions
 - Balance: Buildings in objective missions have far less health at higher difficulties. At difficulty 12 and up, a small building drops from 960 to 300, a medium one from 2,010 to 650 and a large one from 2,460 to 800. Buildings in Defend Base missions keep their old health.
 - Fixed: Normal missions could draw a one-Mech duel lance as the whole enemy force, or as your employer's lance in a Three-Way Battle. Those lances are now kept for duels.
