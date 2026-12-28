@@ -14,6 +14,48 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Missions
+- Balance: Buildings in objective missions have far less health at higher difficulties. At difficulty 12 and up, a small building drops from 960 to 300, a medium one from 2,010 to 650 and a large one from 2,460 to 800. Buildings in Defend Base missions keep their old health.
+- Fixed: Normal missions could draw a one-Mech duel lance as the whole enemy force, or as your employer's lance in a Three-Way Battle. Those lances are now kept for duels.
+- Fixed: Since 0.5.46, ComStar and Word of Blake convoys had grown to six vehicles and Clan convoys to five. Convoys are back to their normal size in escort and ambush missions.
+
+### Contracts
+- Changed: Contracts are no longer Restricted by your reputation with the employer. You can take any contract on offer, whatever its difficulty.
+
+### Support Lances
+- Changed: Friendly support lances now move up beside your lance once enemies are found, about as far from the enemy as you are. They used to stop following at first contact and stay far behind.
+- Changed: Slow allies also move faster to catch up. When an allied Mech or vehicle is more than 300 m from its place beside your lance, its move distance is raised until it can cover ground up to 25% faster than your lance. The slower the unit, the bigger the boost, up to 75%. Units that are already that fast get none, and heat and leg damage still slow them down. The boost ends once they catch up.
+
+### Combat
+- Balance: Enemy and allied AI units now land critical hits at the same rate as you. They were landing them at one fifth of your rate, so expect to lose more engines, weapons and Mechs once your armor is gone.
+- Changed: Enemy and allied AI units no longer fire missiles through their own side. They look for a spot or a target with a clear line, and otherwise hold the missiles and fire everything else.
+- Balance: The "No Sensors" penalty no longer shows up at random, for you or the enemy. Without ECM it was about 1 check in 10 and now almost never happens. Heavy ECM still blocks sensors.
+
+### Vision and Sensors
+- Balance: Every unit now sees 800 m in daylight, up from 600 m. At dusk, at night and in bad weather vision is still shorter.
+- Balance: Vehicle sensors now reach 600 m, up from 225 m and the same as a Mech's. This applies to your vehicles and the enemy's.
+- Balance: Turrets now see 800 m at any time of day, before weather. Their sensors reach 500 m, down from 600 m.
+
+### Weapons
+- Fixed: Long Tom and Sniper Inferno ammo fired a turn late at a marked spot. It now fires right away at your target, like other artillery ammo, so a direct hit also does the weapon's normal damage.
+
+### Co-op
+- Fixed: In co-op, some shots the host called a miss could still do damage on the other player's game, so a Mech could be dead for one player and still fighting for the other. Corrected shots now do the same damage on both.
+
+### Player Bases
+- Fixed: A hired DropShip that missed you could keep starting over if you stayed on the move. It now heads for your destination right away, and the timeline shows the days left instead of "Empty".
+
+### War Map
+- Balance: The reputation a war contract pays you also adds to the planetary control you win. Up to 45 now counts, up from 30. This rewards hard contracts where you negotiate for reputation instead of C-Bills or salvage: a Capture Base win that pays 45 reputation, at 0 support, now earns 28 control, up from 21. Each point above 30 also earns 10 more war currency. Contracts that pay 30 or less are unchanged.
+
+### Provisions
+- Changed: Provisions stock now varies by world and month. Trade Hubs carry about 50% more and capitals 20% to 30% more. Worlds where a supply is scarce stock about twice as much of it as before.
+- New: Trade Hubs and capitals also sell large crates at 10% off: Water (50,000 L), Spare Parts (25 t) and Medical Supplies (25 crates).
+- New: -10 and +10 buttons for buying and selling provisions.
+
+### Mech Bay
+- Fixed: Scrapping Mech parts in Storage sent the list back to the top each time. It now stays where you were.
+
 ## 0.5.46 · December 27, 2026
 
 ### Support Lances
