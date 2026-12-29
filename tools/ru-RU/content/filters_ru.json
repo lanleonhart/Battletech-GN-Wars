@@ -1,0 +1,343 @@
+{
+  "version": "GN Wars 0.5.47",
+  "source": "CustomFilters/GNWarsTabs.json",
+  "tabs": [
+    {
+      "Caption": { "en": "WEAPON", "ru": "ОРУЖИЕ" },
+      "Filter": {
+        "ComponentTypes": ["Weapon"]
+      },
+      "Buttons": [
+        {
+          "Text": { "en": "All", "ru": "Всё" },
+          "Tooltip": { "en": "Show All Weapon", "ru": "Показать всё оружие" },
+          "Filter": {
+            "ComponentTypes": ["Weapon"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_weapon_Energy",
+          "Tooltip": { "en": "Show Energy weapons", "ru": "Показать энергетическое оружие" },
+          "Filter": {
+            "ComponentTypes": ["Weapon"],
+            "Categories": ["Energy"]
+          }
+        },
+        {
+          "Icon": "CATPPC",
+          "Tooltip": { "en": "Show PPC and Plasma weapons", "ru": "Показать пушки-излучатели частиц (ПИЧ) и плазменное оружие" },
+          "Filter": {
+            "ComponentTypes": ["Weapon"],
+            "Categories": ["PPC"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_weapon_Ballistic",
+          "Tooltip": { "en": "Show Autocannons", "ru": "Показать автопушки и танковые орудия (Rifle)" },
+          "Filter": {
+            "Categories": ["AC", "UAC", "LBX", "HVAC", "Rifle", "RAC"]
+          }
+        },
+        {
+          "Icon": "CATGauss",
+          "Tooltip": { "en": "Show Gauss weapons", "ru": "Показать пушки Гаусса" },
+          "Filter": {
+            "ComponentTypes": ["Weapon"],
+            "Categories": ["GAUSS", "HAG", "Gauss"]
+          }
+        },
+        {
+          "Icon": "CATArtillery",
+          "Tooltip": { "en": "Show Artillery", "ru": "Показать артиллерию" },
+          "Filter": {
+            "Categories": ["ART"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_weapon_Missile",
+          "Tooltip": { "en": "Show SRM, ATM, MRM weapons", "ru": "Показать пусковые установки РМД, MRM, ATM, RL и MML" },
+          "Filter": {
+            "ComponentTypes": ["Weapon"],
+            "Categories": ["SRM", "RL", "MRM", "ATM", "MML"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_weapon_Missile",
+          "Tooltip": { "en": "Show LRM, and Thunderbolt weapons", "ru": "Показать пусковые установки РБД, Thunderbolt и MML" },
+          "Filter": {
+            "ComponentTypes": ["Weapon"],
+            "Categories": ["LRM", "TBOLT", "MML"]
+          }
+        },
+        {
+          "Icon": "GN",
+          "Tooltip": { "en": "Show GN Weapons", "ru": "Показать оружие GN" },
+          "Filter": {
+            "ComponentTypes": ["Weapon"],
+            "Categories": ["GN", "GNT"]
+          }
+        },
+        {
+          "Icon": "handslot",
+          "Tooltip": { "en": "Show HandHeld Weapons", "ru": "Показать ручное оружие и оружие ближнего боя" },
+          "Filter": {
+            "ComponentTypes": ["Weapon"],
+            "Categories": ["BHH", "BFW", "MHH", "EHH", "Melee", "HandHeld"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_weapon_Support",
+          "Tooltip": { "en": "Show Support weapons", "ru": "Показать вспомогательное и противопехотное оружие" },
+          "Filter": {
+            "ComponentTypes": ["Weapon"],
+            "Categories": ["Support", "AntiPersonnel"]
+          }
+        }
+      ]
+    },
+    {
+      "Caption": { "en": "AMMO", "ru": "БОЕЗАПАС" },
+      "Filter": {
+        "ComponentTypes": ["AmmunitionBox"]
+      },
+      "Buttons": [
+        {
+          "Text": { "en": "All", "ru": "Все" },
+          "Tooltip": { "en": "Show All Ammos", "ru": "Показать все боеприпасы" }
+        },
+        {
+          "Icon": "GN",
+          "Tooltip": { "en": "Show GN ammo", "ru": "Показать боеприпасы для оружия GN" },
+          "Filter": {
+            "ComponentTypes": ["AmmunitionBox"],
+            "Categories": ["GN", "GNT"]
+          }
+        },
+        {
+          "Icon": "CATPPC",
+          "Tooltip": { "en": "Show Plasma/chemical fuel/ammo", "ru": "Показать боеприпасы для плазменного оружия и топливо для химических лазеров" },
+          "Filter": {
+            "ComponentTypes": ["AmmunitionBox"],
+            "Categories": ["PPC"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_weapon_Ballistic",
+          "Tooltip": { "en": "Show Autocannon ammo", "ru": "Показать боеприпасы для автопушек и танковых орудий" },
+          "Filter": {
+            "ComponentTypes": ["AmmunitionBox"],
+            "Categories": ["AC", "LBX", "UAC", "HVAC", "Rifle", "ACAmmo", "UACAmmo", "RACAmmo", "LBXAmmo", "HVACAmmo", "VehicleAmmo"]
+          }
+        },
+        {
+          "Icon": "CATGauss",
+          "Tooltip": { "en": "Show Gauss ammo", "ru": "Показать боеприпасы для пушек Гаусса" },
+          "Filter": {
+            "ComponentTypes": ["AmmunitionBox"],
+            "Categories": ["GAUSS", "HAG", "GaussAmmo"]
+          }
+        },
+        {
+          "Icon": "CATArtillery",
+          "Tooltip": { "en": "Show Artillery ammo", "ru": "Показать артиллерийские боеприпасы" },
+          "Filter": {
+            "ComponentTypes": ["AmmunitionBox"],
+            "Categories": ["ART", "ArtilleryAmmo"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_weapon_Missile",
+          "Tooltip": { "en": "Show SRM, MRM, and ATM ammo", "ru": "Показать боеприпасы для установок РМД, MRM и ATM, а также неуправляемые ракеты" },
+          "Filter": {
+            "ComponentTypes": ["AmmunitionBox"],
+            "Categories": ["SRM", "MRM", "ATM", "SRMAmmo", "ATMAmmo", "RocketAmmo"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_weapon_Missile",
+          "Tooltip": { "en": "Show LRM, and Thunderbolt ammo", "ru": "Показать боеприпасы для установок РБД и Thunderbolt" },
+          "Filter": {
+            "ComponentTypes": ["AmmunitionBox"],
+            "Categories": ["TBOLT", "LRM", "LRMAmmo", "HeavyMissileAmmo"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_weapon_Support",
+          "Tooltip": { "en": "Show Support weapons ammo", "ru": "Показать боеприпасы для вспомогательного оружия и пулемётов" },
+          "Filter": {
+            "ComponentTypes": ["AmmunitionBox"],
+            "Categories": ["Support", "SupportAmmo", "MGAmmo"]
+          }
+        },
+        {
+          "Icon": "handslot",
+          "Tooltip": { "en": "Show HandHeld weapon ammo", "ru": "Показать боеприпасы для ручного оружия" },
+          "Filter": {
+            "ComponentTypes": ["AmmunitionBox"],
+            "Categories": ["BHH", "BFW", "MHH", "EHH"]
+          }
+        }
+      ]
+    },
+    {
+      "Caption": { "en": "Internals", "ru": "Внутренние узлы" },
+      "Filter": {
+        "ComponentTypes": ["HeatSink", "Upgrade"]
+      },
+      "Buttons": [
+        {
+          "Text": { "en": "all", "ru": "Все" },
+          "Tooltip": { "en": "Show all heatsinks/engine parts", "ru": "Показать все внутренние узлы, включая радиаторы и детали двигателей" }
+        },
+        {
+          "Tag": "",
+          "Icon": "CATEngineCore",
+          "Tooltip": { "en": "Show engine cores", "ru": "Показать ядра двигателей" },
+          "Filter": {
+            "ComponentTypes": ["HeatSink"],
+            "Categories": ["EngineCore"]
+          }
+        },
+        {
+          "Tag": "",
+          "Icon": "CATEngine",
+          "Tooltip": { "en": "Show engines", "ru": "Показать двигатели и их компоненты без систем охлаждения" },
+          "Filter": {
+            "ComponentTypes": ["HeatSink"],
+            "Categories": ["EngineShield", "EnginePart"],
+            "NotCategories": ["Cooling"]
+          }
+        },
+        {
+          "Tag": "",
+          "Icon": "CATHeatsink",
+          "Tooltip": { "en": "Show heatsinks and heat control equipment", "ru": "Показать радиаторы и оборудование для отвода тепла" },
+          "Filter": {
+            "ComponentTypes": ["HeatSink"],
+            "NotCategories": ["EngineShield", "EngineCore", "EngineSlots"]
+          }
+        },
+        {
+          "Icon": "CATArmor",
+          "Tag": "",
+          "Tooltip": { "en": "Show Armor", "ru": "Показать броню" },
+          "Filter": {
+            "ComponentTypes": ["Upgrade"],
+            "Categories": ["Armor"]
+          }
+        },
+        {
+          "Icon": "CATStructure",
+          "Tag": "",
+          "Tooltip": { "en": "Show Structure", "ru": "Показать внутреннюю структуру" },
+          "Filter": {
+            "ComponentTypes": ["Upgrade"],
+            "Categories": ["Structure"],
+            "NotCategories": ["Quirk"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_equipment_Gyro",
+          "Tag": "",
+          "Tooltip": { "en": "Show Gyro", "ru": "Показать гироскопы" },
+          "Filter": {
+            "ComponentTypes": ["Upgrade"],
+            "Categories": ["Gyro"],
+            "NotCategories": ["Quirk"]
+          }
+        }
+      ]
+    },
+    {
+      "Caption": { "en": "Equipment", "ru": "Оборудование" },
+      "Filter": {
+        "ComponentTypes": ["JumpJet", "Upgrade"]
+      },
+      "Buttons": [
+        {
+          "Text": { "en": "all", "ru": "Всё" },
+          "Tooltip": { "en": "Show All Equipment", "ru": "Показать всё оборудование" }
+        },
+        {
+          "Icon": "uixSvgIcon_action_jump",
+          "Tag": "",
+          "Tooltip": { "en": "Show JumpJets", "ru": "Показать прыжковые двигатели и ускорители" },
+          "Filter": {
+            "ComponentTypes": ["JumpJet"],
+            "Categories": ["JumpJets", "Thruster"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_equipment_Cockpit",
+          "Tag": "",
+          "Tooltip": { "en": "Show Cockpits", "ru": "Показать кабины, датчики и системы жизнеобеспечения" },
+          "Filter": {
+            "ComponentTypes": ["Upgrade"],
+            "Categories": ["LifeSupportA", "LifeSupportB", "Cockpit", "SensorsA", "SensorsB", "CockpitMS"],
+            "NotCategories": ["Quirk"]
+          }
+        },
+        {
+          "Icon": "CATEquipStealth",
+          "Tag": "",
+          "Tooltip": { "en": "Show Electronic Warfare", "ru": "Показать средства радиоэлектронной борьбы, антенны и активные зонды" },
+          "Filter": {
+            "ComponentTypes": ["Upgrade"],
+            "Categories": ["HeadAntennaMS", "ECM", "Probe"],
+            "NotCategories": ["Armor", "Cockpit", "CASE", "CASE2", "Optical Sensors", "Hand Held", "Structure", "Quirk", "BackPack", "MSHardpoint", "ArmHandActuator"]
+          }
+        },
+        {
+          "Icon": "CATEquipUpgrades",
+          "Tag": "",
+          "Tooltip": { "en": "Upgrade", "ru": "Показать улучшения, системы управления огнём и модули оружия" },
+          "Filter": {
+            "ComponentTypes": ["Upgrade"],
+            "Categories": ["Optical Sensors", "Upgrade", "FCS", "WeaponAttachment", "Misc", "IFF"],
+            "NotCategories": ["Quirk", "Armor", "Structure", "Gyro"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_equipment_ActuatorLeg",
+          "Tag": "",
+          "Tooltip": { "en": "Show Leg Actutors", "ru": "Показать приводы ног" },
+          "Filter": {
+            "ComponentTypes": ["Upgrade"],
+            "Categories": ["LegHip", "LegUpperActuator", "LegLowerActuator", "LegFootActuator", "LegActuator"],
+            "NotCategories": ["Quirk", "Armor", "Structure", "Quirk", "Armor", "Structure", "HandHeld"]
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_equipment_ActuatorArm",
+          "Tag": "",
+          "Tooltip": { "en": "Show Arm Actuators", "ru": "Показать приводы рук" },
+          "Filter": {
+            "ComponentTypes": ["Upgrade"],
+            "Categories": ["ArmShoulder", "ArmUpperActuator", "ArmLowerActuator", "ArmHandActuator", "OmniHandActuator", "OmniLowerActuator", "ArmActuator"],
+            "NotCategories": ["Quirk", "Armor", "Structure", "Quirk", "Armor", "Structure", "HandHeld"]
+          }
+        },
+        {
+          "Icon": "MSEquip",
+          "Tag": "",
+          "Tooltip": { "en": "Mobile Suit Equipment", "ru": "Показать оборудование мобильных доспехов (Mobile Suit) и модули ближнего боя" },
+          "Filter": {
+            "ComponentTypes": ["Upgrade"],
+            "Categories": ["MS", "Melee"],
+            "NotCategories": []
+          }
+        },
+        {
+          "Icon": "uixSvgIcon_equipment_Generic",
+          "Tag": "",
+          "Tooltip": { "en": "Show other equipment", "ru": "Показать прочее оборудование, включая системы CASE и CASE II" },
+          "Filter": {
+            "ComponentTypes": ["Upgrade"],
+            "Categories": ["CASE", "CASE2", "HandHeld", "HeadOpticMS"],
+            "NotCategories": ["MS", "Armor", "Structure", "Gyro", "LifeSupportA", "LifeSupportB", "Cockpit", "SensorsA", "SensorsB", "LegHip", "LegUpperActuator", "LegLowerActuator", "LegFootActuator", "ArmShoulder", "ArmUpperActuator", "ArmLowerActuator", "ArmHandActuator", "OmniHandActuator", "OmniLowerActuator", "Quirk", "Striker_Packs"]
+          }
+        }
+      ]
+    }
+  ]
+}
