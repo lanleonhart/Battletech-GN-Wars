@@ -1,0 +1,851 @@
+{
+  "BiggerDrops": {
+    "shipUpgrades": [
+      {
+        "en": "Beta Lance 1st Unit Slot",
+        "ru": "Копьё «Бета» — ячейка 1"
+      },
+      {
+        "en": "Unlocks an additional slot for deployment. Allows mechs, and vehicles",
+        "ru": "Открывает дополнительную ячейку для высадки меха или боевой машины."
+      },
+      {
+        "en": "With this we can support dropping an additional combat unit onto the battlefield.",
+        "ru": "Теперь мы сможем высадить на поле боя ещё одну боевую единицу."
+      },
+      {
+        "en": "Beta Lance 2nd Unit Slot",
+        "ru": "Копьё «Бета» — ячейка 2"
+      },
+      {
+        "en": "Beta Lance 3rd Unit Slot",
+        "ru": "Копьё «Бета» — ячейка 3"
+      },
+      {
+        "en": "Beta Lance 4th Unit Slot",
+        "ru": "Копьё «Бета» — ячейка 4"
+      },
+      {
+        "en": "Beta Lance 5th Unit Slot",
+        "ru": "Копьё «Бета» — ячейка 5"
+      },
+      {
+        "en": "Beta Lance 6th Unit Slot",
+        "ru": "Копьё «Бета» — ячейка 6"
+      },
+      {
+        "en": "Alpha Lance 5th Unit Slot",
+        "ru": "Копьё «Альфа» — ячейка 5"
+      },
+      {
+        "en": "Alpha Lance 6th Unit Slot",
+        "ru": "Копьё «Альфа» — ячейка 6"
+      },
+      {
+        "en": "Drop Weight Limit 1",
+        "ru": "Предельная масса десанта 1"
+      },
+      {
+        "en": "This upgrade allows us to increase the drop weight limit even further. <b><color=#F79232>Increases Drop Weight Limit by 50 tons</color></b>",
+        "ru": "Это улучшение позволяет ещё больше увеличить массу десанта. <b><color=#F79232>Увеличивает предельную массу десанта на 50 т</color></b>"
+      },
+      {
+        "en": "With this we can drop further tonnage of mechs onto the battlefield.",
+        "ru": "Теперь мы сможем высаживать на поле боя мехов большей суммарной массы."
+      },
+      {
+        "en": "Drop Weight Limit 2",
+        "ru": "Предельная масса десанта 2"
+      },
+      {
+        "en": "Drop Weight Limit 3",
+        "ru": "Предельная масса десанта 3"
+      },
+      {
+        "en": "Drop Weight Limit 4",
+        "ru": "Предельная масса десанта 4"
+      },
+      {
+        "en": "Drop Weight Limit 5",
+        "ru": "Предельная масса десанта 5"
+      },
+      {
+        "en": "Ultimate Drop Weight Limit",
+        "ru": "Максимальная масса десанта"
+      },
+      {
+        "en": "This upgrade allows us to increase the drop weight limit to its absolute maximum. <b><color=#F79232>Increases Drop Weight Limit by 500 tons</color></b>",
+        "ru": "Это улучшение доводит допустимую массу десанта до максимума. <b><color=#F79232>Увеличивает предельную массу десанта на 500 т</color></b>"
+      },
+      {
+        "en": "Vehicle Drop 3 (retired)",
+        "ru": "Высадка техники 3 (устарело)"
+      },
+      {
+        "en": "Retired: vehicles now drop in any Lance A or Lance B slot. Kept so careers that bought it still load; it keeps its drop tonnage bonus.",
+        "ru": "Улучшение устарело. Теперь технику можно разместить в любой ячейке копья «Альфа» или «Бета». Улучшение сохранено для совместимости с карьерами, в которых его уже купили. Бонус к массе десанта по-прежнему действует."
+      },
+      {
+        "en": "With this we can support dropping an additional combat vehicle onto the battlefield.",
+        "ru": "Теперь мы сможем высадить на поле боя ещё одну боевую машину."
+      },
+      {
+        "en": "Vehicle Drop 4 (retired)",
+        "ru": "Высадка техники 4 (устарело)"
+      }
+    ],
+    "statdesc": [
+      {
+        "en": "Affects non-jump travel times - not shown",
+        "ru": "Влияет на время перелётов без прыжков — не отображается",
+        "note": "Описание скопировано в скрытые статистики высадки и фактически говорит о времени перелёта. В исходнике эти поля помечены hidden."
+      },
+      {
+        "en": "Increases Size of second Lance {RES_VALUE.ToString}%",
+        "ru": "Увеличивает численность второго копья на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Decreases Size of second Lance {RES_VALUE.ToString}%",
+        "ru": "Уменьшает численность второго копья на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Size of second Lance {RES_VALUE.ToString}%",
+        "ru": "Численность второго копья {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Increases Size of first Lance {RES_VALUE.ToString}%",
+        "ru": "Увеличивает численность первого копья на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Decreases Size of first Lance {RES_VALUE.ToString}%",
+        "ru": "Уменьшает численность первого копья на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Size of first Lance {RES_VALUE.ToString}%",
+        "ru": "Численность первого копья {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Increases Player Controlled Pilots by {RES_VALUE.ToString}%",
+        "ru": "Увеличивает число пилотов под управлением игрока на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Decreases Player Controlled Pilots by {RES_VALUE.ToString}%",
+        "ru": "Уменьшает число пилотов под управлением игрока на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Player Controlled Pilots {RES_VALUE.ToString}%",
+        "ru": "Пилоты под управлением игрока {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Increases size of the battle armor lance {RES_VALUE.ToString}%",
+        "ru": "Увеличивает численность копья бронепехоты на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Decreases size of the battle armor lance {RES_VALUE.ToString}%",
+        "ru": "Уменьшает численность копья бронепехоты на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Size of battle armor lance {RES_VALUE.ToString}%",
+        "ru": "Численность копья бронепехоты {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Allows dropping additional combat vehicles {RES_VALUE.ToString}%",
+        "ru": "Позволяет высаживать дополнительные боевые машины {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Increases drop number of additional combat vehicles {RES_VALUE.ToString}%",
+        "ru": "Увеличивает число дополнительных боевых машин в десанте на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Decreases drop number of additional combat vehicles {RES_VALUE.ToString}%",
+        "ru": "Уменьшает число дополнительных боевых машин в десанте на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Increases Max Drop Tonnage by {RES_VALUE.ToString}%",
+        "ru": "Увеличивает предельную массу десанта на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Decreases Max Drop Tonnage by {RES_VALUE.ToString}%",
+        "ru": "Уменьшает предельную массу десанта на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Max Drop Tonnage {RES_VALUE.ToString}%",
+        "ru": "Предельная масса десанта {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Increases size of the mech-only lance {RES_VALUE.ToString}%",
+        "ru": "Увеличивает численность копья из одних мехов на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Decreases size of the mech-only lance {RES_VALUE.ToString}%",
+        "ru": "Уменьшает численность копья из одних мехов на {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Size of mech-only lance {RES_VALUE.ToString}%",
+        "ru": "Численность копья из одних мехов {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Enables pre-mission terrain map",
+        "ru": "Открывает карту местности перед заданием"
+      },
+      {
+        "en": "Pre-mission terrain map set to {RES_VALUE.ToString}%",
+        "ru": "Карта местности перед заданием — {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Disables pre-mission terrain map",
+        "ru": "Скрывает карту местности перед заданием"
+      },
+      {
+        "en": "Pre-mission terrain map {RES_VALUE.ToString}%",
+        "ru": "Карта местности перед заданием {RES_VALUE.ToString}%"
+      },
+      {
+        "en": "Enables pre-mission weather information",
+        "ru": "Показывает сведения о погоде перед заданием"
+      },
+      {
+        "en": "Pre-mission weather information enabled",
+        "ru": "Сведения о погоде перед заданием доступны"
+      },
+      {
+        "en": "Disables pre-mission weather information",
+        "ru": "Скрывает сведения о погоде перед заданием"
+      }
+    ]
+  },
+  "CustomUnits": {
+    "ability": [
+      {
+        "en": "SET DEPLOY POSITION",
+        "ru": "ВЫБРАТЬ МЕСТО ВЫСАДКИ"
+      },
+      {
+        "en": "Set deploy position",
+        "ru": "Выбрать место высадки"
+      },
+      {
+        "en": "REQUEST HOT DROP",
+        "ru": "ВЫЗВАТЬ ПОДКРЕПЛЕНИЕ"
+      },
+      {
+        "en": "Request hot drop unit",
+        "ru": "Запросить высадку подкрепления в бою"
+      }
+    ],
+    "drop_classes": [
+      {
+        "en": "Hybrid Mechs",
+        "ru": "Гибридные мехи"
+      }
+    ],
+    "drop_decorations": [
+      {
+        "en": "HOTDROP",
+        "ru": "ВЫСАДКА В БОЮ"
+      },
+      {
+        "en": "Slot for hotdrop reinforsments",
+        "ru": "Ячейка для подкрепления, высаживаемого в ходе боя"
+      },
+      {
+        "en": "MECH SLOT",
+        "ru": "ЯЧЕЙКА ДЛЯ МЕХА"
+      },
+      {
+        "en": "This type of drop slots can be used for mechs",
+        "ru": "В этой ячейке можно разместить меха"
+      },
+      {
+        "en": "Mobile Suit SLOT",
+        "ru": "ЯЧЕЙКА ДЛЯ МОБИЛЬНОГО ДОСПЕХА"
+      },
+      {
+        "en": "This type of drop slots can be used for Mobile Suits",
+        "ru": "В этой ячейке можно разместить мобильный доспех"
+      },
+      {
+        "en": "VEHICLE SLOT",
+        "ru": "ЯЧЕЙКА ДЛЯ ТЕХНИКИ"
+      },
+      {
+        "en": "This type of drop slots can be used for vehicles",
+        "ru": "В этой ячейке можно разместить боевую машину"
+      }
+    ],
+    "drop_lances": [
+      {
+        "en": "LANCE 1",
+        "ru": "КОПЬЁ 1"
+      },
+      {
+        "en": "Default lance description",
+        "ru": "Стандартное описание копья"
+      },
+      {
+        "en": "LANCE 2",
+        "ru": "КОПЬЁ 2"
+      }
+    ],
+    "drop_layouts": [
+      {
+        "en": "BIGGER DROPS LAYOUT",
+        "ru": "СХЕМА ВЫСАДКИ BIGGER DROPS"
+      },
+      {
+        "en": "Drop layout for BiggerDrops mod",
+        "ru": "Схема высадки для мода BiggerDrops"
+      },
+      {
+        "en": "DEFAULT SIMGAME LAYOUT",
+        "ru": "СТАНДАРТНАЯ СХЕМА ВЫСАДКИ В КАМПАНИИ И КАРЬЕРЕ"
+      },
+      {
+        "en": "Default layout description",
+        "ru": "Стандартное описание схемы высадки"
+      },
+      {
+        "en": "DEFAULT SKIRMISH LAYOUT",
+        "ru": "СТАНДАРТНАЯ СХЕМА ВЫСАДКИ В СТЫЧКЕ"
+      }
+    ],
+    "drop_slots": [
+      {
+        "en": "Mobile Suit / Mech SLOT",
+        "ru": "ЯЧЕЙКА ДЛЯ МОБИЛЬНОГО ДОСПЕХА / МЕХА"
+      },
+      {
+        "en": "This type of drop slots can be used for Mobile Suits or Mechs",
+        "ru": "В этой ячейке можно разместить мобильный доспех или меха"
+      },
+      {
+        "en": "UNIVERSAL SLOT",
+        "ru": "УНИВЕРСАЛЬНАЯ ЯЧЕЙКА"
+      },
+      {
+        "en": "This type of drop slots can be used for mechs and vehicles",
+        "ru": "В этой ячейке можно разместить меха или боевую машину"
+      },
+      {
+        "en": "This type of drop slots can be used for all chassis",
+        "ru": "В этой ячейке можно разместить технику на любом шасси"
+      },
+      {
+        "en": "VEHICLE SLOT",
+        "ru": "ЯЧЕЙКА ДЛЯ ТЕХНИКИ"
+      },
+      {
+        "en": "This type of drop slots can be used for vehicles",
+        "ru": "В этой ячейке можно разместить боевую машину"
+      }
+    ],
+    "hangardefs": [
+      {
+        "en": "BA BAYS",
+        "ru": "ОТСЕКИ БРОНЕПЕХОТЫ"
+      },
+      {
+        "en": "BattleArmor bays",
+        "ru": "Отсеки для бронепехоты"
+      },
+      {
+        "en": "VEHICLE BAYS",
+        "ru": "ОТСЕКИ ТЕХНИКИ"
+      },
+      {
+        "en": "Vehicle bays",
+        "ru": "Отсеки для боевых машин"
+      }
+    ],
+    "piloting_classes": []
+  },
+  "CustomAmmoCategories": {
+    "abilities": [
+      {
+        "en": "EWS PING",
+        "ru": "ИМПУЛЬС EWS"
+      },
+      {
+        "en": "ACTION: Perform a Sensor Lock on all enemies within [FloatParam1] meters, and generates [FloatParam2] Heat for the user. There is a [ActivationCooldown] round cooldown and Ends your Turn.",
+        "ru": "ДЕЙСТВИЕ: датчики захватывают всех противников в радиусе [FloatParam1] м. Нагрев вашей боевой единицы увеличивается на [FloatParam2] ед. Время перезарядки в раундах — [ActivationCooldown]. Завершает ваш ход."
+      },
+      {
+        "en": "ATTACK GROUND",
+        "ru": "ОГОНЬ ПО МЕСТНОСТИ"
+      },
+      {
+        "en": "Use this Ability to Perform an Attack against the Ground. Left Alt + Click on friendly to target Friendly Units.",
+        "ru": "Позволяет вести огонь по выбранной точке на местности. Чтобы выбрать целью союзную боевую единицу, используйте левый Alt + щелчок по ней."
+      }
+    ]
+  },
+  "CustomComponents": {
+    "data": [
+      {
+        "en": "Hand Manipulators allowing Mechs and Mobile Suits to use handheld weapons.",
+        "ru": "Манипуляторы кистей позволяют мехам и мобильным доспехам использовать ручное оружие."
+      },
+      {
+        "en": "HandHeld Weapons",
+        "ru": "Ручное оружие"
+      },
+      {
+        "en": "Hardpoints for Mobile Suit Weapons",
+        "ru": "Узлы крепления оружия мобильных доспехов"
+      },
+      {
+        "en": "MS Hardpoints",
+        "ru": "Узлы крепления мобильных доспехов (MS)"
+      },
+      {
+        "en": "Hardpoints for Mobile Suit CIWS",
+        "ru": "Узлы крепления комплексов ближней обороны (CIWS) мобильных доспехов"
+      },
+      {
+        "en": "CIWS HardPoint",
+        "ru": "Узел крепления CIWS"
+      },
+      {
+        "en": "Omni Hardpoints",
+        "ru": "Модульные узлы крепления Omni"
+      },
+      {
+        "en": "OMNI HardPoint",
+        "ru": "Узел крепления OMNI"
+      }
+    ]
+  },
+  "GN Vehicles": {
+    "DLCVehicles": [],
+    "Internals": [
+      {
+        "en": "Standard BattleMech armor is composed of several layers providing various degrees of protection and support. The first layer is extremely strong titanium alloyed with steel, the result of crystal alignment and radiation treatment, which is also very brittle. The second layer is a ceramic, cubic boron nitride, which combined with a web of artificial diamond fibers acts as a backstop to the steel layer. These two layers rest atop a titanium alloy honeycomb structure which provides support, and a layer of self-sealing polymer sealant which allows for space and underwater operations.",
+        "ru": "Стандартная броня боевого меха состоит из нескольких слоёв. Каждый из них по-своему защищает и укрепляет конструкцию. Первый слой изготовлен из сплава титана и стали. Упорядочение кристаллов и радиационная обработка делают сплав чрезвычайно прочным, но при этом очень хрупким. Второй слой — керамика из кубического нитрида бора. Вместе с сеткой из волокон искусственного алмаза она служит подложкой для стального слоя. Оба слоя опираются на сотовую конструкцию из титанового сплава. Слой самогерметизирующегося полимера позволяет действовать в космосе и под водой."
+      },
+      {
+        "en": "Ferro-Fibrous armor (FF) is a special type of armor used by vehicles and BattleMechs. Utilizing a weave of ferro-steel, ferro-titanium, and diamond weave fibers which boosts the tensile strength of the plating, it provides more protection per ton than standard armor, but takes up more space on the 'Mech or vehicle.\r\n\r\nArmor tonnage gets reduced by <b>1/12</b> while taking up <b>14</b> Ferro-Fibrous slots.",
+        "ru": "Ферроволоконная броня (FF) применяется на боевых машинах и мехах. Переплетение волокон ферростали, ферротитана и алмазных нитей повышает прочность бронеплит на разрыв. При равной массе такая броня защищает лучше стандартной, но занимает больше места в конструкции меха или машины.\r\n\r\nМасса брони уменьшается на <b>1/12</b>. Для ферроволоконной брони требуется <b>14</b> ячеек.",
+        "note": "Обе версии ферроволоконной брони используют это описание. В тексте указано снижение на 1/12, в параметрах обеих версий задан ArmorFactor 0.89. Оставлена исходная дробь."
+      },
+      {
+        "en": "Continuous band of treads or track plates that a vehicle uses for propulsion.",
+        "ru": "Замкнутая лента из траков или гусеничных пластин, которая приводит машину в движение."
+      },
+      {
+        "en": "Uses fans to create an air cushion of high pressure beneath a vehicle, allowing it to lift slightly off the ground.",
+        "ru": "Вентиляторы создают под днищем воздушную подушку высокого давления, благодаря которой машина слегка приподнимается над землёй."
+      },
+      {
+        "en": "An enclosed space where passengers and operators sit and work, with its specific design depending on the vehicle's purpose",
+        "ru": "Закрытый отсек для экипажа и пассажиров. Его устройство зависит от назначения машины."
+      },
+      {
+        "en": "A designated location for storage on a vehicle.",
+        "ru": "Грузовой отсек машины."
+      },
+      {
+        "en": "Cellular Ammunition Storage Equipment designed to contain and redirect internal ammunition explosions. While it cannot prevent structural loss of the vehicle, CASE protects critical systems and crew from catastrophic chain reactions.",
+        "ru": "Ячеистая система хранения боеприпасов (CASE) локализует взрыв боезапаса и отводит взрывную волну наружу. CASE не предотвращает повреждение внутренней структуры машины, но защищает экипаж и важнейшие системы от катастрофической цепной детонации."
+      },
+      {
+        "en": "Clan-grade Cellular Ammunition Storage Equipment engineered to vent the force of an ammunition cook-off outward through armored blow-out channels, preventing internal explosions from destroying the crew compartment. Significantly lighter and more efficient than Inner Sphere equivalents.",
+        "ru": "Ячеистая система хранения боеприпасов Кланов (CASE) при детонации боезапаса отводит взрывную волну наружу через бронированные каналы с вышибными панелями. Это спасает отсек экипажа от разрушения. Система значительно легче и эффективнее аналогов Внутренней Сферы."
+      },
+      {
+        "en": "A comparment to transport infantry onto the battlefield",
+        "ru": "Отсек для доставки пехоты на поле боя",
+        "note": "Одинаковое описание указано в Infantry Compartment и Communication Suite. Для комплекта связи оно, вероятно, ошибочно."
+      },
+      {
+        "en": "A compact fire-control system integrating targeting sensors, ballistic calculators, and stabilization hardware. Improves weapon aiming precision by coordinating rangefinding, motion prediction, and weapon harmonization.",
+        "ru": "Компактная система управления огнём объединяет датчики наведения, баллистические вычислители и стабилизаторы. Согласованная работа дальномеров, систем расчёта упреждения и сведения оружия повышает точность наведения."
+      },
+      {
+        "en": "A suite of short- and medium-range sensor devices including radar, thermal imagers, passive detectors, and battlefield awareness receivers. Provides the vehicle with situational detection, target acquisition, and threat tracking.",
+        "ru": "Комплекс датчиков ближнего и среднего радиуса действия включает радар, тепловизоры, пассивные детекторы и приёмники данных о боевой обстановке. Позволяет экипажу обнаруживать и захватывать цели, а также отслеживать угрозы."
+      },
+      {
+        "en": "Rotational turret assembly housing the vehicle’s primary weapons. Includes traverse motors, stabilization gyros, and armored mantlets, allowing rapid and continuous engagement of targets across a wide firing arc.",
+        "ru": "Вращающаяся башня с основным вооружением машины. Приводы поворота, гироскопические стабилизаторы и бронированные маски орудий позволяют быстро открывать и непрерывно вести огонь по целям в широком секторе."
+      },
+      {
+        "en": "A wheeled propulsion system uses wheels to convert rotational force into linear motion for ground-based movement.",
+        "ru": "Колёсный движитель преобразует вращение колёс в поступательное движение машины по земле."
+      }
+    ],
+    "VehicleChassisDef": [],
+    "VehicleDef": [],
+    "VehicleEngines": [
+      {
+        "en": "An older technology still encountered occasionally, particularly in the Periphery, fission engines use nuclear fission by splitting heavy atoms for energy. Most often, the goal is thermal energy used to drive either a gas or steam turbine to generate electrical power which is then harnessed for various ends.",
+        "ru": "Двигатели на основе ядерного деления — устаревшая технология, которая ещё изредка встречается, особенно на Периферии. Энергию получают при делении ядер тяжёлых атомов. Обычно выделяющееся тепло приводит в действие газовую или паровую турбину, а та вращает генератор. Выработанную электроэнергию используют для различных нужд."
+      },
+      {
+        "en": "Fuel cell engines are primarily used in civilian applications like rail systems, personal transport, and IndustrialMechs. These engines generate electrical power by combining two suitable reactants (a fuel and an oxidizer) in a controlled pair of redox reactions, providing power to operate the vehicle's propulsion and other electrical systems. A fuel cell engine has several advantages over the typical internal combustion engine. A fuel cell system is usually about 40% lighter than a comparable internal combustion engine. ",
+        "ru": "Силовые установки на топливных элементах применяются в основном в гражданской технике, например на железной дороге, в личном транспорте и на промышленных мехах. В топливных элементах под контролем системы протекают сопряжённые окислительно-восстановительные реакции с участием топлива и окислителя. Вырабатываемая электроэнергия питает ходовую часть и другие электрические системы машины. У такой установки есть ряд преимуществ перед обычным двигателем внутреннего сгорания. В частности, она обычно на 40% легче сопоставимого двигателя внутреннего сгорания. "
+      },
+      {
+        "en": "The fusion engine is capable of powering 'Mechs, aerospace fighters, and other vehicles. Fusion engines function by harnessing the power of a fusion reaction, as occurs in the core of the Sun. A BattleMech's fusion engine can usually last for decades on a few kilograms of hydrogen. Unlike the research reactors of the real world, a BattleMech's fusion engine runs on light hydrogen, protium, rather than hydrogen's heavier isotopes deuterium and tritium.",
+        "ru": "Термоядерный двигатель может снабжать энергией мехов, аэрокосмические истребители и другую технику. Он использует энергию реакции термоядерного синтеза, подобной той, что идёт в ядре Солнца. Боевому меху обычно хватает нескольких килограммов водорода на десятилетия работы. В отличие от реальных исследовательских реакторов, термоядерный двигатель меха работает на лёгком водороде — протии. Более тяжёлые изотопы водорода, дейтерий и тритий, ему не нужны."
+      },
+      {
+        "en": "The internal combustion engine (ICE) is used mainly for conventional vehicles and IndustrialMechs. Its power output is less than a fusion engine of similar mass, meaning an ICE needs to be heavier in order to have the same engine rating as a comparable fusion engine. In fact, it has the greatest weight-to-rating ratio of all the engines available. Internal combustion engines cannot power energy weapons without power amplifiers, unlike fusion engines.",
+        "ru": "Двигатели внутреннего сгорания (ДВС) применяются в основном на обычной технике и промышленных мехах. При одинаковой массе ДВС уступает термоядерному двигателю по мощности, поэтому при одинаковом индексе двигателя он тяжелее. Среди всех доступных двигателей у ДВС самое высокое отношение массы к индексу двигателя. Чтобы питать энергетическое оружие от ДВС, нужны усилители мощности. Термоядерный двигатель обходится без них."
+      }
+    ],
+    "VehicleCooling": [
+      {
+        "en": "Basic engine cooling system",
+        "ru": "Базовая система охлаждения двигателя"
+      }
+    ]
+  },
+  "GN Turrets": {
+    "Turret": [
+      {
+        "en": "Heavy turret with balanced weapon loadout",
+        "ru": "Тяжёлая турель со сбалансированным вооружением"
+      },
+      {
+        "en": "Light turret with balanced weapon loadout",
+        "ru": "Лёгкая турель со сбалансированным вооружением"
+      },
+      {
+        "en": "Standard turret with balanced weapon loadout",
+        "ru": "Стандартная турель со сбалансированным вооружением"
+      }
+    ],
+    "TurretChassis": [
+      {
+        "en": "Light turret chassis designed for missile support",
+        "ru": "Корпус лёгкой турели для огневой поддержки ракетами"
+      },
+      {
+        "en": "Light turret chassis designed for long-range suppression",
+        "ru": "Корпус лёгкой турели для подавления противника с большой дистанции"
+      },
+      {
+        "en": "Light turret chassis designed for close-range gauss defense",
+        "ru": "Корпус лёгкой турели для обороны на ближней дистанции с помощью пушек Гаусса"
+      },
+      {
+        "en": "Light turret chassis designed for indirect fire support",
+        "ru": "Корпус лёгкой турели для огневой поддержки с закрытых позиций"
+      },
+      {
+        "en": "Light turret chassis designed for LRM support",
+        "ru": "Корпус лёгкой турели для огневой поддержки ракетами большой дальности (РБД)"
+      },
+      {
+        "en": "Light turret chassis designed for medium ballistic fire",
+        "ru": "Корпус лёгкой турели для стрельбы из баллистического оружия среднего калибра"
+      },
+      {
+        "en": "Light turret chassis designed for guided missile strikes",
+        "ru": "Корпус лёгкой турели для ударов управляемыми ракетами"
+      },
+      {
+        "en": "Light turret chassis designed for energy weapons",
+        "ru": "Корпус лёгкой турели под энергетическое оружие"
+      },
+      {
+        "en": "Light turret chassis designed for accurate missile strikes",
+        "ru": "Корпус лёгкой турели для точных ракетных ударов"
+      },
+      {
+        "en": "Light turret chassis designed for balanced defense",
+        "ru": "Корпус лёгкой турели для сбалансированной обороны"
+      }
+    ],
+    "StreamingAssets/data/turrets": [],
+    "StreamingAssets/data/turretChassis": []
+  },
+  "MechAffinity": {
+    "AffinityDefs": [
+      {
+        "en": "Agile",
+        "ru": "Проворный"
+      },
+      {
+        "en": "Gains Bonus Evasion on Movement! (+1 Evasion pips on move)",
+        "ru": "Лучше уклоняется в движении! (+1 шеврон уклонения при перемещении)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its evasive pips on movement by 1.",
+        "ru": "Пилот так хорошо освоил этого меха, что при перемещении получает на 1 шеврон уклонения больше."
+      },
+      {
+        "en": "Mech Affinity Evasive Pips Boost",
+        "ru": "Освоение меха — дополнительные шевроны уклонения"
+      },
+      {
+        "en": "Has Boosted Melee Damage (+10% Melee Damage)",
+        "ru": "Усиленные рукопашные атаки (+10% к урону в ближнем бою)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its melee damage by 10%.",
+        "ru": "Пилот так хорошо освоил этого меха, что наносит на 10% больше урона в ближнем бою."
+      },
+      {
+        "en": "Mech Affinity Melee Damage Boost",
+        "ru": "Освоение меха — бонус к урону в ближнем бою"
+      },
+      {
+        "en": "Command Unit",
+        "ru": "Командирская машина"
+      },
+      {
+        "en": "Has Boosted Initiative (+1 Initiative)",
+        "ru": "Действует раньше (+1 к инициативе)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its initiatve by 1.",
+        "ru": "Пилот отлично освоил этого меха, что повышает его инициативу на 1."
+      },
+      {
+        "en": "Mech Affinity Initiative Boost",
+        "ru": "Освоение меха — бонус к инициативе"
+      },
+      {
+        "en": "Cool-Running",
+        "ru": "Эффективное охлаждение"
+      },
+      {
+        "en": "Has Enhanced the Cooling Systems (+3 Heat Dissipation)",
+        "ru": "Улучшенная система охлаждения (+3 к рассеиванию тепла)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its heat sinking systems, increasing dissipation by 3.",
+        "ru": "Пилот отлично освоил систему охлаждения этого меха. Теперь мех рассеивает на 3 ед. тепла больше."
+      },
+      {
+        "en": "Mech Affinity Heat Dissipation Boost",
+        "ru": "Освоение меха — бонус к рассеиванию тепла"
+      },
+      {
+        "en": "Encouraging",
+        "ru": "Воодушевляющий"
+      },
+      {
+        "en": "Great at Keeping Morale High! (+3 Morale Gain)",
+        "ru": "Отлично поддерживает боевой дух! (+3 к приросту боевого духа)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its morale boost by 3.",
+        "ru": "Пилот так хорошо освоил этого меха, что прирост боевого духа увеличивается на 3."
+      },
+      {
+        "en": "Mech Affinity Morale Boost",
+        "ru": "Освоение меха — бонус к боевому духу"
+      },
+      {
+        "en": "Shrinks The Mech's Target Even Further! (+2 defense)",
+        "ru": "Попасть по меху ещё труднее! (+2 к защите)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech makes it even harder to hit the mech.",
+        "ru": "Пилот настолько искусно управляет этим мехом, что попасть по нему ещё труднее."
+      },
+      {
+        "en": "Mech Affinity Defensive Boost",
+        "ru": "Освоение меха — бонус к защите"
+      },
+      {
+        "en": "Ice Cold",
+        "ru": "Ледяной холод"
+      },
+      {
+        "en": "Has Greatly Enhanced the Cooling Systems (+9 Heat Dissipation)",
+        "ru": "Значительно улучшенная система охлаждения (+9 к рассеиванию тепла)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its heat sinking systems, increasing dissipation by 9.",
+        "ru": "Пилот отлично освоил систему охлаждения этого меха. Теперь мех рассеивает на 9 ед. тепла больше."
+      },
+      {
+        "en": "Keen-Eyed",
+        "ru": "Зоркий"
+      },
+      {
+        "en": "Improves Sensor Capability Even Further (+15% Sensor range)",
+        "ru": "Датчики работают ещё лучше (+15% к дальности действия датчиков)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech increases its vision and sensor range.",
+        "ru": "Пилот отлично освоил этого меха. Увеличены дальность обзора и радиус действия датчиков."
+      },
+      {
+        "en": "Mech Affinity Sensor Boost",
+        "ru": "Освоение меха — бонус к дальности действия датчиков"
+      },
+      {
+        "en": "Osiris Affinity Sight Boost",
+        "ru": "Освоение Osiris — бонус к дальности обзора",
+        "note": "В названии эффекта указан Osiris, хотя в списке шасси AffinityDef_chassis_Keen-Eyed указаны Cyclops и Annihilator. Сохранено исходное имя."
+      },
+      {
+        "en": "Nimble",
+        "ru": "Ловкий"
+      },
+      {
+        "en": "Lets the Mech Jump Even Further (+15% jump distance)",
+        "ru": "Мех прыгает ещё дальше (+15% к дальности прыжка)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech makes it extremely mobile with its jump jets.",
+        "ru": "Пилот так хорошо освоил прыжковые двигатели этого меха, что тот стал необычайно подвижным."
+      },
+      {
+        "en": "Mech Affinity Jumping Boost",
+        "ru": "Освоение меха — бонус к дальности прыжка"
+      },
+      {
+        "en": "Precise Shot",
+        "ru": "Меткий выстрел"
+      },
+      {
+        "en": "Able to Shoot Through a Needle's Eye! (+1 Accuracy)",
+        "ru": "Попадёт и в игольное ушко! (+1 к точности)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its targeting by 1.",
+        "ru": "Пилот отлично освоил систему наведения этого меха. Точность повышена на 1."
+      },
+      {
+        "en": "Mech Affinity Targeting Boost",
+        "ru": "Освоение меха — бонус к точности"
+      },
+      {
+        "en": "Resistant",
+        "ru": "Стойкий"
+      },
+      {
+        "en": "Has Improved Resistance to Critical Damage (+50 resistance to criticl damage)",
+        "ru": "Лучше выдерживает критические попадания (+50 к устойчивости к критическому урону)",
+        "note": "В кратком тексте стоит +50 без знака процента, в полном — 50%. Множитель вероятности входящего критического попадания равен 0.5. Оба описания сохраняют исходное обозначение."
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its resistant to critical damage by 50%.",
+        "ru": "Благодаря мастерству пилота устойчивость этого меха к критическому урону повышается на 50%."
+      },
+      {
+        "en": "Mech Affinity Critical Hit Resistance Boost",
+        "ru": "Освоение меха — устойчивость к критическим попаданиям"
+      },
+      {
+        "en": "Sturdy",
+        "ru": "Крепкий"
+      },
+      {
+        "en": "Is Incredibly Resistant to Pilot Hits (+1 Pilot Health)",
+        "ru": "Пилот гораздо лучше переносит ранения (+1 к здоровью пилота)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its life support systems by 1, reducing pilot hits even further.",
+        "ru": "Пилот отлично освоил систему жизнеобеспечения этого меха. Её эффективность выросла на 1, что даёт пилоту дополнительную защиту от ранений."
+      },
+      {
+        "en": "Mech Affinity Pilot Damage Boost",
+        "ru": "Освоение меха — защита пилота от урона",
+        "note": "Название говорит об уроне пилоту, однако улучшается здоровье пилота (BonusHealth). Перевод отражает защитный эффект."
+      },
+      {
+        "en": "Trash Master",
+        "ru": "Повелитель мусорных баков"
+      },
+      {
+        "en": "You have discovered the secret to making this trashcan move...rolling (+75% walk/sprint speed)",
+        "ru": "Вы раскрыли секрет передвижения этого мусорного бака... Его надо катить! (+75% к скорости ходьбы и спринта)"
+      },
+      {
+        "en": "Mech Affinity Trash Master Boost",
+        "ru": "Освоение меха — бонус повелителя мусорных баков"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its sprinting speed by 15%.",
+        "ru": "Пилот так хорошо освоил этого меха, что скорость спринта возросла на 15%.",
+        "note": "В Zippy множитель RunSpeed равен 1.15. Для Trash Master тот же текст сообщает 15%, хотя множитель равен 1.75, а в кратком описании указано +75%. Сохранено число из общей строки."
+      },
+      {
+        "en": "Mech Affinity Sprint Boost",
+        "ru": "Освоение меха — бонус к скорости спринта"
+      },
+      {
+        "en": "Not Just a Meme",
+        "ru": "Не просто мем"
+      },
+      {
+        "en": "Show the world your not a meme, your mastery of the urbie will make you the envy of all",
+        "ru": "Докажите всем, что вы не просто мем. Вашему мастерству управления UrbanMech позавидует каждый!"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its weapon damage, jumping and evasion.",
+        "ru": "Пилот отлично освоил этого меха. Улучшены урон оружия, дальность прыжка и уклонение."
+      },
+      {
+        "en": "Mech Affinity Meme Boost",
+        "ru": "Освоение меха — бонус «Не просто мем»"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its ballistic weapon damage by 30%.",
+        "ru": "Мастерство пилота повышает урон баллистического оружия этого меха на 30%."
+      },
+      {
+        "en": "Mech Affinity Ballistic Damage Boost",
+        "ru": "Освоение меха — бонус к урону баллистического оружия"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its missile weapon damage by 30%.",
+        "ru": "Мастерство пилота повышает урон ракетного оружия этого меха на 30%."
+      },
+      {
+        "en": "Mech Affinity Missile Damage Boost",
+        "ru": "Освоение меха — бонус к урону ракетного оружия"
+      },
+      {
+        "en": "Unlimited Power",
+        "ru": "Безграничная мощь"
+      },
+      {
+        "en": "Has Boosted Weapon Damage (+10% Damage)",
+        "ru": "Оружие бьёт сильнее (+10% к урону)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its weapon damage by 10%.",
+        "ru": "Мастерство пилота повышает урон оружия этого меха на 10%."
+      },
+      {
+        "en": "Mech Affinity Energy Damage Boost",
+        "ru": "Освоение меха — бонус к урону энергетического оружия"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its ballistic weapon damage by 10%.",
+        "ru": "Мастерство пилота повышает урон баллистического оружия этого меха на 10%."
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its missile weapon damage by 10%.",
+        "ru": "Мастерство пилота повышает урон ракетного оружия этого меха на 10%."
+      },
+      {
+        "en": "Zippy",
+        "ru": "Стремительный"
+      },
+      {
+        "en": "Move With Incredible Speed! (+15% walk & sprint speed)",
+        "ru": "Невероятная скорость перемещения! (+15% к скорости ходьбы и спринта)"
+      },
+      {
+        "en": "The pilot's incredible skill with this mech improves its walk & sprinting speed by 15%.",
+        "ru": "Пилот так хорошо освоил этого меха, что скорость ходьбы и спринта возросла на 15%."
+      },
+      {
+        "en": "Get A Small Piloting Boost",
+        "ru": "Небольшой бонус к пилотированию"
+      },
+      {
+        "en": "Get A Moderate Boost to All Skills",
+        "ru": "Умеренный бонус ко всем навыкам"
+      }
+    ]
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "version": "GN Wars 0.5.47",
+  "source": "GN Difficulty Settings/StreamingAssets/data/constants/CareerDifficultySettings.json",
+  "settings": [
+    {
+      "ID": "diff_gn_companysim",
+      "Name": {
+        "en": "GN Company Sim",
+        "ru": "Управление ротой GN"
+      },
+      "Tooltip": {
+        "en": "Runs the Argo as a working ship. On: hire engineers and medical staff, keep the hold stocked with food, water, spare parts and medical supplies, pay for the upkeep of six ship systems, and treat injuries by type. Off: the game's own repairs, healing and upkeep, with MechWarriors and Vehicle Crews only. This can't be changed once the career starts.",
+        "ru": "Усложняет управление «Арго». Если режим включён, вы нанимаете инженеров и медперсонал, пополняете запасы продовольствия, воды, запчастей и медикаментов, оплачиваете обслуживание шести корабельных систем и лечите травмы с учётом их типа. Если выключен, ремонт, лечение и обслуживание работают по правилам основной игры, а в штате остаются только мехвоины и экипажи техники. После начала карьеры изменить эту настройку нельзя."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_companysim_on",
+          "Name": {
+            "en": "On",
+            "ru": "Вкл."
+          }
+        },
+        {
+          "ID": "diff_gn_companysim_off",
+          "Name": {
+            "en": "Off",
+            "ru": "Выкл."
+          }
+        }
+      ]
+    },
+    {
+      "ID": "diff_gn_provuse",
+      "Name": {
+        "en": "Provisions Use",
+        "ru": "Расход припасов"
+      },
+      "Tooltip": {
+        "en": "How fast the company uses food, water, spare parts and medical supplies.",
+        "ru": "Как быстро рота расходует продовольствие, воду, запчасти и медикаменты."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_provuse_75",
+          "Name": {
+            "en": "Light, 75%",
+            "ru": "Низкий, 75%"
+          }
+        },
+        {
+          "ID": "diff_gn_provuse_100",
+          "Name": {
+            "en": "Normal",
+            "ru": "Обычный"
+          }
+        },
+        {
+          "ID": "diff_gn_provuse_125",
+          "Name": {
+            "en": "Heavy, 125%",
+            "ru": "Высокий, 125%"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "diff_gn_meduse",
+      "Name": {
+        "en": "Medical Use",
+        "ru": "Расход медикаментов"
+      },
+      "Tooltip": {
+        "en": "How fast the company uses medical supplies, on top of Provisions Use. Most of it goes on treating injured pilots.",
+        "ru": "Дополнительно изменяет расход медикаментов относительно настройки «Расход припасов». Большая часть медикаментов уходит на лечение раненых пилотов."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_meduse_25",
+          "Name": {
+            "en": "25%",
+            "ru": "25%"
+          }
+        },
+        {
+          "ID": "diff_gn_meduse_50",
+          "Name": {
+            "en": "50%",
+            "ru": "50%"
+          }
+        },
+        {
+          "ID": "diff_gn_meduse_75",
+          "Name": {
+            "en": "75%",
+            "ru": "75%"
+          }
+        },
+        {
+          "ID": "diff_gn_meduse_100",
+          "Name": {
+            "en": "Normal",
+            "ru": "Обычный"
+          }
+        },
+        {
+          "ID": "diff_gn_meduse_125",
+          "Name": {
+            "en": "125%",
+            "ru": "125%"
+          }
+        },
+        {
+          "ID": "diff_gn_meduse_150",
+          "Name": {
+            "en": "150%",
+            "ru": "150%"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "diff_gn_runout",
+      "Name": {
+        "en": "Running Out",
+        "ru": "Последствия нехватки припасов"
+      },
+      "Tooltip": {
+        "en": "What happens when the hold runs dry. Forgiving: half the morale loss, no desertions, and repairs never drop below half speed. Harsh: double the morale loss, desertions after 7 days without food instead of 14, and no one fit to deploy after 3 days without water instead of 5.",
+        "ru": "Что произойдёт, когда закончатся припасы. При мягких условиях боевой дух падает вдвое медленнее, никто не дезертирует, а скорость ремонта не опускается ниже половины обычной. При суровых условиях боевой дух падает вдвое быстрее, без еды дезертирство начинается через 7 дней вместо 14, а без воды никто не сможет выйти на задание уже через 3 дня вместо 5."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_runout_0",
+          "Name": {
+            "en": "Forgiving",
+            "ru": "Мягкие"
+          }
+        },
+        {
+          "ID": "diff_gn_runout_1",
+          "Name": {
+            "en": "Normal",
+            "ru": "Обычные"
+          }
+        },
+        {
+          "ID": "diff_gn_runout_2",
+          "Name": {
+            "en": "Harsh",
+            "ru": "Суровые"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "diff_gn_wear",
+      "Name": {
+        "en": "Ship Wear",
+        "ru": "Износ корабля"
+      },
+      "Tooltip": {
+        "en": "How fast the Argo's six systems wear down, in condition points a month.",
+        "ru": "Сколько очков состояния в месяц теряет каждая из шести систем «Арго»."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_wear_0",
+          "Name": {
+            "en": "Off",
+            "ru": "Выкл."
+          }
+        },
+        {
+          "ID": "diff_gn_wear_5",
+          "Name": {
+            "en": "Light, 5 a Month",
+            "ru": "Низкий, 5 в месяц"
+          }
+        },
+        {
+          "ID": "diff_gn_wear_10",
+          "Name": {
+            "en": "Normal, 10 a Month",
+            "ru": "Обычный, 10 в месяц"
+          }
+        },
+        {
+          "ID": "diff_gn_wear_15",
+          "Name": {
+            "en": "Heavy, 15 a Month",
+            "ru": "Высокий, 15 в месяц"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "diff_gn_overhaul",
+      "Name": {
+        "en": "Overhaul Interval",
+        "ru": "Интервал капремонта"
+      },
+      "Tooltip": {
+        "en": "How long the Argo can go between shipyard overhauls.",
+        "ru": "Как долго «Арго» может обходиться без очередного капитального ремонта на верфи."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_overhaul_48",
+          "Name": {
+            "en": "48 Months",
+            "ru": "48 месяцев"
+          }
+        },
+        {
+          "ID": "diff_gn_overhaul_36",
+          "Name": {
+            "en": "36 Months",
+            "ru": "36 месяцев"
+          }
+        },
+        {
+          "ID": "diff_gn_overhaul_24",
+          "Name": {
+            "en": "24 Months",
+            "ru": "24 месяца"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "diff_gn_staffpay",
+      "Name": {
+        "en": "Staff Pay",
+        "ru": "Жалование персонала"
+      },
+      "Tooltip": {
+        "en": "Monthly pay for engineers, medical staff and vehicle crews.",
+        "ru": "Ежемесячное жалование инженеров, медперсонала и экипажей техники."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_staffpay_75",
+          "Name": {
+            "en": "75%",
+            "ru": "75%"
+          }
+        },
+        {
+          "ID": "diff_gn_staffpay_100",
+          "Name": {
+            "en": "100%",
+            "ru": "100%"
+          }
+        },
+        {
+          "ID": "diff_gn_staffpay_125",
+          "Name": {
+            "en": "125%",
+            "ru": "125%"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "diff_gn_hold",
+      "Name": {
+        "en": "Cargo Hold",
+        "ru": "Вместимость трюма"
+      },
+      "Tooltip": {
+        "en": "The Argo's hold before any upgrades.",
+        "ru": "Вместимость трюма «Арго» до установки улучшений."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_hold_300",
+          "Name": {
+            "en": "Roomy, 300 t",
+            "ru": "Большая, 300 т"
+          }
+        },
+        {
+          "ID": "diff_gn_hold_200",
+          "Name": {
+            "en": "Normal, 200 t",
+            "ru": "Обычная, 200 т"
+          }
+        },
+        {
+          "ID": "diff_gn_hold_150",
+          "Name": {
+            "en": "Tight, 150 t",
+            "ru": "Малая, 150 т"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "diff_gn_healing",
+      "Name": {
+        "en": "Healing Speed",
+        "ru": "Скорость лечения"
+      },
+      "Tooltip": {
+        "en": "How fast patients recover in the Med Bay.",
+        "ru": "Как быстро пациенты восстанавливаются в медотсеке."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_healing_125",
+          "Name": {
+            "en": "Fast, 125%",
+            "ru": "Высокая, 125%"
+          }
+        },
+        {
+          "ID": "diff_gn_healing_100",
+          "Name": {
+            "en": "Normal",
+            "ru": "Обычная"
+          }
+        },
+        {
+          "ID": "diff_gn_healing_75",
+          "Name": {
+            "en": "Slow, 75%",
+            "ru": "Низкая, 75%"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "diff_gn_deathfloor",
+      "Name": {
+        "en": "Death From Wounds",
+        "ru": "Смертность от ран"
+      },
+      "Tooltip": {
+        "en": "The lowest chance of dying from wounds that the best medical care can reach.",
+        "ru": "Минимальный риск смерти от ран даже при наилучшем лечении."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_deathfloor_10",
+          "Name": {
+            "en": "Forgiving, 10%",
+            "ru": "Низкая, 10%"
+          }
+        },
+        {
+          "ID": "diff_gn_deathfloor_20",
+          "Name": {
+            "en": "Normal, 20%",
+            "ru": "Обычная, 20%"
+          }
+        },
+        {
+          "ID": "diff_gn_deathfloor_30",
+          "Name": {
+            "en": "Harsh, 30%",
+            "ru": "Высокая, 30%"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "diff_gn_leadership",
+      "Name": {
+        "en": "Leadership Bonuses",
+        "ru": "Бонусы командования"
+      },
+      "Tooltip": {
+        "en": "Whether Company Leadership posts give their bonuses.",
+        "ru": "Дают ли должности в командовании роты соответствующие бонусы."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_leadership_1",
+          "Name": {
+            "en": "On",
+            "ru": "Вкл."
+          }
+        },
+        {
+          "ID": "diff_gn_leadership_0",
+          "Name": {
+            "en": "Off",
+            "ru": "Выкл."
+          }
+        }
+      ]
+    },
+    {
+      "ID": "diff_gn_startcrew",
+      "Name": {
+        "en": "Starting Crew",
+        "ru": "Начальный штат"
+      },
+      "Tooltip": {
+        "en": "The engineers and medical staff the company starts with, all Qualified. Lean: 1 Mech Tech and 1 MedTech, 9,500 C-Bills a month. Standard: 3 Mech Techs, 1 Engineer, 1 Laborer, 1 Physician and 1 Nurse, 42,000 a month. Full: 4 Mech Techs, 2 Engineers, 1 Electrician, 1 Laborer, 1 Physician, 1 Nurse and 2 MedTechs, 68,000 a month.",
+        "ru": "Состав технической и медицинской служб в начале карьеры. Все специалисты имеют уровень «Квалифицированный». Минимальный штат — 1 механик и 1 медтехник за 9 500 C-биллов в месяц. Стандартный — 3 механика, 1 инженер, 1 разнорабочий, 1 врач и 1 медсестра за 42 000 в месяц. Полный — 4 механика, 2 инженера, 1 электрик, 1 разнорабочий, 1 врач, 1 медсестра и 2 медтехника за 68 000 в месяц."
+      },
+      "Options": [
+        {
+          "ID": "diff_gn_startcrew_0",
+          "Name": {
+            "en": "None",
+            "ru": "Без персонала"
+          }
+        },
+        {
+          "ID": "diff_gn_startcrew_1",
+          "Name": {
+            "en": "Lean",
+            "ru": "Минимальный"
+          }
+        },
+        {
+          "ID": "diff_gn_startcrew_2",
+          "Name": {
+            "en": "Standard",
+            "ru": "Стандартный"
+          }
+        },
+        {
+          "ID": "diff_gn_startcrew_3",
+          "Name": {
+            "en": "Full",
+            "ru": "Полный"
+          }
+        }
+      ]
+    }
+  ]
+}

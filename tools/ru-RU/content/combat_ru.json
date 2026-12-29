@@ -1,0 +1,776 @@
+{
+  "CBTBehaviorsEnhanced": {
+    "mod_localized_text.json": [
+      {
+        "en": "Passed Shutdown Override",
+        "ru": "Отключение отменено"
+      },
+      {
+        "en": "Failed Shutdown Override",
+        "ru": "Не удалось отменить отключение"
+      },
+      {
+        "en": "Falling from Shutdown",
+        "ru": "Падение при отключении"
+      },
+      {
+        "en": "Ammo Explosion Check",
+        "ru": "Проверка риска взрыва боеприпасов"
+      },
+      {
+        "en": "Volatile Ammo Explosion Check",
+        "ru": "Проверка риска взрыва нестабильных боеприпасов"
+      },
+      {
+        "en": "Shutdown Check",
+        "ru": "Проверка отключения"
+      },
+      {
+        "en": "Startup Check",
+        "ru": "Проверка запуска"
+      },
+      {
+        "en": "Pilot Injury Check",
+        "ru": "Проверка риска ранения пилота"
+      },
+      {
+        "en": "System Failure Check",
+        "ru": "Проверка риска отказа систем"
+      },
+      {
+        "en": "Falling Check",
+        "ru": "Проверка устойчивости"
+      },
+      {
+        "en": "Kick Falling Check",
+        "ru": "Проверка устойчивости при ударе ногой"
+      },
+      {
+        "en": "Charge Falling Check",
+        "ru": "Проверка устойчивости при таране"
+      },
+      {
+        "en": "DFA Falling Check",
+        "ru": "Проверка устойчивости при «Смерти с небес»"
+      },
+      {
+        "en": "Sprinted with Damage",
+        "ru": "Спринт с повреждениями"
+      },
+      {
+        "en": "Jumped with Damage",
+        "ru": "Прыжок с повреждениями"
+      },
+      {
+        "en": "Automatic Failure",
+        "ru": "Автоматический провал"
+      },
+      {
+        "en": "Hull Breach Check",
+        "ru": "Проверка герметичности корпуса"
+      },
+      {
+        "en": "Swarm attack!",
+        "ru": "Атака роем!"
+      },
+      {
+        "en": "Overheat Death",
+        "ru": "Пилот погиб от перегрева"
+      },
+      {
+        "en": "Falling Death",
+        "ru": "Пилот погиб при падении"
+      },
+      {
+        "en": "HEAT LEVEL",
+        "ru": "УРОВЕНЬ НАГРЕВА"
+      },
+      {
+        "en": "Projected Heat: {0} of {1}",
+        "ru": "Ожидаемый нагрев: {0} из {1}"
+      },
+      {
+        "en": "\n  Heat: {0} of {1}  Will Sink: {2} of {3} (<color=#{4}>x{5:#.#}</color>)",
+        "ru": "\n  Нагрев: {0} из {1}  Отвод тепла: {2} из {3} (<color=#{4}>x{5:#.#}</color>)"
+      },
+      {
+        "en": "\nAmmo Explosion on (d100+{0}) < {1}",
+        "ru": "\nВзрыв боеприпасов при (d100+{0}) < {1}"
+      },
+      {
+        "en": "Guaranteed Ammo Explosion!",
+        "ru": "Взрыв боеприпасов неизбежен!"
+      },
+      {
+        "en": "\nPilot Injury on (d100+{0}) < {1}",
+        "ru": "\nРанение пилота при (d100+{0}) < {1}"
+      },
+      {
+        "en": "\nSystem Failure on (d100+{0}) < {1}",
+        "ru": "\nОтказ систем при (d100+{0}) < {1}"
+      },
+      {
+        "en": "\nShutdown on (d100+{0}) < {1}",
+        "ru": "\nОтключение при (d100+{0}) < {1}"
+      },
+      {
+        "en": "\nGuaranteed Shutdown!",
+        "ru": "\nОтключение неизбежно!"
+      },
+      {
+        "en": "\nAttack Penalty: +{0}",
+        "ru": "\nШтраф к атаке: +{0}"
+      },
+      {
+        "en": "\nMovement Penalty: -{0}m",
+        "ru": "\nШтраф к дальности хода: -{0} м"
+      },
+      {
+        "en": "This target is easier to hit, and Called Shots can be made against this target. When clicking the restart button, a piloting check will determine if the BattleMech restarts.",
+        "ru": "Эту цель легче поразить. По ней можно делать прицельные выстрелы. При нажатии кнопки перезапуска боевой мех запустится, если пилот пройдёт проверку навыка пилотирования."
+      },
+      {
+        "en": "This unit will suffer penalties, may shutdown or even explode unless heat is reduced past critical levels.\n<i>Hover over the heat bar to see a detailed breakdown.</i>",
+        "ru": "Пока нагрев не опустится ниже критического уровня, боевая единица получает штрафы и может отключиться или даже взорваться.\n<i>Наведите курсор на шкалу нагрева, чтобы увидеть подробности.</i>"
+      },
+      {
+        "en": "<align=\"left\"><b>CHARGE</b>\n<color=#00ff00>Target    DMG: {0} STAB: {1}  {2}</color>\n<color=#ff0000>Attacker  DMG: {3} STAB: {4}  {5}</color>\n",
+        "ru": "<align=\"left\"><b>ТАРАН</b>\n<color=#00ff00>Цель       УРОН: {0} ПОТ. УСТ.: {1}  {2}</color>\n<color=#ff0000>Атакующий  УРОН: {3} ПОТ. УСТ.: {4}  {5}</color>\n"
+      },
+      {
+        "en": "<align=\"left\"><b>DEATH FROM ABOVE</b>\n<color=#00ff00>Target    DMG: {0} STAB: {1}  {2}</color>\n<color=#ff0000>Attacker  DMG: {3} STAB: {4}  {5}</color>\n",
+        "ru": "<align=\"left\"><b>СМЕРТЬ С НЕБЕС</b>\n<color=#00ff00>Цель       УРОН: {0} ПОТ. УСТ.: {1}  {2}</color>\n<color=#ff0000>Атакующий  УРОН: {3} ПОТ. УСТ.: {4}  {5}</color>\n"
+      },
+      {
+        "en": "<align=\"left\"><b>KICK</b>\n<color=#00ff00>Target    DMG: {0} STAB: {1}  {2}</color>",
+        "ru": "<align=\"left\"><b>УДАР НОГОЙ</b>\n<color=#00ff00>Цель       УРОН: {0} ПОТ. УСТ.: {1}  {2}</color>"
+      },
+      {
+        "en": "<align=\"left\"><b>MELEE WEAPON</b>\n<color=#00ff00>Target    DMG: {0} STAB: {1}  {2}</color>",
+        "ru": "<align=\"left\"><b>ОРУЖИЕ БЛИЖНЕГО БОЯ</b>\n<color=#00ff00>Цель       УРОН: {0} ПОТ. УСТ.: {1}  {2}</color>"
+      },
+      {
+        "en": "<align=\"left\"><b>PUNCH</b>\n<color=#00ff00>Target    DMG: {0} STAB: {1}  {2}</color>",
+        "ru": "<align=\"left\"><b>УДАР КУЛАКОМ</b>\n<color=#00ff00>Цель       УРОН: {0} ПОТ. УСТ.: {1}  {2}</color>"
+      },
+      {
+        "en": "ACTUATOR DAMAGE",
+        "ru": "ПОВРЕЖДЕНИЕ ПРИВОДОВ"
+      },
+      {
+        "en": "ATTACKER JUMPED",
+        "ru": "АТАКУЮЩИЙ СОВЕРШИЛ ПРЫЖОК"
+      },
+      {
+        "en": "CHARGE MOD",
+        "ru": "МОДИФИКАТОР ТАРАНА"
+      },
+      {
+        "en": "PILOTING DELTA",
+        "ru": "РАЗНИЦА В ПИЛОТИРОВАНИИ"
+      },
+      {
+        "en": "EASY TO KICK",
+        "ru": "ЛЕГКО ПОПАСТЬ НОГОЙ"
+      },
+      {
+        "en": "KICK MOD",
+        "ru": "МОДИФИКАТОР УДАРА НОГОЙ"
+      },
+      {
+        "en": "PUNCH MOD",
+        "ru": "МОДИФИКАТОР УДАРА КУЛАКОМ"
+      },
+      {
+        "en": "PRONE MELEE TARGET",
+        "ru": "ЛЕЖАЩАЯ ЦЕЛЬ В БЛИЖНЕМ БОЮ"
+      },
+      {
+        "en": "P.WEAP MOD",
+        "ru": "МОД. ОРУЖИЯ БЛИЖНЕГО БОЯ"
+      },
+      {
+        "en": "DFA MOD",
+        "ru": "МОД. «СМЕРТИ С НЕБЕС»"
+      },
+      {
+        "en": "DFA TYPE MOD",
+        "ru": "БАЗОВЫЙ МОД. «СМЕРТИ С НЕБЕС»"
+      },
+      {
+        "en": "OVERHEATED",
+        "ru": "ПЕРЕГРЕВ"
+      },
+      {
+        "en": "{0} stab",
+        "ru": "{0} уст."
+      },
+      {
+        "en": "CHARGE",
+        "ru": "ТАРАН"
+      },
+      {
+        "en": "KICK",
+        "ru": "УДАР НОГОЙ"
+      },
+      {
+        "en": "PUNCH",
+        "ru": "УДАР КУЛАКОМ"
+      },
+      {
+        "en": "<size=80%>Can hit: head, arms, torsos</size>",
+        "ru": "<size=80%>Зоны попадания: голова, руки, торс</size>"
+      },
+      {
+        "en": "<size=80%>Can hit: legs</size>",
+        "ru": "<size=80%>Зоны попадания: ноги</size>"
+      },
+      {
+        "en": "<size=80%>Can hit: everywhere</size>",
+        "ru": "<size=80%>Зоны попадания: любые</size>"
+      },
+      {
+        "en": "MELEE - {0}",
+        "ru": "БЛИЖНИЙ БОЙ - {0}"
+      },
+      {
+        "en": "(w/p/k)",
+        "ru": "(ор./кул./ног.)"
+      },
+      {
+        "en": "Shit! Explosive decompression!",
+        "ru": "Твою мать! Взрывная декомпрессия!"
+      },
+      {
+        "en": "Hull breach detected!",
+        "ru": "Обнаружена пробоина в корпусе!"
+      },
+      {
+        "en": "I've lost something to atmo!",
+        "ru": "Что-то вылетело за борт!"
+      },
+      {
+        "en": "I hope life support holds up.",
+        "ru": "Надеюсь, система жизнеобеспечения выдержит."
+      },
+      {
+        "en": "I can't breathe!",
+        "ru": "Не могу дышать!"
+      },
+      {
+        "en": "There are cracks in my cockpit!",
+        "ru": "По стеклу кабины пошли трещины!"
+      },
+      {
+        "en": "Components crippled by vacuum!",
+        "ru": "Из-за вакуума отказало оборудование!"
+      },
+      {
+        "en": "A lot of red from that hit!",
+        "ru": "После этого попадания у меня всё красным горит!"
+      },
+      {
+        "en": "Damn! Lost a lot of gear...",
+        "ru": "Чёрт! Столько оборудования накрылось..."
+      },
+      {
+        "en": "Oh ... shit!",
+        "ru": "Ох... чёрт!"
+      },
+      {
+        "en": "F.M.L.",
+        "ru": "Твою. Же. Мать."
+      },
+      {
+        "en": "This is going to hurt...",
+        "ru": "Сейчас будет больно..."
+      },
+      {
+        "en": "Can't keep her steady!",
+        "ru": "Не могу удержать меха на ногах!"
+      },
+      {
+        "en": "Gyro's not compensating!",
+        "ru": "Гироскоп не справляется!"
+      },
+      {
+        "en": "Screw you, gravity!",
+        "ru": "Да пошла ты, гравитация!"
+      },
+      {
+        "en": "Going down!",
+        "ru": "Падаю!"
+      },
+      {
+        "en": "You're a bastard, Newton.",
+        "ru": "Ньютон, ну ты и гад."
+      },
+      {
+        "en": "Stability lost! Controls unresponsive!",
+        "ru": "Теряю равновесие! Управление не отвечает!"
+      },
+      {
+        "en": "Controls are locked up! I can't stop the fall!",
+        "ru": "Управление заклинило! Падение не остановить!"
+      },
+      {
+        "en": "Past the critical point! She's going down!",
+        "ru": "Всё, не удержать! Мех падает!"
+      },
+      {
+        "en": "Bracing for ground impact.",
+        "ru": "Готовлюсь к удару о землю."
+      },
+      {
+        "en": "Impact protection, don't fail me now...",
+        "ru": "Амортизаторы, только не подведите..."
+      },
+      {
+        "en": "Dampening neurohelm feedback.",
+        "ru": "Глушу обратный импульс нейрошлема."
+      },
+      {
+        "en": "Hope the armor takes it...",
+        "ru": "Надеюсь, броня выдержит..."
+      },
+      {
+        "en": "About to bite the dust!",
+        "ru": "Сейчас носом землю вспашу!"
+      },
+      {
+        "en": "Start, damn you!",
+        "ru": "Заводись, чёрт тебя дери!"
+      },
+      {
+        "en": "I can't see through this heat!",
+        "ru": "Из-за этого жара ничего не видно!"
+      },
+      {
+        "en": "Where's the start button!?",
+        "ru": "Да где же кнопка запуска!?"
+      },
+      {
+        "en": "Override, damn it! Override!!",
+        "ru": "Обход защиты, чёрт возьми! Обход!!"
+      },
+      {
+        "en": "Time to void the warranty...",
+        "ru": "Пора распрощаться с гарантией..."
+      },
+      {
+        "en": "Why won't you turn on?!",
+        "ru": "Да почему ты не включаешься?!"
+      },
+      {
+        "en": "What?! I put in the startup sequence!",
+        "ru": "Что?! Команда на запуск уже введена!"
+      }
+    ]
+  },
+  "IRTweaks": {
+    "simGameStatDesc": [
+      {
+        "en": "Career Difficulty Modified",
+        "ru": "Сложность карьеры изменена"
+      },
+      {
+        "en": "Career Difficulty set to {RES_VALUE.ToString}",
+        "ru": "Установлена сложность карьеры {RES_VALUE.ToString}"
+      },
+      {
+        "en": "Career Difficulty Modifier increased by {RES_VALUE.ToString}",
+        "ru": "Модификатор сложности карьеры повышен на {RES_VALUE.ToString}"
+      },
+      {
+        "en": "Career Difficulty Modifier decreased by {RES_VALUE.ToString}",
+        "ru": "Модификатор сложности карьеры снижен на {RES_VALUE.ToString}"
+      },
+      {
+        "en": "Career Difficulty set to {RES_VALUE.ToString} for {RES_DURATION.ToString} days",
+        "ru": "Установлена сложность карьеры {RES_VALUE.ToString} на {RES_DURATION.ToString} дн."
+      },
+      {
+        "en": "Career Difficulty Modifier increased by {RES_VALUE.ToString} for {RES_DURATION.ToString} days",
+        "ru": "Модификатор сложности карьеры повышен на {RES_VALUE.ToString} сроком на {RES_DURATION.ToString} дн."
+      },
+      {
+        "en": "Career Difficulty Modifier decreased by {RES_VALUE.ToString} for {RES_DURATION.ToString} days",
+        "ru": "Модификатор сложности карьеры снижен на {RES_VALUE.ToString} сроком на {RES_DURATION.ToString} дн."
+      }
+    ],
+    "mod_localized_text.json": [
+      {
+        "en": "SCRAP ALL IN STORAGE",
+        "ru": "ВСЯ ТЕХНИКА СО СКЛАДА — В УТИЛЬ"
+      },
+      {
+        "en": "SCRAP ASSAULTS IN STORAGE",
+        "ru": "ШТУРМОВЫЕ МЕХИ СО СКЛАДА — В УТИЛЬ"
+      },
+      {
+        "en": "SCRAP HEAVIES IN STORAGE",
+        "ru": "ТЯЖЁЛЫЕ МЕХИ СО СКЛАДА — В УТИЛЬ"
+      },
+      {
+        "en": "SCRAP LIGHTS IN STORAGE",
+        "ru": "ЛЁГКИЕ МЕХИ СО СКЛАДА — В УТИЛЬ"
+      },
+      {
+        "en": "SCRAP MEDIUMS IN STORAGE",
+        "ru": "СРЕДНИЕ МЕХИ СО СКЛАДА — В УТИЛЬ"
+      },
+      {
+        "en": "This will scrap units currently in storage, gaining {0} c-bills. This action cannot be reversed, you will need to load an earlier save. Are you sure?",
+        "ru": "За утилизацию техники со склада вы получите {0} C-биллов. Отменить это действие нельзя. Чтобы вернуть технику, придётся загрузить более раннее сохранение. Продолжить?"
+      },
+      {
+        "en": "INJURY RESISTED!",
+        "ru": "РАНЕНИЯ УДАЛОСЬ ИЗБЕЖАТЬ!"
+      },
+      {
+        "en": "Validate",
+        "ru": "Проверить"
+      },
+      {
+        "en": "Overall Difficulty",
+        "ru": "Общая сложность"
+      },
+      {
+        "en": "Combat Saves Disabled",
+        "ru": "Сохранение в бою отключено"
+      },
+      {
+        "en": "Saving during combat is disabled to prevent errors in modded games. Loading a modded game can result in consistent behavior, as few mods write their data into the saves.",
+        "ru": "Сохранение в бою отключено, чтобы избежать ошибок в игре с модами. Лишь немногие моды записывают свои данные в сохранение, поэтому после загрузки игра может вести себя иначе."
+      },
+      {
+        "en": "Mission Restarts Disabled",
+        "ru": "Перезапуск задания отключён"
+      },
+      {
+        "en": "Restarting a missing during combat is disabled to prevent errors in modded games. Restarting often leads to corruption at the salvage screen.",
+        "ru": "Перезапуск задания во время боя отключён, чтобы избежать ошибок в игре с модами. После перезапуска часто возникают сбои на экране распределения добычи."
+      }
+    ]
+  },
+  "LowVisibility": {
+    "mod_localized_text.json": [
+      {
+        "en": "Bright",
+        "ru": "Светло"
+      },
+      {
+        "en": "Dim",
+        "ru": "Тускло"
+      },
+      {
+        "en": "Fog",
+        "ru": "Туман"
+      },
+      {
+        "en": "Dense Fog",
+        "ru": "Густой туман"
+      },
+      {
+        "en": "Snow",
+        "ru": "Снег"
+      },
+      {
+        "en": "Rain",
+        "ru": "Дождь"
+      },
+      {
+        "en": "<b>Sensors</b><size=90%> <color=#{0}>{1:#.00}m</color> Multi:<color=#{2}> x{3}</color> [{4}]\n",
+        "ru": "<b>Сенсоры</b><size=90%> <color=#{0}>{1:#.00} м</color> Множ.:<color=#{2}> x{3}</color> [{4}]\n"
+      },
+      {
+        "en": "<b>Visuals</b><size=90%> <color=#00FF00>{0:0}m</color> Scan:{1}m [{2}]\n",
+        "ru": "<b>Обзор</b><size=90%> <color=#00FF00>{0:0} м</color> Скан.: {1} м [{2}]\n"
+      },
+      {
+        "en": "  Total: <color=#{0}>{1:+0;-#}</color><size=90%> Roll: <color=#{2}>{3:+0;-#}</color> Tactics: <color=#00FF00>{4:+0;-#}</color> AdvSen: <color=#{5}>{6:+0;-#}</color>\n ",
+        "ru": "  Итог: <color=#{0}>{1:+0;-#}</color><size=90%> Бросок: <color=#{2}>{3:+0;-#}</color> Тактика: <color=#00FF00>{4:+0;-#}</color> Улучш. датчики: <color=#{5}>{6:+0;-#}</color>\n "
+      },
+      {
+        "en": "<b>Thermals</b><size=90%> Mod: <color=#{0}>{1:+0;-#}</color> / {2} heat Range: {3}m\n",
+        "ru": "<b>Тепловизор</b><size=90%> Мод.: <color=#{0}>{1:+0;-#}</color> / {2} ед. нагрева Дальность: {3} м\n"
+      },
+      {
+        "en": "<b>Zoom</b><size=90%> Mod: <color=#{0}>{1:+0;-#}</color> Cap: <color=#{2}>{3:+0;-#}</color> Range: {4}m\n",
+        "ru": "<b>Увеличение</b><size=90%> Мод.: <color=#{0}>{1:+0;-#}</color> Предел: <color=#{2}>{3:+0;-#}</color> Дальность: {4} м\n"
+      },
+      {
+        "en": "No Info",
+        "ru": "Нет данных"
+      },
+      {
+        "en": "Armor+WeapType",
+        "ru": "Броня+тип оружия"
+      },
+      {
+        "en": "Struct+Weapon",
+        "ru": "Структура+модель оружия"
+      },
+      {
+        "en": "All Info",
+        "ru": "Все данные"
+      },
+      {
+        "en": "FIRING BLIND",
+        "ru": "СТРЕЛЬБА ВСЛЕПУЮ"
+      },
+      {
+        "en": "NO VISUALS",
+        "ru": "НЕТ ВИЗУАЛЬНОГО КОНТАКТА"
+      },
+      {
+        "en": "ZOOM VISION",
+        "ru": "ОПТИЧЕСКОЕ УВЕЛИЧЕНИЕ"
+      },
+      {
+        "en": "HEAT VISION",
+        "ru": "ТЕПЛОВИЗОР"
+      },
+      {
+        "en": "MIMETIC ARMOR",
+        "ru": "МИМЕТИЧЕСКАЯ БРОНЯ"
+      },
+      {
+        "en": "NO SENSORS",
+        "ru": "НЕТ ДАННЫХ С СЕНСОРОВ"
+      },
+      {
+        "en": "ECM JAMMING",
+        "ru": "ПОМЕХИ ECM"
+      },
+      {
+        "en": "ECM SHIELD",
+        "ru": "ЗАЩИТА ECM"
+      },
+      {
+        "en": "STEALTH",
+        "ru": "МАЛОЗАМЕТНОСТЬ"
+      },
+      {
+        "en": "NARCED",
+        "ru": "МАЯК НАРК УСТАНОВЛЕН"
+      },
+      {
+        "en": "TAGGED",
+        "ru": "ПОДСВЕТКА «МЕТКОЙ»"
+      },
+      {
+        "en": "Ballistic",
+        "ru": "Баллистическое"
+      },
+      {
+        "en": "Energy",
+        "ru": "Энергетическое"
+      },
+      {
+        "en": "Physical",
+        "ru": "Ближнего боя"
+      },
+      {
+        "en": "Unidentified",
+        "ru": "Не опознано"
+      },
+      {
+        "en": "VISION AND SENSORS",
+        "ru": "ОБЗОР И СЕНСОРЫ"
+      },
+      {
+        "en": "SENSORS OFFLINE",
+        "ru": "СЕНСОРЫ ОТКЛЮЧЕНЫ"
+      },
+      {
+        "en": "Sensors offline during the first round of the battle.",
+        "ru": "В первом раунде боя сенсоры отключены."
+      },
+      {
+        "en": "ELECTRONIC WARFARE",
+        "ru": "РАДИОЭЛЕКТРОННАЯ БОРЬБА"
+      },
+      {
+        "en": "<size=90%><b>ECM SHIELD</b>: <color=#{0}>{1:+0;-#}</color> to detect or attack.\n",
+        "ru": "<size=90%><b>ЗАЩИТА ECM</b>: <color=#{0}>{1:+0;-#}</color> к обнаружению или атаке.\n"
+      },
+      {
+        "en": "<size=90%><b>ECM JAMMING</b>: <color=#{0}>{1:+0;-#} sensor details.</color>\n",
+        "ru": "<size=90%><b>ПОМЕХИ ECM</b>: <color=#{0}>{1:+0;-#} к детализации данных с сенсоров.</color>\n"
+      },
+      {
+        "en": "<size=90%><b>ACTIVE PROBE</b>: <color=#{0}>{1:+0;-#}</color> to enemy ECM, Stealth, Mimetic\n",
+        "ru": "<size=90%><b>АКТИВНЫЙ ЗОНД</b>: <color=#{0}>{1:+0;-#}</color> к защите ECM, малозаметности и миметической броне противника\n"
+      },
+      {
+        "en": "<size=90%><b>NARCED</b>: <color=#{0}>{1:+0;-#}</color> to attack and detect.\n",
+        "ru": "<size=90%><b>МАЯК НАРК УСТАНОВЛЕН</b>: <color=#{0}>{1:+0;-#}</color> к атаке и обнаружению.\n"
+      },
+      {
+        "en": "<size=90%><b>PROBE PINGED</b>: <color=#{0}>{1:+0;-#}</color> to detect.\n",
+        "ru": "<size=90%><b>СКАНИРОВАНИЕ ЗОНДОМ</b>: <color=#{0}>{1:+0;-#}</color> к обнаружению.\n"
+      },
+      {
+        "en": "<size=90%><b>TAGGED</b>: <color=#{0}>{1:+0;-#}</color> attack and detection modifier.\n",
+        "ru": "<size=90%><b>ПОДСВЕТКА «МЕТКОЙ»</b>: <color=#{0}>{1:+0;-#}</color> к атаке и обнаружению.\n"
+      },
+      {
+        "en": "<size=90%><b>MIMETIC</b>: <color=#{0}>{1:+0;-#}</color> attack modifier.\n",
+        "ru": "<size=90%><b>МИМЕТИЧЕСКАЯ БРОНЯ</b>: <color=#{0}>{1:+0;-#}</color> к атаке.\n"
+      },
+      {
+        "en": "<size=90%><b>STEALTH</b>: med. <color=#{0}>{1:+0;-#}</color> / long <color=#{0}>{2:+0;-#}</color> / ext. <color=#{0}>{3:+0;-#}</color> attack modifier\n",
+        "ru": "<size=90%><b>МАЛОЗАМЕТНОСТЬ</b>: модификатор атаки на средней <color=#{0}>{1:+0;-#}</color> / дальней <color=#{0}>{2:+0;-#}</color> / предельной <color=#{0}>{3:+0;-#}</color> дистанции\n"
+      },
+      {
+        "en": "  Walk: {0}m  Run: {1}m  Jump: {2}m\n",
+        "ru": "  Шаг: {0} м  Бег: {1} м  Прыжок: {2} м\n"
+      },
+      {
+        "en": "  Cruise: {0}m  Flank: {1}m\n",
+        "ru": "  Крейсерский ход: {0} м  Полный ход: {1} м\n"
+      },
+      {
+        "en": "  Distance: {0}m\n",
+        "ru": "  Расстояние: {0} м\n"
+      },
+      {
+        "en": "  Heat: {0} of {1}\n",
+        "ru": "  Нагрев: {0} из {1}\n"
+      },
+      {
+        "en": "  Instability: {0} of {1}\n",
+        "ru": "  Потеря устойчивости: {0} из {1}\n"
+      }
+    ]
+  },
+  "MissionControl": {
+    "dialogue": [
+      {
+        "en": "Let's get out there and do this!",
+        "ru": "Выдвигаемся! За дело!"
+      },
+      {
+        "en": "Lets rock and roll!",
+        "ru": "Ну что, зажжём!"
+      },
+      {
+        "en": "Wouldn't want any other Company by our side, Commander. It's an honour to fight here along side you.",
+        "ru": "Лучшего союзника, чем ваша рота, не найти, командир. Для нас честь сражаться с вами бок о бок."
+      },
+      {
+        "en": "Go to {TGT_SYSTEM.name}, they said. See the world, they said. All I see are {TEAM_TAR.FactionDef.Demonym} Battlemechs. Lovely.",
+        "ru": "«Слетай в систему {TGT_SYSTEM.name}, — говорили они. — Мир посмотришь». А я тут вижу только боевые мехи {TEAM_TAR.FactionDef.Demonym}. Прелестно."
+      },
+      {
+        "en": "{COMMANDER.Callsign}, I fought along side you years ago. It's an honour to do the same again today.",
+        "ru": "{COMMANDER.Callsign}, много лет назад мы уже сражались плечом к плечу. Для меня честь сегодня снова идти с вами в бой."
+      },
+      {
+        "en": "Glad you could grace us with your presence. Lead the way, Merc.",
+        "ru": "Какая честь! Вы всё-таки соизволили явиться. Ведите нас, наёмник."
+      },
+      {
+        "en": "Only good {TEAM_TAR.FactionDef.Demonym} is a dead {TEAM_TAR.FactionDef.Demonym}.",
+        "ru": "Хороший солдат {TEAM_TAR.FactionDef.Demonym} — только мёртвый солдат {TEAM_TAR.FactionDef.Demonym}."
+      },
+      {
+        "en": "We must be close to the convoy by now. Let's push on.",
+        "ru": "Конвой должен быть уже близко. Двигаемся дальше."
+      },
+      {
+        "en": "Those bastards are here somewhere. Let's get hunting, Commander",
+        "ru": "Эти мерзавцы где-то здесь. Начнём охоту, командир"
+      },
+      {
+        "en": "You make the initial engagement, {COMMANDER.Callsign}. We'll support you.",
+        "ru": "Вступайте в бой первыми, {COMMANDER.Callsign}. Мы вас поддержим."
+      },
+      {
+        "en": "Beat the bushes and bring me the target's head.",
+        "ru": "Прочешите всю округу и принесите мне голову того, за кем мы пришли."
+      },
+      {
+        "en": "It's critical we take this base, Commander.",
+        "ru": "Командир, нам во что бы то ни стало нужно захватить эту базу."
+      },
+      {
+        "en": "We need to capture this base intact. We're going to make sure you don't mess this up for us.",
+        "ru": "Мы должны взять базу целой и невредимой. И уж мы проследим, чтобы вы нам всё не испортили."
+      },
+      {
+        "en": "Thanks for the assist, Commander. Get here as fast as you can!",
+        "ru": "Спасибо за поддержку, командир. Поспешите к нам!"
+      },
+      {
+        "en": "We're in mid-assault, {COMMANDER.Callsign}. Help would be much appreciated!",
+        "ru": "Мы уже штурмуем базу, {COMMANDER.Callsign}. Помощь сейчас очень кстати!"
+      },
+      {
+        "en": "Commander, we need to hurry and get to those vehicles. They won't last long",
+        "ru": "Командир, надо скорее добраться до этих машин. Долго они не продержатся"
+      },
+      {
+        "en": "It's critical we get these guys off {TGT_SYSTEM.name}. Let's do this!",
+        "ru": "Нужно любой ценой вывезти этих ребят из системы {TGT_SYSTEM.name}. За дело!"
+      },
+      {
+        "en": "Commander, I'm glad we got here in time. We're forces from the next base along. Looks like we're in for a hell of a fight.",
+        "ru": "Командир, хорошо, что мы успели. Мы с соседней базы. Похоже, сейчас здесь будет жарко."
+      },
+      {
+        "en": "Oh man. This base was meant to be an easy assignment. Why does this always happen to me?",
+        "ru": "Ну и дела. Обещали же, что на этой базе служба будет непыльная. И почему со мной вечно так?"
+      },
+      {
+        "en": "Great, just our luck to be stuck defending this hellhole with mercs. You no doubt caused this all to happen.",
+        "ru": "Ну и повезло нам — торчать в этой дыре и защищать её вместе с наёмниками. Небось из-за вас всё и началось."
+      },
+      {
+        "en": "Gotta destroy this base, Commander.",
+        "ru": "Командир, эту базу надо уничтожить."
+      },
+      {
+        "en": "We've been attached to your company for this assault, Commander. I hope you know what you're doing.",
+        "ru": "На время штурма нас придали вашей роте, командир. Надеюсь, вы знаете, что делаете."
+      },
+      {
+        "en": "Couldn't have arrived any sooner, Comma<b>***STATIC***</b>. Shit. We need help!",
+        "ru": "Как же вы вовремя, коман<b>***ПОМЕХИ***</b>. Чёрт. Нам нужна помощь!"
+      },
+      {
+        "en": "Think we can get in and out without anyone noticing?",
+        "ru": "Как думаете, получится пробраться туда и обратно незамеченными?"
+      },
+      {
+        "en": "Let's just get the thing and get out fast!",
+        "ru": "Быстро забираем то, за чем пришли, и сматываемся!"
+      },
+      {
+        "en": "So this is it. Finally.",
+        "ru": "Вот оно. Наконец-то."
+      },
+      {
+        "en": "This is it. We either get through this together... or not.",
+        "ru": "Вот и настал момент истины. Или мы вместе через это пройдём... или нет."
+      },
+      {
+        "en": "We're not sure what's going on here but we better be ready for anything.",
+        "ru": "Неясно, что здесь происходит, но лучше быть готовыми ко всему."
+      },
+      {
+        "en": "This situation just doesn't feel right, Commander",
+        "ru": "Мне всё это не нравится, командир"
+      },
+      {
+        "en": "I have some friends here. I hope they're ok",
+        "ru": "У меня здесь друзья. Надеюсь, они в порядке"
+      },
+      {
+        "en": "Why would we lose contact? You don't just lose contact without something bad happening.",
+        "ru": "С чего бы вдруг пропала связь? Обычно это значит, что там стряслось что-то плохое."
+      }
+    ]
+  }
+}
