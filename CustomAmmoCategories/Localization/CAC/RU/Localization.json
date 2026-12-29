@@ -3,14 +3,14 @@
     "FileName": "",
     "Name": "CAC.MissingAmmo",
     "Localization": {
-      "CULTURE_RU_RU": "ОТСУСТВУЮТ БОЕПРИПАСЫ: У данного меха отсуствуют работоспособные бункеры с боеприпасом для {0}"
+      "CULTURE_RU_RU": "НЕТ БОЕПРИПАСОВ. У меха нет исправной боеукладки для {0}."
     }
   },
   {
     "FileName": "",
     "Name": "CAC.ExtraAmmo",
     "Localization": {
-      "CULTURE_RU_RU": "ЛИШНИЕ БОЕПРИПАСЫ: Данный мех несет боеприпасы {0} которые не используются ни одним орудием"
+      "CULTURE_RU_RU": "ЛИШНИЕ БОЕПРИПАСЫ. Мех не может использовать боеприпасы {0}."
     }
   },
   {
@@ -52,7 +52,7 @@
     "FileName": "",
     "Name": "CAC.AMMOEJECTIONERRORMOVING",
     "Localization": {
-      "CULTURE_RU_RU": "Нельзя сбросить боекомплект если юнит стрелял или передвигался в этом ходу"
+      "CULTURE_RU_RU": "Если в этом раунде боевая единица уже двигалась или стреляла, сбросить боезапас нельзя."
     }
   },
   {
@@ -94,7 +94,7 @@
     "FileName": "",
     "Name": "CAC.JUMPTOMINEFIELD",
     "Localization": {
-      "CULTURE_RU_RU": "ПРИЗЕМЛЕНИЕ В МИННОМ ПОЛЕ"
+      "CULTURE_RU_RU": "ПРИЗЕМЛЕНИЕ НА МИННОЕ ПОЛЕ"
     }
   },
   {
@@ -108,7 +108,7 @@
     "FileName": "",
     "Name": "CAC.AMMOBOXEXHAUSTED",
     "Localization": {
-      "CULTURE_RU_RU": "КОРЗИНА С БОЕПРИПАСАМИ ДЛЯ {0} ПУСТА"
+      "CULTURE_RU_RU": "БОЕУКЛАДКА {0} ПУСТА"
     }
   },
   {
@@ -150,7 +150,7 @@
     "FileName": "",
     "Name": "CAC.Unjammed",
     "Localization": {
-      "CULTURE_RU_RU": "Снова функционирует"
+      "CULTURE_RU_RU": "Заклинивание устранено"
     }
   },
   {
@@ -262,7 +262,7 @@
     "FileName": "",
     "Name": "CAC.WO.WEAPONS",
     "Localization": {
-      "CULTURE_RU_RU": "ПУШКИ"
+      "CULTURE_RU_RU": "ОРУЖИЕ"
     }
   },
   {
@@ -276,14 +276,14 @@
     "FileName": "",
     "Name": "CAC.WO.AMMO.MANUAL",
     "Localization": {
-      "CULTURE_EN_US": "БОЕПРИПАС(РУЧ.)"
+      "CULTURE_RU_RU": "БОЕЗАПАС (ВРУЧНУЮ)"
     }
   },
 	{
     "FileName": "",
     "Name": "CAC.WO.AMMO.AUTOMATIC",
     "Localization": {
-      "CULTURE_EN_US": "БОЕПРИПАС(АВТ.)"
+      "CULTURE_RU_RU": "БОЕЗАПАС (АВТО)"
     }
   },
   {
@@ -297,7 +297,7 @@
     "FileName": "",
     "Name": "CAC.WO.USAGE.WEAPONS.DETAILS",
     "Localization": {
-      "CULTURE_RU_RU": "Передаскивайте пушки для изменения порядка\nДвойной щелчек для перехода в настройки"
+      "CULTURE_RU_RU": "Перетащите оружие, чтобы изменить порядок стрельбы.\nДважды щёлкните по оружию, чтобы открыть его настройки."
     }
   },
 	{
@@ -325,21 +325,112 @@
     "FileName": "",
     "Name": "CAC.WO.WEAPONS.ORDER",
     "Localization": {
-      "CULTURE_RU_RU": "Список пушек"
+      "CULTURE_RU_RU": "Порядок стрельбы"
     }
   },
   {
     "FileName": "",
     "Name": "CAC.WO.USAGE.MODE.DETAILS",
     "Localization": {
-      "CULTURE_RU_RU": "Двойной щелчек для выбора режима по умолчанию\nПорядок переключения режимов выбирать нельзя"
+      "CULTURE_RU_RU": "Дважды щёлкните по режиму, чтобы выбрать его по умолчанию.\nПорядок режимов изменить нельзя."
     }
   },
   {
     "FileName": "",
     "Name": "CAC.WO.USAGE.AMMO.DETAILS",
     "Localization": {
-      "CULTURE_RU_RU": "Перетаскивайте бункера для изменения порядка\nДвойной щелчек для выбора типа боеприпаса по умолчанию\nВНИМАНИЕ! Выбрав бункер вывибираете тип боеприпаса по умолчанию, а не конкретный бункер\nВНИМАНИЕ! Установив порядок бункеров вы определяется в каком порядке будет происходить забор боеприпасов, а не порядок переключения типов боеприпасов. В автоматическом режиме сначала расходуются боеприпасы из бункеров в локациях с наиболее тонкой броней"
+      "CULTURE_RU_RU": "Перетащите боеукладку, чтобы изменить порядок расходования боеприпасов.\nДвойным щелчком выберите тип боеприпасов по умолчанию.\nВыбор боеукладки по умолчанию определяет только начальный тип боеприпасов для этого оружия. Сами боеприпасы могут поступать из разных боеукладок.\nПорядок боеукладок определяет очерёдность их опустошения. Тип боеприпасов при этом не переключается. В автоматическом режиме первыми расходуются боеприпасы из наименее защищённых частей машины."
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.Damaged",
+    "Localization": {
+      "CULTURE_RU_RU": "Повреждено"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.LANDMINE_UNKNOWN",
+    "Localization": {
+      "CULTURE_RU_RU": "НЕИЗВ. МИНА"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.MODE_LABEL",
+    "Localization": {
+      "CULTURE_RU_RU": "РЕЖИМ"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.AMMO_NAME_LABEL",
+    "Localization": {
+      "CULTURE_RU_RU": "БОЕЗАПАС"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.WEAPON_SIDE_HEADER",
+    "Localization": {
+      "CULTURE_RU_RU": "ЩЕЛЧОК — ВКЛЮЧИТЬ ИЛИ ВЫКЛЮЧИТЬ ОРУЖИЕ\nSHIFT + ЩЕЛЧОК — СДЕЛАТЬ ТО ЖЕ ДЛЯ ВСЕГО ОРУЖИЯ ЭТОГО ТИПА\n"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.MODE_SIZE_HEADER",
+    "Localization": {
+      "CULTURE_RU_RU": "ЛКМ — СЛЕДУЮЩИЙ РЕЖИМ. ПКМ — ПРЕДЫДУЩИЙ\nSHIFT + ЩЕЛЧОК — СМЕНИТЬ РЕЖИМ ДЛЯ ВСЕГО ОРУЖИЯ ЭТОГО ТИПА\nДОСТУПНЫЕ РЕЖИМЫ:"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.AMMO_SIDE_HEADER",
+    "Localization": {
+      "CULTURE_RU_RU": "ЛКМ — СЛЕДУЮЩИЙ ТИП БОЕПРИПАСОВ. ПКМ — ПРЕДЫДУЩИЙ\nSHIFT + ЩЕЛЧОК — СМЕНИТЬ РЕЖИМ ДЛЯ ВСЕГО ОРУЖИЯ ЭТОГО ТИПА\nCTRL + ЩЕЛЧОК — СБРОСИТЬ ВЫБРАННЫЕ БОЕПРИПАСЫ\n"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.DAMAGE_SIZE_HEADER",
+    "Localization": {
+      "CULTURE_RU_RU": "<color=yellow>Модификатор</color> может измениться во время атаки\n<color=green>Модификатор</color> не меняется во время атаки\n"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.AMMO_COUNT_SIDE_HEADER",
+    "Localization": {
+      "CULTURE_RU_RU": "Боеукладки:\n"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.AMMO_COUNT_CURRENT_SIDE_HEADER",
+    "Localization": {
+      "CULTURE_RU_RU": "Текущая боеукладка:\n"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.AMMO_COUNT_LABEL",
+    "Localization": {
+      "CULTURE_RU_RU": "ОСТАТОК"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.CONCEQUENCE.DROP.TITLE",
+    "Localization": {
+      "CULTURE_RU_RU": "ВЫСАДКА НЕИЗБЕЖНА"
+    }
+  },
+  {
+    "FileName": "",
+    "Name": "CAC.CONCEQUENCE.DROP.MESSAGE",
+    "Localization": {
+      "CULTURE_RU_RU": "ВЫСАДКА НЕИЗБЕЖНА. СОПРОТИВЛЕНИЕ БЕСПОЛЕЗНО."
     }
   }
 ]

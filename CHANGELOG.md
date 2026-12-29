@@ -14,6 +14,9 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Russian localization
+- Changed: More ammunition names, equipment tooltips and pilot warnings now appear in Russian.
+
 ## 0.5.47 · December 28, 2026
 
 ### Missions
