@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.48 · December 31, 2026
+
 ### Missions
 - Fixed: Missions froze for minutes at a time on the turn of an enemy Huitzilopochtli Assault Tank Huey or Harasser Missile Platform Mini-Peggy. Both now take their turns normally.
 - Fixed: Once the last defender was down, the game left combat and enemy objective buildings could no longer be targeted. Combat now lasts until those buildings are destroyed. If you leave one standing, you keep moving in combat turns until the mission ends.
