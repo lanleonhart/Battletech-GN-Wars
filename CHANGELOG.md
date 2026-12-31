@@ -14,6 +14,15 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Missions
+- Fixed: Missions froze for minutes at a time on the turn of an enemy Huitzilopochtli Assault Tank Huey or Harasser Missile Platform Mini-Peggy. Both now take their turns normally.
+- Fixed: Once the last defender was down, the game left combat and enemy objective buildings could no longer be targeted. Combat now lasts until those buildings are destroyed. If you leave one standing, you keep moving in combat turns until the mission ends.
+- Fixed: Missions with turrets, such as Capture Base, could hang on the loading screen at very high difficulty.
+- Balance: Mission difficulty now tops out at 10 skulls, down from 12.5. Contracts you already have above that are lowered to 10 skulls when you launch them.
+
+### Combat
+- Fixed: A MechWarrior with 13 Piloting and both Piloting abilities could lock up a mission at the start of a round, so nobody got a turn.
+
 ## 0.5.47 · December 28, 2026
 
 ### Missions
