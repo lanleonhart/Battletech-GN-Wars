@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.49 · December 31, 2026
+
 ### Co-op
 - Fixed: A co-op guest could get stuck at the start of a mission, unable to deploy, while the host waited on them. Both players need this update.
 
