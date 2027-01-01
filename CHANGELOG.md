@@ -14,6 +14,9 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Co-op
+- Fixed: A co-op mission could lock up for good when the joining player's game froze for a while. It now waits for the host instead of starting a turn by itself.
+
 ## 0.5.51 · December 31, 2026
 
 ### Combat HUD
