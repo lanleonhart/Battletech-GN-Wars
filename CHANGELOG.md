@@ -14,6 +14,11 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Co-op
+- Fixed: A co-op mission could lock up with nobody able to act, after a shot destroyed a unit on the guest's game but not on the host's.
+- Fixed: Special ammo fired by a co-op guest could do nothing, because each game gave the other player's Mechs random ammo.
+- Changed: Both co-op players need this update.
+
 ## 0.5.49 · December 31, 2026
 
 ### Co-op
