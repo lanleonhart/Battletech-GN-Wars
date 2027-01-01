@@ -14,6 +14,9 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Star Map
+- Fixed: After moving a save to a new PC or a fresh install, the war server refused every mission. Run /relink in Discord once, then play a war mission.
+
 ## 0.5.52 · December 31, 2026
 
 ### Co-op
