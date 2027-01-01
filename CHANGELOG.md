@@ -14,6 +14,33 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Combat HUD
+- Changed: The weapon panel shows up to 12 rows at a time. On longer lists the mouse wheel moves one row per notch, or you can drag the new scroll bar.
+- Fixed: The weapon panel jumped up and down the screen on Mechs with many weapons.
+
+### Combat
+- Fixed: Hatchets, swords, maces, flails, lances, vibroblades, the Beam Saber and the Heat Knife could not be used in melee. Mechs that carry one can now pick the Weapon attack.
+- Fixed: The stock Hatchetman HCT-3F and HCT-3X had no hatchet. They now carry one in place of two heat sinks and one ton of ammo.
+- Fixed: Fully scanned vehicles could stay labeled "???" on the battlefield.
+- Balance: The No Sensors penalty is +3, down from +5. It applies to you and to the enemy.
+- Changed: Friendly support lances reach the fight sooner. Until they get close they take near their longest move, and their catch-up speed bonus is 15 points higher.
+- Fixed: Enemies and allies shot their own side in the back with lasers, PPCs and guns. They now hold fire or pick another target when a teammate is in the way, as they already did with missiles.
+
+### Co-op
+- Fixed: If the host loaded slowly, the joining player could be missing some of the host's Mechs. The joining player now waits up to 5 minutes for the host instead of 1.
+- Fixed: Some pilot portraits could come up blank.
+
+### Mech Bay
+- Fixed: Arrow IV and Arrow IV Inferno ammo sat under missile ammo. They are now under Artillery ammo with the other Arrow IV types.
+- Fixed: AP Gauss and Magshot ammo are now under Gauss ammo.
+- Fixed: Vehicle tooltips printed the vehicle's name twice, one over the other.
+
+### Flashpoints
+- Fixed: Flashpoints against some story factions, such as Bourbon & BattleMechs, filled the enemy lance with a placeholder Mech. Those lances now use local Mechs of the right weight.
+
+### Discord
+- Fixed: After you switched factions, the bot did not always change your Discord role. It now removes the old faction's role and gives you the new one.
+
 ## 0.5.50 · December 31, 2026
 
 ### Co-op

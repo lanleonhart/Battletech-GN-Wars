@@ -1,7 +1,7 @@
 {
   "Name": "CoopMissions",
   "Enabled": true,
-  "Version": "0.7.100",
+  "Version": "0.7.101",
   "Description": "Career co-op. Host a mission from your own campaign and share an invite code; a second commander joins from their own career with their own lance.",
   "Author": "",
   "Website": "",
@@ -45,9 +45,9 @@
 
     "_comment_handshake": "How long a join may take to complete its handshake. The game hard-codes 1000 ms once with no retry, which is too short over the internet to a host busy with lance configuration -- a tester failed four joins while the host answered 0.9s after the joiner gave up. Set 1000 or lower for stock behaviour.",
     "HandshakeTimeoutMs": 8000,
-    "_comment_lances": "Both machines field MissionControl's extra lances. The host augments normally and sends its finished spawn list; the guest does not augment (rolling its own from its own career data is what produced different enemy forces) and builds exactly what the host reports. Before this, augmentation was blocked on both machines, so the rosters matched by both being smaller than the same contract played solo. ExtraLanceWaitMs is how long the guest holds its launch waiting for that list before going ahead without it -- a guest with the wrong lances beats a guest stuck on a loading screen. It is 60s because 20s was not enough: on the first live run the guest gave up nine seconds before the host had even sent, and only got the layout in time because its own loading screen outlasted the mistake. Set SyncExtraLances false to go back to blocking both.",
+    "_comment_lances": "Both machines field MissionControl's extra lances. The host augments normally and sends its finished spawn list; the guest does not augment (rolling its own from its own career data is what produced different enemy forces) and builds exactly what the host reports. Before this, augmentation was blocked on both machines, so the rosters matched by both being smaller than the same contract played solo. ExtraLanceWaitMs is how long the guest holds its launch waiting for that list before going ahead without it -- a guest with the wrong lances beats a guest stuck on a loading screen. It is 5 minutes because a slow host has taken 148 seconds to send it, and a guest that went ahead without it was missing the host's fifth and later Mechs. Set SyncExtraLances false to go back to blocking both.",
     "SyncExtraLances": true,
-    "ExtraLanceWaitMs": 60000,
+    "ExtraLanceWaitMs": 300000,
     "_comment_spawns": "The host announces every unit it spawns and the guest spawns exactly those through the same spawn points, so both machines field the same units with the same GUIDs. The first live deadlock was the host attacking a unit the guest had never spawned. SpawnHoldSeconds is how long the guest holds an unannounced spawn point before releasing it (host used other points for that lance) or spawning it anyway (host said nothing about the lance).",
     "SyncSpawns": true,
     "SpawnHoldSeconds": 20,
