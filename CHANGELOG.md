@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.51 · December 31, 2026
+
 ### Combat HUD
 - Changed: The weapon panel shows up to 12 rows at a time. On longer lists the mouse wheel moves one row per notch, or you can drag the new scroll bar.
 - Fixed: The weapon panel jumped up and down the screen on Mechs with many weapons.
