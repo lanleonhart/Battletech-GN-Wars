@@ -10,7 +10,10 @@
       "flags": [
         "not_broken"
       ]
-    }
+    },
+    "BonusDescriptions": [
+      "C3i"
+    ]
   },
   "Description": {
     "Cost": 650000,
@@ -21,7 +24,7 @@
     "UIName": "C3i Master",
     "Id": "Gear_C3iMaster",
     "Name": "C3i Master",
-    "Details": "A C3 network is a network consisting of either a C3 command unit and up to three C3 slave units or six C3i units. Basically a special tight-beam communications network, the equipment shares targeting data between BattleMechs and combat vehicles. The original C3 networks were introduced in 3050 by the Draconis Combine",
+    "Details": "Improved C3, built by ComStar. Every C3i unit on your side links with the others and no Master is needed. Linked units aim as if they stood where the closest networked unit to the target stands, so long shots lose their range penalty. Enemy ECM cannot cut it. C3i does not link with regular C3.",
     "Icon": ""
   },
   "ComponentType": "Upgrade",
@@ -35,7 +38,34 @@
   "CriticalComponent": false,
   "BonusValueA": "",
   "BonusValueB": "",
-  "statusEffects": [],
+  "statusEffects": [
+    {
+      "durationData": {
+        "duration": -1,
+        "stackLimit": -1
+      },
+      "targetingData": {
+        "effectTriggerType": "Passive",
+        "effectTargetType": "Creator",
+        "showInTargetPreview": false,
+        "showInStatusPanel": false
+      },
+      "effectType": "StatisticEffect",
+      "Description": {
+        "Id": "GN_C3i",
+        "Name": "",
+        "Details": "",
+        "Icon": "uixSvgIcon_equipment_Cockpit"
+      },
+      "nature": "Buff",
+      "statisticData": {
+        "statName": "ADD_ENCOUNTER_TAG_C3i_Network",
+        "operation": "Float_Add",
+        "modValue": "1",
+        "modType": "System.Single"
+      }
+    }
+  ],
   "ComponentTags": {
     "items": [
       "upgrade_type_advanced"

@@ -10,7 +10,10 @@
       "flags": [
         "not_broken"
       ]
-    }
+    },
+    "BonusDescriptions": [
+      "C3-Master"
+    ]
   },
   "Description": {
     "Cost": 500000,
@@ -21,7 +24,7 @@
     "UIName": "C3 Master",
     "Id": "Gear_C3Master",
     "Name": "C3 Master",
-    "Details": "A C3 network is a network consisting of either a C3 command unit and up to three C3 slave units or six C3i units. Basically a special tight-beam communications network, the equipment shares targeting data between BattleMechs and combat vehicles. The original C3 networks were introduced in 3050 by the Draconis Combine.",
+    "Details": "The command unit of a C3 network. It links every C3 Slave on your side. Linked units aim as if they stood where the closest networked unit to the target stands, so long shots lose their range penalty. The network goes down if this unit is destroyed, shuts down or is jammed by enemy ECM.",
     "Icon": ""
   },
   "ComponentType": "Upgrade",
@@ -35,7 +38,91 @@
   "CriticalComponent": false,
   "BonusValueA": "",
   "BonusValueB": "",
-  "statusEffects": [],
+  "Auras": [
+    {
+      "Id": "GN_C3_Link",
+      "Name": "C3 NETWORK",
+      "ReticleColor": "#00f2ff",
+      "Range": 8000,
+      "RemoveOnSensorLock": false,
+      "State": "Persistent",
+      "ApplySelf": false,
+      "HideOnNotSelected": true,
+      "FloatieAtEndOfMove": false,
+      "AllyStealthAffection": "None",
+      "EnemyStealthAffection": "None",
+      "IsPositiveToAlly": true,
+      "neededTags": [
+        "C3_SlaveUnit"
+      ],
+      "neededOwnerTags": [
+        "C3_Network"
+      ],
+      "onlineVFX": [],
+      "targetVFX": [],
+      "removeTargetVFX": [],
+      "ownerSFX": [],
+      "targetSFX": [],
+      "removeOwnerSFX": [],
+      "removeTargetSFX": [],
+      "statusEffects": [
+        {
+          "durationData": {
+            "duration": -1,
+            "stackLimit": -1
+          },
+          "targetingData": {
+            "effectTriggerType": "Passive",
+            "effectTargetType": "AlliesWithinRange",
+            "showInTargetPreview": false,
+            "showInStatusPanel": false
+          },
+          "effectType": "StatisticEffect",
+          "Description": {
+            "Id": "GN_C3_Linked",
+            "Name": "",
+            "Details": "",
+            "Icon": "uixSvgIcon_equipment_Cockpit"
+          },
+          "nature": "Buff",
+          "statisticData": {
+            "statName": "ADD_ENCOUNTER_TAG_C3_Network",
+            "operation": "Float_Add",
+            "modValue": "1",
+            "modType": "System.Single"
+          }
+        }
+      ]
+    }
+  ],
+  "statusEffects": [
+    {
+      "durationData": {
+        "duration": -1,
+        "stackLimit": -1
+      },
+      "targetingData": {
+        "effectTriggerType": "Passive",
+        "effectTargetType": "Creator",
+        "showInTargetPreview": false,
+        "showInStatusPanel": false
+      },
+      "effectType": "StatisticEffect",
+      "Description": {
+        "Id": "GN_C3_Master",
+        "Name": "",
+        "Details": "",
+        "Icon": "uixSvgIcon_equipment_Cockpit"
+      },
+      "nature": "Buff",
+      "statisticData": {
+        "statName": "ADD_ENCOUNTER_TAG_C3_Network",
+        "operation": "Float_Add",
+        "modValue": "1",
+        "modType": "System.Single"
+      }
+    }
+  ],
   "ComponentTags": {
     "items": [
       "upgrade_type_advanced"

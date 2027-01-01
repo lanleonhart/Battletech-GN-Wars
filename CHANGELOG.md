@@ -14,6 +14,41 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+### Player Bases
+- New: You can now build Mechs at your base. The Blueprint Shop has a new Mechs section covering 653 Inner Sphere Mechs, each with a Mech Part blueprint and a complete Mech blueprint. Clan Mechs are not included.
+- New: To build one, open the Factory tab, buy the blueprint in the Blueprint Shop with your War Account, then press Order under Production. Finished Mechs and Mech Parts go to your Factory Store.
+- New: Mech Production Facility, a base upgrade that opens after Advanced Manufacturing. You need it to build complete Mechs, but not Mech Parts.
+- New: Mech and Mech Part blueprints need a player rank. Standard Mechs need Master Sergeant or higher. Advanced Mechs, the ones that carry advanced gear, need Captain or higher, and building their Mech Parts needs Advanced Manufacturing.
+- New: Blueprint prices from your War Account, and build time per run, by weight class. Standard and Advanced take the same time.
+- New: Light: Mech Part 15,000 (Advanced 30,000), 24 hours. Complete Mech 60,000 (Advanced 90,000), 4 days.
+- New: Medium: Mech Part 20,000 (Advanced 40,000), 36 hours. Complete Mech 80,000 (Advanced 120,000), 4 days.
+- New: Heavy: Mech Part 25,000 (Advanced 50,000), 48 hours. Complete Mech 100,000 (Advanced 150,000), 6 days.
+- New: Assault: Mech Part 30,000 (Advanced 60,000), 48 hours. Complete Mech 120,000 (Advanced 180,000), 6 days.
+- New: When another player buys a Mech or Mech Part from your Factory Store, 0.1% of the price goes to your War Account.
+- Fixed: Using /relink in Discord left your base behind. Your base now moves with you.
+
+### Star Map
+- Fixed: The war server could still refuse missions from a save moved to a new PC or a fresh install.
+
+### Combat
+- Fixed: C3 and C3i did nothing. Linked units now aim as if they stood where the closest linked unit to the target stands, so long shots lose their range penalty.
+- New: C3 Slaves need a working C3 Master on the field, and enemy ECM cuts the link. C3i needs no Master, and ECM cannot cut it.
+- Balance: Shut down Mechs can now be seen from 200 m, up from 90 m, and picked up on sensors from 125 m, up from 30 m.
+
+### Mech Bay
+- Changed: A Mech's parts now have their own panel under the menu on the left, so you can read the whole loadout.
+- Changed: The first repair job now goes to your fastest team instead of always going to Yang.
+- Fixed: Repair labels on Mech Bay tiles were cut off, and "Open" showed behind parked Mechs.
+
+### Mech Lab
+- Fixed: E-Cooling could be fitted to engine cores too small for it. E-Cooling +1 now needs a 275 core, and each step up needs 25 more, up to 400 for +6. A Mech that breaks this must be refitted before it can deploy.
+
+### Stores
+- Changed: Stores no longer sell the C3i Master, because C3i units link to each other without one. Any you own still work. Regular C3 still needs a C3 Master and C3 Slaves.
+
+### Co-op
+- Fixed: Your own randomly generated pilots showed Darius's picture in co-op missions.
+
 ## 0.5.53 · December 31, 2026
 
 ### Star Map

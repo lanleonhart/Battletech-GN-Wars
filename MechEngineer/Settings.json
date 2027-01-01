@@ -188,42 +188,22 @@
 		"EnabledDescription": "Compresses similar floatie messages to a single message with a multiplier. E.g. MEDIUM LASER DESTROYED x 4"
 	},
 	"CustomCapacities": {
-		"Enabled": false,
+		"Enabled": true,
 		"EnabledDescription": "Enables some carry rules.",
 		"CarryLeftOverTopOffDescription": "Non CBT mechanism. The value is multiplied by the chassis tonnage. Carry in hand might have left overs, `top off` - `carry in hand usage` = `carry left over capacity`. Modifiable via custom capacity collection 'CarryLeftOverTopOff'.",
 		"CarryLeftOverTopOff": 0,
 		"CarryHandErrorOneFreeHand": "OVERWEIGHT: 'Mechs handheld carry weight requires one free hand.",
-		"CarryWeight": {
-			"Description": {
-				"Id": "CarryInHand",
-				"Name": "Carry Weight",
-				"Details": "Carry weight represents the total carry capacity of a 'Mech on top of the normal chassis weight internal capacity. Each hand actuator allows to carry an equivalent of up to 5% chassis maximum tonnage. If a melee weapon is too heavy for a single arm, it can be held two-handed by combining both hands carry capacities.",
-				"Icon": "UixSvgIcon_specialEquip_Melee"
-			},
-			"Format": "{0:0.#} / {1:0.#}",
-			"ErrorOverweight": "OVERWEIGHT: This 'Mechs total carry weight exceeds maximum",
-			"HideIfNoUsageAndCapacity": true
-		},
-		"HeatSink": {
-			"Description": {
-				"Id": "HeatSink",
-				"Name": "Heat Sinks",
-				"Details": "A 'Mechs engine requires at least 10 heat sinks, which are usually provided by the engine itself. Engine cores with a rating lower than 250 need supplementary heat sinks installed elsewhere on the 'Mech.",
-				"Icon": "uixSvgIcon_equipment_Heatsink"
-			},
-			"Format": "{1:0} / {0:0}",
-			"ErrorOverweight": "HEAT SINKS: This 'Mech does not have the minimum amount of heat sinks",
-			"HideIfNoUsageAndCapacity": true
-		},
+		"CarryWeight": null,
+		"HeatSink": null,
 		"HeatSinkEngineAdditional": {
 			"Description": {
 				"Id": "HeatSinkEngineAdditional",
 				"Name": "Additional Engine Heat Sinks",
-				"Details": "If a 'Mechs engine rating is at or above 275, additional heat sinks can directly be installed within the engine without using up criticals on the 'Mech.",
+				"Details": "Engine cores rated 275 or higher can hold extra heat sinks inside the engine, without using slots on the Mech: one at 275, and one more for every 25 above that.",
 				"Icon": "uixSvgIcon_equipment_Heatsink"
 			},
 			"Format": "E {0:0} / {1:0}",
-			"ErrorOverweight": "HEAT SINKS: This 'Mech has exceeded the amount of heat sinks the engine can be fitted with",
+			"ErrorOverweight": "HEAT SINKS: The engine core is too small for this E-Cooling. +1 needs a 275 core, and each step up needs 25 more",
 			"HideIfNoUsageAndCapacity": true
 		}
 	},
