@@ -14,6 +14,8 @@ Publishing renames "## Unreleased" to "## <version> · <date>" and posts the not
 
 ## Unreleased
 
+## 0.5.54 · January 1, 2027
+
 ### Player Bases
 - New: You can now build Mechs at your base. The Blueprint Shop has a new Mechs section covering 653 Inner Sphere Mechs, each with a Mech Part blueprint and a complete Mech blueprint. Clan Mechs are not included.
 - New: To build one, open the Factory tab, buy the blueprint in the Blueprint Shop with your War Account, then press Order under Production. Finished Mechs and Mech Parts go to your Factory Store.
